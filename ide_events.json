@@ -1,0 +1,16 @@
+[
+    {
+        "developer_id": "DEV001",
+        "event_type": "coding_start",
+        "application": "VS Code",
+        "duration_minutes": 60,
+        "timestamp": "2026-12-20T19:20:28.196028"
+    },
+    {
+        "developer_id": "DEV002",
+        "event_type": "coding_pause",
+        "application": "VS Code",
+        "duration_minutes": 15,
+        "timestamp": "2026-12-20T19:20:28.196041"
+    }
+]

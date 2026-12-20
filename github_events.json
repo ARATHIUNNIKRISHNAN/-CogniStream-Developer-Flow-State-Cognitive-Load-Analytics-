@@ -1,0 +1,14 @@
+[
+    {
+        "developer_id": "DEV001",
+        "event_type": "commit",
+        "repository": "CogniStream",
+        "timestamp": "2026-12-20T19:19:44.950511"
+    },
+    {
+        "developer_id": "DEV002",
+        "event_type": "pull_request",
+        "repository": "CogniStream",
+        "timestamp": "2026-12-20T19:19:44.950523"
+    }
+]

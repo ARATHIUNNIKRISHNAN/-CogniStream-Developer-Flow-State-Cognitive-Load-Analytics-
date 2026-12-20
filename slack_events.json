@@ -1,0 +1,14 @@
+[
+    {
+        "developer_id": "DEV001",
+        "event_type": "message",
+        "channel": "development",
+        "timestamp": "2026-12-20T19:20:04.576931"
+    },
+    {
+        "developer_id": "DEV002",
+        "event_type": "notification",
+        "channel": "general",
+        "timestamp": "2026-12-20T19:20:04.576946"
+    }
+]
