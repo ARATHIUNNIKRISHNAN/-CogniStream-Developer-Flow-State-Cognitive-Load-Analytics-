@@ -13,3 +13,11 @@ This project analyzes developer activity, interruptions, and cognitive flow usin
 
 ## Project Status
 Started
+
+#### Development Progress
+
+- Created Python scripts for GitHub, Slack, and IDE event extraction using mock data.
+- Generated JSON files to store the extracted events.
+- Configured an Apache Airflow DAG with three extraction tasks.
+- Set up a React dashboard using Tailwind CSS and Tremor.
+- Uploaded project code and files to GitHub.
