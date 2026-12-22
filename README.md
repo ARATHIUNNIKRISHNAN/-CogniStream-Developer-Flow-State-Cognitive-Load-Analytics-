@@ -9,10 +9,6 @@ This project analyzes developer activity, interruptions, and cognitive flow usin
 - Python
 - Pandas
 - Data Visualization
-- GitHub
-
-## Project Status
-Started
 
 #### Development Progress
 
@@ -21,3 +17,11 @@ Started
 - Configured an Apache Airflow DAG with three extraction tasks.
 - Set up a React dashboard using Tailwind CSS and Tremor.
 - Uploaded project code and files to GitHub.
+## Week 2 - Planned Development
+
+- Explore project dataset.
+- Perform data cleaning using Polars.
+- Set up ClickHouse database.
+- Load processed data into ClickHouse.
+- Connect data with the dashboard.
+- Develop analytics and visualizations.
