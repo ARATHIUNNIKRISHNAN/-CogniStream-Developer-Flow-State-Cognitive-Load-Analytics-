@@ -1,0 +1,1501 @@
+event_id,developer_id,project_id,source,event_type,timestamp,session_id,target,duration_minutes,interruption_type,activity_status,programming_language,duration_status
+EVT01386,DEV002,PRJ102,Slack,mention,2026-12-21T12:14:44.000000,,#project-cognistream,42.0,Email,active,,Valid
+EVT00817,DEV007,PRJ102,GitHub,code_review,2026-12-15T16:50:43.000000,,cognistream-api,,,active,,Valid
+EVT01183,DEV006,PRJ102,IDE,coding_start,2026-12-09T11:21:56.000000,SES0016,VS Code,,,active,JavaScript,Valid
+EVT00848,DEV006,PRJ103,IDE,file_save,2026-12-06T11:34:27.000000,SES0143,VS Code,8.0,,active,Python,Valid
+EVT01139,DEV010,PRJ102,IDE,coding_start,2026-12-16T17:00:31.000000,SES0064,VS Code,,,active,Java,Valid
+EVT00596,DEV001,PRJ101,GitHub,push,2026-12-01T15:40:50.000000,,data-pipeline,14.0,,active,,Valid
+EVT00238,DEV003,PRJ103,GitHub,code_review,2026-12-16T11:54:14.000000,,cognistream-dashboard,10.0,,active,,Valid
+EVT00896,DEV007,PRJ101,IDE,coding_resume,2026-12-15T15:54:35.000000,SES0008,PyCharm,96.0,,active,JavaScript,Valid
+EVT01153,DEV010,PRJ101,IDE,coding_pause,2026-12-07T12:08:26.000000,SES0142,VS Code,52.0,Code review request,paused,SQL,Valid
+EVT00749,DEV010,PRJ102,IDE,coding_stop,2026-12-19T19:40:03.000000,SES0134,Jupyter Notebook,52.0,,stopped,,Valid
+EVT01129,DEV004,PRJ101,Slack,notification,2026-12-09T14:10:43.000000,,#development,37.0,Slack notification,active,,Valid
+EVT01116,DEV004,PRJ103,Slack,notification,2026-12-01T12:01:41.000000,,#development,,None,active,,Valid
+EVT01122,DEV002,PRJ102,GitHub,pull_request,2026-12-11T19:39:50.000000,,cognistream-dashboard,,,active,,Valid
+EVT00147,DEV008,PRJ103,IDE,coding_resume,2026-12-18T19:57:02.000000,SES0116,Jupyter Notebook,147.0,,active,JavaScript,Valid
+EVT00293,DEV002,PRJ103,GitHub,code_review,2026-12-21T11:19:55.000000,,cognistream-dashboard,,,active,,Valid
+EVT00066,DEV008,PRJ103,Slack,mention,2026-12-05T14:11:46.000000,,#code-review,,Code review request,active,,Valid
+EVT00548,DEV009,PRJ103,IDE,coding_stop,2026-12-19T10:06:02.000000,SES0118,VS Code,92.0,,stopped,JavaScript,Valid
+EVT01471,DEV002,PRJ103,IDE,coding_start,2026-12-03T14:33:34.000000,SES0005,,,,active,JavaScript,Valid
+EVT00780,DEV002,PRJ102,IDE,coding_resume,2026-12-02T15:22:45.000000,SES0144,Jupyter Notebook,125.0,,active,Java,Valid
+EVT00536,DEV004,PRJ103,IDE,coding_resume,2026-12-16T16:09:39.000000,SES0073,PyCharm,83.0,,active,Java,Valid
+EVT00787,DEV002,PRJ101,IDE,coding_resume,2026-12-07T10:24:49.000000,SES0104,VS Code,73.0,,active,JavaScript,Valid
+EVT00253,DEV008,PRJ103,Slack,notification,2026-12-08T19:14:19.000000,,#code-review,,Slack notification,active,,Valid
+EVT00402,DEV001,PRJ103,IDE,coding_stop,2026-12-04T18:53:01.000000,SES0013,Jupyter Notebook,177.0,,stopped,Python,Valid
+EVT00428,DEV009,PRJ102,Slack,mention,2026-12-18T18:13:12.000000,,#code-review,19.0,Code review request,active,,Valid
+EVT01182,DEV005,PRJ102,IDE,coding_stop,2026-12-20T08:34:44.000000,SES0029,Jupyter Notebook,150.0,,stopped,Java,Valid
+EVT00273,DEV010,PRJ102,Slack,notification,2026-12-18T16:59:58.000000,,#code-review,,Email,active,,Valid
+EVT00653,DEV009,PRJ101,Slack,message,2026-12-01T14:44:52.000000,,#code-review,,,active,,Valid
+EVT01365,DEV009,PRJ103,IDE,coding_pause,2026-12-07T11:39:32.000000,SES0113,VS Code,71.0,Slack notification,paused,Python,Valid
+EVT01460,DEV006,PRJ102,IDE,file_save,2026-12-02T10:09:38.000000,SES0064,Jupyter Notebook,10.0,,active,SQL,Valid
+EVT00294,DEV008,PRJ101,GitHub,commit,2026-12-08T11:51:47.000000,,cognistream-dashboard,,,active,,Valid
+EVT00479,DEV006,PRJ102,GitHub,push,2026-12-12T09:09:27.000000,,cognistream-dashboard,,,active,,Valid
+EVT00836,DEV008,PRJ102,IDE,coding_stop,2026-12-15T10:55:46.000000,SES0084,Jupyter Notebook,23.0,,stopped,Java,Valid
+EVT00776,DEV006,PRJ102,GitHub,code_review,2026-12-05T09:20:45.000000,,cognistream-api,,,active,,Valid
+EVT00030,DEV004,PRJ102,GitHub,pull_request,2026-12-13T10:42:41.000000,,cognistream-api,21.0,,active,,Valid
+EVT00279,DEV008,PRJ101,Slack,mention,2026-12-15T19:44:28.000000,,#code-review,20.0,Slack notification,active,,Valid
+EVT01160,DEV003,PRJ101,GitHub,code_review,2026-12-21T10:19:40.000000,,cognistream-dashboard,1.0,,active,,Valid
+EVT00371,DEV002,PRJ102,IDE,coding_start,2026-12-18T14:35:20.000000,SES0071,VS Code,,,active,Java,Valid
+EVT01126,DEV002,PRJ101,IDE,file_save,2026-12-16T08:13:00.000000,SES0172,Jupyter Notebook,4.0,,active,Java,Valid
+EVT01213,DEV010,PRJ103,IDE,file_save,2026-12-19T18:35:46.000000,SES0108,,9.0,,active,Python,Valid
+EVT00042,DEV006,PRJ103,GitHub,code_review,2026-12-11T14:38:32.000000,,cognistream-api,37.0,,active,,Valid
+EVT00600,DEV003,PRJ103,IDE,coding_resume,2026-12-15T16:57:21.000000,SES0119,PyCharm,106.0,,active,Python,Valid
+EVT00524,DEV006,PRJ102,GitHub,push,2026-12-10T15:23:29.000000,,cognistream-api,,,active,,Valid
+EVT01448,DEV003,PRJ103,GitHub,code_review,2026-12-05T15:01:39.000000,,cognistream-api,35.0,,active,,Valid
+EVT01408,DEV008,PRJ102,IDE,coding_resume,2026-12-05T19:19:00.000000,SES0020,VS Code,65.0,,active,SQL,Valid
+EVT00026,DEV003,PRJ101,GitHub,code_review,2026-12-10T11:03:37.000000,,cognistream-api,,,active,,Valid
+EVT00326,DEV005,PRJ102,GitHub,code_review,2026-12-11T09:35:29.000000,,cognistream-dashboard,13.0,,active,,Valid
+EVT00863,DEV007,PRJ103,GitHub,pull_request,2026-12-15T13:00:25.000000,,data-pipeline,6.0,,active,,Valid
+EVT00659,DEV009,PRJ101,GitHub,code_review,2026-12-19T11:59:04.000000,,cognistream-dashboard,,,active,,Valid
+EVT00202,DEV007,PRJ103,Slack,message,2026-12-10T19:55:44.000000,,#project-cognistream,,None,active,,Valid
+EVT00588,DEV010,PRJ103,Slack,message,2026-12-01T11:56:35.000000,,#development,41.0,None,active,,Valid
+EVT01290,DEV002,PRJ103,Slack,mention,2026-12-07T12:13:29.000000,,#code-review,8.0,None,active,,Valid
+EVT00519,DEV005,PRJ103,GitHub,code_review,2026-12-08T08:35:23.000000,,cognistream-dashboard,36.0,,active,,Valid
+EVT00120,DEV003,PRJ101,GitHub,commit,2026-12-12T11:37:20.000000,,cognistream-api,17.0,,active,,Valid
+EVT00718,DEV005,PRJ101,GitHub,push,2026-12-07T10:05:27.000000,,cognistream-api,,,active,,Valid
+EVT01032,DEV005,PRJ103,GitHub,code_review,2026-12-21T17:35:13.000000,,cognistream-api,,,active,,Valid
+EVT00894,DEV008,PRJ103,IDE,coding_start,2026-12-17T10:55:25.000000,SES0059,PyCharm,,,active,JavaScript,Valid
+EVT00992,DEV009,PRJ103,IDE,coding_stop,2026-12-13T15:37:08.000000,SES0067,PyCharm,3.0,,stopped,JavaScript,Valid
+EVT01010,DEV003,PRJ102,IDE,file_save,2026-12-17T08:49:43.000000,SES0061,Jupyter Notebook,1.0,,active,SQL,Valid
+EVT00047,DEV008,PRJ102,Slack,mention,2026-12-15T18:13:32.000000,,#code-review,,Meeting,active,,Valid
+EVT00319,DEV001,PRJ101,GitHub,push,2026-12-16T13:33:33.000000,,data-pipeline,,,active,,Valid
+EVT00625,DEV006,PRJ103,Slack,notification,2026-12-13T14:24:27.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT01219,DEV003,PRJ101,IDE,coding_start,2026-12-14T12:48:35.000000,SES0121,VS Code,,,active,Python,Valid
+EVT00935,DEV004,PRJ101,GitHub,code_review,2026-12-07T08:00:55.000000,,data-pipeline,,,active,,Valid
+EVT01280,DEV010,PRJ103,IDE,file_save,2026-12-01T13:53:43.000000,SES0082,PyCharm,15.0,,active,JavaScript,Valid
+EVT01034,DEV002,PRJ102,GitHub,code_review,2026-12-06T15:11:52.000000,,cognistream-api,,,active,,Valid
+EVT00173,DEV010,PRJ101,Slack,notification,2026-12-18T12:20:06.000000,,#project-cognistream,43.0,Code review request,active,,Valid
+EVT00551,DEV002,PRJ101,IDE,coding_resume,2026-12-11T13:56:52.000000,SES0112,VS Code,107.0,,active,Python,Valid
+EVT01055,DEV005,PRJ102,IDE,coding_stop,2026-12-14T19:21:28.000000,SES0166,Jupyter Notebook,178.0,,stopped,Python,Valid
+EVT00995,DEV004,PRJ102,IDE,coding_stop,2026-12-21T09:19:26.000000,SES0081,VS Code,24.0,,stopped,Python,Valid
+EVT01074,DEV005,PRJ102,GitHub,commit,2026-12-06T17:25:54.000000,,cognistream-dashboard,25.0,,active,,Valid
+EVT01221,DEV005,PRJ101,GitHub,push,2026-12-11T13:37:38.000000,,data-pipeline,,,active,,Valid
+EVT00408,DEV004,PRJ102,IDE,coding_pause,2026-12-10T12:29:03.000000,SES0026,Jupyter Notebook,45.0,Slack notification,paused,SQL,Valid
+EVT00345,DEV006,PRJ103,GitHub,commit,2026-12-08T08:57:51.000000,,cognistream-api,,,active,,Valid
+EVT01399,DEV003,PRJ103,IDE,coding_start,2026-12-02T11:10:25.000000,SES0083,PyCharm,,,active,Python,Valid
+EVT00513,DEV002,PRJ101,IDE,coding_stop,2026-12-09T17:09:05.000000,SES0168,VS Code,100.0,,stopped,SQL,Valid
+EVT00586,DEV005,PRJ103,IDE,coding_resume,2026-12-06T09:57:08.000000,SES0052,VS Code,1.0,,active,SQL,Valid
+EVT00468,DEV006,PRJ103,GitHub,push,2026-12-04T18:14:26.000000,,data-pipeline,,,active,,Valid
+EVT01348,DEV004,PRJ102,IDE,coding_start,2026-12-16T15:36:58.000000,SES0164,PyCharm,,,active,Python,Valid
+EVT01343,DEV005,PRJ103,Slack,mention,2026-12-06T17:40:19.000000,,#code-review,,Email,active,,Valid
+EVT00849,DEV005,PRJ103,IDE,coding_stop,2026-12-06T08:03:59.000000,SES0124,PyCharm,70.0,,stopped,SQL,Valid
+EVT00284,DEV009,PRJ103,GitHub,code_review,2026-12-11T17:24:39.000000,,cognistream-api,,,active,,Valid
+EVT00138,DEV007,PRJ103,Slack,reply,2026-12-08T16:35:53.000000,,#development,,Code review request,active,,Valid
+EVT00683,DEV007,PRJ103,IDE,coding_start,2026-12-11T16:02:18.000000,SES0110,PyCharm,,,active,SQL,Valid
+EVT00038,DEV003,PRJ101,IDE,file_save,2026-12-14T08:11:47.000000,SES0086,PyCharm,13.0,,active,Java,Valid
+EVT00501,DEV003,PRJ103,Slack,mention,2026-12-09T11:17:30.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00566,DEV007,PRJ103,Slack,notification,2026-12-06T08:22:43.000000,,#development,,Code review request,active,,Valid
+EVT01235,DEV005,PRJ101,IDE,coding_resume,2026-12-07T18:56:05.000000,SES0133,Jupyter Notebook,55.0,,active,Python,Valid
+EVT00212,DEV001,PRJ101,GitHub,push,2026-12-14T13:45:30.000000,,cognistream-api,9.0,,active,,Valid
+EVT00457,DEV008,PRJ102,GitHub,pull_request,2026-12-15T13:49:19.000000,,cognistream-api,,,active,,Valid
+EVT01380,DEV006,PRJ102,Slack,message,2026-12-08T18:13:12.000000,,#development,28.0,Code review request,active,,Valid
+EVT00111,DEV005,PRJ103,IDE,coding_start,2026-12-04T15:23:43.000000,SES0173,PyCharm,,,active,SQL,Valid
+EVT00650,DEV008,PRJ103,IDE,coding_start,2026-12-09T09:02:04.000000,SES0019,Jupyter Notebook,,,active,SQL,Valid
+EVT00603,DEV006,PRJ103,IDE,coding_pause,2026-12-02T12:26:05.000000,SES0128,Jupyter Notebook,61.0,Code review request,paused,Java,Valid
+EVT00061,DEV001,PRJ101,GitHub,commit,2026-12-08T11:53:01.000000,,cognistream-api,,,active,,Valid
+EVT01086,DEV005,PRJ102,IDE,coding_start,2026-12-17T09:44:31.000000,SES0167,Jupyter Notebook,,,active,Java,Valid
+EVT00714,DEV002,PRJ103,IDE,coding_pause,2026-12-19T13:52:09.000000,SES0004,Jupyter Notebook,36.0,None,paused,SQL,Valid
+EVT01394,DEV003,PRJ102,Slack,mention,2026-12-18T13:39:42.000000,,#project-cognistream,,Email,active,,Valid
+EVT00286,DEV003,PRJ102,GitHub,commit,2026-12-05T16:24:26.000000,,data-pipeline,,,active,,Valid
+EVT00517,DEV008,PRJ102,GitHub,commit,2026-12-12T14:16:09.000000,,data-pipeline,1.0,,active,,Valid
+EVT00276,DEV005,PRJ101,GitHub,commit,2026-12-17T19:33:35.000000,,data-pipeline,,,active,,Valid
+EVT00297,DEV003,PRJ102,IDE,coding_start,2026-12-02T12:55:41.000000,SES0033,VS Code,,,active,JavaScript,Valid
+EVT00417,DEV008,PRJ102,IDE,coding_start,2026-12-08T13:17:03.000000,SES0130,PyCharm,,,active,JavaScript,Valid
+EVT01076,DEV007,PRJ101,GitHub,code_review,2026-12-13T13:04:20.000000,,cognistream-dashboard,39.0,,active,,Valid
+EVT01269,DEV004,PRJ101,GitHub,push,2026-12-20T10:09:10.000000,,cognistream-api,,,active,,Valid
+EVT00082,DEV007,PRJ101,IDE,file_save,2026-12-18T11:41:09.000000,SES0069,VS Code,14.0,,active,JavaScript,Valid
+EVT01041,DEV002,PRJ103,GitHub,pull_request,2026-12-14T10:00:58.000000,,cognistream-dashboard,15.0,,active,,Valid
+EVT01130,DEV002,PRJ101,Slack,message,2026-12-01T15:11:17.000000,,#project-cognistream,43.0,None,active,,Valid
+EVT01258,DEV002,PRJ102,IDE,coding_start,2026-12-03T14:08:48.000000,SES0004,PyCharm,,,active,JavaScript,Valid
+EVT01412,DEV009,PRJ102,GitHub,commit,2026-12-17T09:49:40.000000,,cognistream-api,,,active,,Valid
+EVT00132,DEV006,PRJ102,GitHub,pull_request,2026-12-01T10:55:09.000000,,cognistream-dashboard,,,active,,Valid
+EVT01246,DEV001,PRJ101,IDE,file_save,2026-12-01T16:06:32.000000,SES0102,VS Code,13.0,,active,Java,Valid
+EVT00795,DEV008,PRJ103,Slack,notification,2026-12-09T13:58:55.000000,,#development,,Meeting,active,,Valid
+EVT01014,DEV007,PRJ101,GitHub,push,2026-12-09T11:59:09.000000,,data-pipeline,,,active,,Valid
+EVT01039,DEV002,PRJ101,Slack,mention,2026-12-05T15:48:36.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00466,DEV009,PRJ102,IDE,coding_start,2026-12-13T11:33:25.000000,SES0091,Jupyter Notebook,,,active,SQL,Valid
+EVT00535,DEV003,PRJ101,GitHub,code_review,2026-12-20T13:49:39.000000,,data-pipeline,5.0,,active,,Valid
+EVT00789,DEV007,PRJ102,GitHub,code_review,2026-12-09T17:38:27.000000,,cognistream-dashboard,28.0,,active,,Valid
+EVT00392,DEV002,PRJ102,IDE,coding_resume,2026-12-02T18:37:37.000000,SES0159,VS Code,19.0,,active,Java,Valid
+EVT00624,DEV001,PRJ103,GitHub,commit,2026-12-18T13:07:55.000000,,cognistream-api,2.0,,active,,Valid
+EVT00913,DEV003,PRJ101,IDE,file_save,2026-12-20T09:11:18.000000,SES0032,VS Code,9.0,,active,Java,Valid
+EVT01469,DEV007,PRJ102,GitHub,commit,2026-12-05T12:32:04.000000,,,41.0,,active,,Valid
+EVT01442,DEV002,PRJ102,GitHub,commit,2026-12-19T19:43:24.000000,,cognistream-dashboard,,,active,,Valid
+EVT01470,DEV001,PRJ102,Slack,notification,2026-12-03T11:38:33.000000,,#code-review,11.0,Meeting,active,,Valid
+EVT01482,DEV004,PRJ102,IDE,coding_start,2026-12-19T18:11:17.000000,SES0175,PyCharm,,,active,JavaScript,Valid
+EVT00044,DEV006,PRJ103,Slack,message,2026-12-11T18:54:07.000000,,#code-review,,Code review request,active,,Valid
+EVT00095,DEV004,PRJ102,GitHub,code_review,2026-12-02T13:47:30.000000,,cognistream-dashboard,,,active,,Valid
+EVT00225,DEV004,PRJ103,IDE,coding_stop,2026-12-18T10:10:20.000000,SES0134,PyCharm,114.0,,stopped,Python,Valid
+EVT00024,DEV001,PRJ103,Slack,message,2026-12-18T08:05:59.000000,,#development,,Meeting,active,,Valid
+EVT01117,DEV003,PRJ102,IDE,coding_pause,2026-12-02T16:58:33.000000,SES0011,Jupyter Notebook,87.0,Slack notification,paused,Python,Valid
+EVT00805,DEV008,PRJ103,IDE,coding_start,2026-12-21T13:28:44.000000,SES0112,VS Code,,,active,Python,Valid
+EVT00541,DEV005,PRJ101,GitHub,commit,2026-12-07T16:06:06.000000,,data-pipeline,,,active,,Valid
+EVT01357,DEV008,PRJ101,Slack,mention,2026-12-06T15:00:20.000000,,#project-cognistream,,None,active,,Valid
+EVT00404,DEV009,PRJ102,Slack,message,2026-12-20T17:44:08.000000,,#code-review,,Slack notification,active,,Valid
+EVT01042,DEV005,PRJ101,Slack,mention,2026-12-13T18:56:45.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00722,DEV009,PRJ103,Slack,reply,2026-12-20T11:32:36.000000,,#code-review,38.0,Slack notification,active,,Valid
+EVT01206,DEV005,PRJ102,Slack,mention,2026-12-16T10:14:40.000000,,#development,40.0,Slack notification,active,,Valid
+EVT01296,DEV010,PRJ103,Slack,mention,2026-12-17T11:36:48.000000,,#development,999.0,Code review request,active,,Suspicious
+EVT00675,DEV001,PRJ103,GitHub,push,2026-12-19T08:17:08.000000,,cognistream-dashboard,30.0,,active,,Valid
+EVT00755,DEV007,PRJ103,IDE,coding_start,2026-12-05T11:07:36.000000,SES0129,PyCharm,,,active,Python,Valid
+EVT01427,DEV006,PRJ101,IDE,file_save,2026-12-04T11:37:19.000000,SES0130,PyCharm,12.0,,active,SQL,Valid
+EVT01401,DEV009,PRJ102,Slack,mention,2026-12-11T10:16:21.000000,,#code-review,,Email,active,,Valid
+EVT00396,DEV007,PRJ102,GitHub,code_review,2026-12-14T15:24:00.000000,,data-pipeline,13.0,,active,,Valid
+EVT01159,DEV002,PRJ103,Slack,message,2026-12-19T18:32:47.000000,,#code-review,,Meeting,active,,Valid
+EVT01047,DEV005,PRJ101,GitHub,code_review,2026-12-03T13:08:11.000000,,cognistream-dashboard,,,active,,Valid
+EVT00217,DEV005,PRJ101,IDE,coding_resume,2026-12-04T13:10:46.000000,SES0118,PyCharm,166.0,,active,SQL,Valid
+EVT00933,DEV007,PRJ101,GitHub,code_review,2026-12-10T17:34:09.000000,,cognistream-api,,,active,,Valid
+EVT01248,DEV005,PRJ101,IDE,file_save,2026-12-03T09:32:46.000000,SES0107,PyCharm,1.0,,active,Python,Valid
+EVT00285,DEV010,PRJ101,Slack,notification,2026-12-10T17:37:05.000000,,#development,,Code review request,active,,Valid
+EVT01381,DEV006,PRJ101,IDE,file_save,2026-12-05T15:07:53.000000,SES0097,PyCharm,1.0,,active,Java,Valid
+EVT00199,DEV010,PRJ103,IDE,file_save,2026-12-13T16:02:02.000000,SES0010,Jupyter Notebook,3.0,,active,SQL,Valid
+EVT00842,DEV007,PRJ102,Slack,mention,2026-12-03T09:06:34.000000,,#project-cognistream,10.0,Meeting,active,,Valid
+EVT00989,DEV005,PRJ101,IDE,file_save,2026-12-04T14:14:24.000000,SES0027,VS Code,13.0,,active,Python,Valid
+EVT00700,DEV008,PRJ102,GitHub,push,2026-12-03T13:03:38.000000,,data-pipeline,,,active,,Valid
+EVT01359,DEV004,PRJ101,GitHub,commit,2026-12-10T16:19:20.000000,,cognistream-dashboard,,,active,,Valid
+EVT00543,DEV006,PRJ103,IDE,coding_stop,2026-12-15T19:42:27.000000,SES0027,PyCharm,43.0,,stopped,JavaScript,Valid
+EVT00073,DEV006,PRJ101,GitHub,push,2026-12-18T19:11:12.000000,,cognistream-dashboard,31.0,,active,,Valid
+EVT00333,DEV002,PRJ101,Slack,reply,2026-12-05T17:06:09.000000,,#project-cognistream,,Email,active,,Valid
+EVT01353,DEV006,PRJ103,GitHub,commit,2026-12-03T11:30:07.000000,,cognistream-dashboard,,,active,,Valid
+EVT01342,DEV003,PRJ101,GitHub,commit,2026-12-17T12:01:14.000000,,data-pipeline,,,active,,Valid
+EVT00137,DEV005,PRJ101,GitHub,push,2026-12-05T12:18:20.000000,,data-pipeline,32.0,,active,,Valid
+EVT01152,DEV007,PRJ102,GitHub,code_review,2026-12-04T12:58:19.000000,,cognistream-api,,,active,,Valid
+EVT00505,DEV008,PRJ102,Slack,mention,2026-12-09T16:54:36.000000,,#development,7.0,Meeting,active,,Valid
+EVT00443,DEV008,PRJ101,IDE,coding_resume,2026-12-10T18:12:20.000000,SES0132,VS Code,22.0,,active,Python,Valid
+EVT01123,DEV010,PRJ102,IDE,file_save,2026-12-04T10:20:55.000000,SES0038,PyCharm,13.0,,active,Java,Valid
+EVT00278,DEV002,PRJ101,GitHub,code_review,2026-12-05T13:19:21.000000,,cognistream-api,,,active,,Valid
+EVT01205,DEV004,PRJ102,IDE,coding_stop,2026-12-02T17:05:17.000000,SES0157,VS Code,142.0,,stopped,SQL,Valid
+EVT01060,DEV007,PRJ101,GitHub,pull_request,2026-12-09T09:06:04.000000,,cognistream-dashboard,,,active,,Valid
+EVT01255,DEV009,PRJ103,GitHub,code_review,2026-12-19T11:03:49.000000,,cognistream-dashboard,,,active,,Valid
+EVT00792,DEV004,PRJ103,IDE,coding_pause,2026-12-14T12:36:03.000000,SES0142,PyCharm,20.0,Slack notification,paused,Python,Valid
+EVT00361,DEV010,PRJ102,GitHub,push,2026-12-06T08:06:21.000000,,cognistream-dashboard,,,active,,Valid
+EVT01436,DEV008,PRJ103,Slack,notification,2026-12-14T09:10:01.000000,,#code-review,,None,active,,Valid
+EVT00644,DEV001,PRJ102,GitHub,commit,2026-12-04T16:06:43.000000,,cognistream-api,,,active,,Valid
+EVT00840,DEV009,PRJ101,IDE,coding_start,2026-12-01T12:50:13.000000,,VS Code,,,active,Java,Valid
+EVT00850,DEV004,PRJ103,Slack,mention,2026-12-17T12:02:10.000000,,#development,,None,active,,Valid
+EVT00046,DEV010,PRJ103,IDE,file_save,2026-12-10T14:35:53.000000,SES0001,VS Code,5.0,,active,SQL,Valid
+EVT01459,DEV005,PRJ101,GitHub,commit,2026-12-08T18:52:58.000000,,cognistream-api,,,active,,Valid
+EVT00074,DEV010,PRJ102,IDE,coding_stop,2026-12-04T11:18:14.000000,SES0093,VS Code,46.0,,stopped,SQL,Valid
+EVT01400,DEV004,PRJ103,Slack,mention,2026-12-19T14:28:13.000000,,#code-review,,Code review request,active,,Valid
+EVT01243,DEV010,PRJ103,Slack,commit,2026-12-11T10:38:34.000000,,cognistream-dashboard,2.0,,active,,Valid
+EVT01167,DEV001,PRJ103,Slack,mention,2026-12-21T18:39:28.000000,,#project-cognistream,23.0,Meeting,active,,Valid
+EVT00100,DEV002,PRJ102,GitHub,commit,2026-12-06T19:19:57.000000,,cognistream-api,21.0,,active,,Valid
+EVT00376,DEV004,PRJ101,IDE,coding_start,2026-12-10T19:28:49.000000,SES0083,PyCharm,,,active,SQL,Valid
+EVT00529,DEV001,PRJ101,IDE,coding_pause,2026-12-09T17:07:25.000000,SES0063,PyCharm,3.0,Slack notification,paused,Java,Valid
+EVT01048,DEV008,PRJ103,Slack,notification,2026-12-14T17:50:40.000000,,#project-cognistream,42.0,Meeting,active,,Valid
+EVT00380,DEV009,PRJ102,GitHub,code_review,2026-12-21T09:43:01.000000,,data-pipeline,32.0,,active,,Valid
+EVT00130,DEV002,PRJ102,IDE,file_save,2026-12-18T13:07:48.000000,SES0072,Jupyter Notebook,10.0,,active,JavaScript,Valid
+EVT00399,DEV009,PRJ103,IDE,coding_resume,2026-12-17T13:27:56.000000,SES0176,Jupyter Notebook,,,active,SQL,Valid
+EVT00575,DEV007,PRJ102,IDE,file_save,2026-12-16T10:10:12.000000,SES0058,VS Code,1.0,,active,Java,Valid
+EVT00963,DEV009,PRJ103,IDE,file_save,2026-12-20T17:14:06.000000,SES0102,Jupyter Notebook,1.0,,active,Java,Valid
+EVT00455,DEV006,PRJ103,Slack,notification,2026-12-10T19:37:09.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00808,DEV010,PRJ101,IDE,file_save,2026-12-10T19:47:05.000000,SES0171,VS Code,8.0,,active,JavaScript,Valid
+EVT00175,DEV001,PRJ101,IDE,coding_pause,2026-12-21T14:23:32.000000,SES0174,PyCharm,41.0,Slack notification,paused,JavaScript,Valid
+EVT00591,DEV009,PRJ101,IDE,coding_stop,2026-12-15T19:37:23.000000,SES0010,Jupyter Notebook,24.0,,stopped,SQL,Valid
+EVT00357,DEV004,PRJ103,GitHub,push,2026-12-03T13:16:50.000000,,cognistream-api,1.0,,active,,Valid
+EVT00506,DEV008,PRJ103,GitHub,pull_request,2026-12-04T15:47:21.000000,,data-pipeline,24.0,,active,,Valid
+EVT01192,DEV005,PRJ101,Slack,reply,2026-12-20T14:30:42.000000,,#project-cognistream,5.0,Slack notification,active,,Valid
+EVT00141,DEV004,PRJ102,Slack,message,2026-12-19T14:33:05.000000,,#code-review,,Code review request,active,,Valid
+EVT01136,DEV006,PRJ103,GitHub,push,2026-12-10T19:38:18.000000,,cognistream-api,,,active,,Valid
+EVT00713,DEV002,PRJ103,Slack,reply,2026-12-06T16:20:55.000000,,#project-cognistream,44.0,Code review request,active,,Valid
+EVT00702,DEV006,PRJ103,Slack,notification,2026-12-20T16:03:58.000000,,#development,,Email,active,,Valid
+EVT00562,DEV001,PRJ102,IDE,file_save,2026-12-19T18:33:02.000000,SES0066,Jupyter Notebook,3.0,,active,Python,Valid
+EVT01169,DEV003,PRJ103,Slack,message,2026-12-05T13:41:46.000000,,#code-review,,Email,active,,Valid
+EVT01382,DEV007,PRJ101,IDE,file_save,2026-12-15T15:25:12.000000,SES0053,PyCharm,13.0,,active,Java,Valid
+EVT00292,DEV005,PRJ103,GitHub,commit,2026-12-12T16:52:48.000000,,data-pipeline,29.0,,active,,Valid
+EVT00316,DEV009,PRJ101,GitHub,commit,2026-12-05T16:20:25.000000,,data-pipeline,,,active,,Valid
+EVT00437,DEV001,PRJ102,GitHub,pull_request,2026-12-15T19:59:09.000000,,data-pipeline,21.0,,active,,Valid
+EVT01181,DEV007,PRJ103,IDE,coding_pause,2026-12-12T09:55:55.000000,SES0041,PyCharm,74.0,Slack notification,paused,JavaScript,Valid
+EVT00022,DEV002,PRJ101,Slack,message,2026-12-13T19:21:51.000000,,#development,,Meeting,active,,Valid
+EVT00383,DEV001,PRJ103,IDE,coding_stop,2026-12-01T15:58:08.000000,SES0166,VS Code,45.0,,stopped,Python,Valid
+EVT00257,DEV006,PRJ101,IDE,file_save,2026-12-07T17:09:48.000000,SES0102,Jupyter Notebook,15.0,,active,Python,Valid
+EVT01424,DEV007,PRJ102,GitHub,pull_request,2026-12-06T15:54:05.000000,,data-pipeline,40.0,,active,,Valid
+EVT00325,DEV006,PRJ101,IDE,coding_stop,2026-12-17T18:57:03.000000,SES0046,Jupyter Notebook,58.0,,stopped,Python,Valid
+EVT00351,DEV010,PRJ103,GitHub,push,2026-12-05T09:54:33.000000,,cognistream-api,,,active,,Valid
+EVT00555,DEV009,PRJ102,GitHub,code_review,2026-12-05T10:30:35.000000,,data-pipeline,26.0,,active,,Valid
+EVT01287,DEV005,PRJ101,GitHub,push,2026-12-06T12:16:44.000000,,cognistream-api,,,active,,Valid
+EVT00019,DEV001,PRJ101,GitHub,push,2026-12-21T08:14:04.000000,,cognistream-dashboard,,,active,,Valid
+EVT01321,DEV010,PRJ102,IDE,coding_resume,2026-12-21T17:21:34.000000,SES0100,Jupyter Notebook,122.0,,active,Python,Valid
+EVT01172,DEV010,PRJ103,IDE,coding_pause,2026-12-13T09:02:01.000000,SES0041,Jupyter Notebook,60.0,Slack notification,paused,Python,Valid
+EVT01211,DEV006,PRJ101,IDE,file_save,2026-12-10T10:58:37.000000,SES0007,Jupyter Notebook,2.0,,active,JavaScript,Valid
+EVT00868,DEV002,PRJ101,Slack,notification,2026-12-02T16:03:18.000000,,#development,,Email,active,,Valid
+EVT01236,DEV003,PRJ101,GitHub,push,2026-12-14T19:16:39.000000,,data-pipeline,,,active,,Valid
+EVT00233,DEV004,PRJ101,IDE,coding_start,2026-12-03T09:38:02.000000,SES0115,VS Code,,,active,Python,Valid
+EVT00055,DEV007,PRJ101,Slack,notification,2026-12-07T14:24:57.000000,,#code-review,,Slack notification,active,,Valid
+EVT00231,DEV001,PRJ101,Slack,reply,2026-12-10T15:43:46.000000,,#project-cognistream,,None,active,,Valid
+EVT00649,DEV010,PRJ102,IDE,file_save,2026-12-06T18:31:06.000000,,VS Code,9.0,,active,Java,Valid
+EVT00045,DEV006,PRJ102,Slack,notification,2026-12-10T16:08:12.000000,,#code-review,,Email,active,,Valid
+EVT00838,DEV001,PRJ103,GitHub,push,2026-12-21T19:19:35.000000,,data-pipeline,,,active,,Valid
+EVT00439,DEV009,PRJ101,GitHub,push,2026-12-17T10:26:34.000000,,cognistream-api,,,active,,Valid
+EVT00567,DEV005,PRJ101,IDE,coding_stop,2026-12-21T12:56:24.000000,SES0008,VS Code,143.0,,stopped,SQL,Valid
+EVT00549,DEV004,PRJ102,GitHub,push,2026-12-10T09:36:25.000000,,cognistream-api,,,active,,Valid
+EVT01031,DEV003,PRJ102,GitHub,pull_request,2026-12-01T16:42:55.000000,,data-pipeline,,,active,,Valid
+EVT00827,DEV007,PRJ103,GitHub,push,2026-12-08T09:20:33.000000,,cognistream-dashboard,,,active,,Valid
+EVT00489,DEV004,PRJ103,Slack,mention,2026-12-07T15:59:25.000000,,#development,,Code review request,active,,Valid
+EVT00576,DEV004,PRJ103,IDE,coding_resume,2026-12-07T11:04:11.000000,SES0113,PyCharm,158.0,,active,Java,Valid
+EVT01121,DEV006,PRJ103,GitHub,push,2026-12-01T19:55:03.000000,,cognistream-api,3.0,,active,,Valid
+EVT00039,DEV005,PRJ101,IDE,file_save,2026-12-04T14:55:02.000000,SES0121,Jupyter Notebook,4.0,,active,JavaScript,Valid
+EVT00104,DEV010,PRJ102,GitHub,pull_request,2026-12-21T14:44:16.000000,,cognistream-dashboard,,,active,,Valid
+EVT00809,DEV002,PRJ102,GitHub,code_review,2026-12-16T12:15:13.000000,,cognistream-api,,,active,,Valid
+EVT01492,DEV001,PRJ103,IDE,coding_resume,2026-12-19T14:10:23.000000,SES0065,PyCharm,50.0,,active,SQL,Valid
+EVT00540,DEV006,PRJ103,Slack,message,2026-12-14T13:50:45.000000,,#code-review,,Code review request,active,,Valid
+EVT00865,DEV010,PRJ103,Slack,message,2026-12-11T12:15:06.000000,,#development,,Code review request,active,,Valid
+EVT00686,DEV003,PRJ102,GitHub,push,2026-12-08T16:07:41.000000,,data-pipeline,,,active,,Valid
+EVT01082,DEV001,PRJ103,Slack,notification,2026-12-20T11:04:46.000000,,#development,,None,active,,Valid
+EVT01134,DEV002,PRJ101,IDE,file_save,2026-12-04T08:57:02.000000,SES0148,VS Code,5.0,,active,JavaScript,Valid
+EVT01419,DEV001,PRJ103,IDE,coding_resume,2026-12-04T17:53:50.000000,SES0165,VS Code,26.0,,active,Python,Valid
+EVT01455,DEV002,PRJ102,IDE,file_save,2026-12-19T19:57:36.000000,SES0139,PyCharm,3.0,,active,SQL,Valid
+EVT00633,DEV010,PRJ103,Slack,notification,2026-12-11T14:22:51.000000,,#code-review,11.0,Slack notification,active,,Valid
+EVT00638,DEV007,PRJ101,IDE,coding_resume,2026-12-15T19:40:10.000000,SES0054,VS Code,148.0,,active,SQL,Valid
+EVT00243,DEV006,PRJ102,IDE,coding_stop,2026-12-13T15:34:41.000000,SES0092,Jupyter Notebook,79.0,,stopped,SQL,Valid
+EVT00905,DEV010,PRJ101,GitHub,code_review,2026-12-17T13:58:36.000000,,cognistream-dashboard,,,active,,Valid
+EVT00499,DEV009,PRJ101,IDE,coding_resume,2026-12-17T13:25:55.000000,SES0176,VS Code,45.0,,active,Java,Valid
+EVT00903,DEV004,PRJ101,IDE,coding_resume,2026-12-07T12:27:52.000000,SES0171,PyCharm,122.0,,active,JavaScript,Valid
+EVT00324,DEV009,PRJ103,GitHub,commit,2026-12-21T14:14:20.000000,,cognistream-dashboard,21.0,,active,,Valid
+EVT00955,DEV007,PRJ102,IDE,coding_start,2026-12-20T11:45:09.000000,SES0134,VS Code,,,active,Python,Valid
+EVT00612,DEV008,PRJ103,IDE,coding_stop,2026-12-12T12:21:52.000000,SES0051,Jupyter Notebook,172.0,,stopped,Python,Valid
+EVT01085,DEV010,PRJ102,IDE,file_save,2026-12-07T13:13:12.000000,SES0174,,10.0,,active,Python,Valid
+EVT00431,DEV003,PRJ102,GitHub,pull_request,2026-12-09T10:53:03.000000,,,,,active,,Valid
+EVT00985,DEV007,PRJ102,Slack,reply,2026-12-03T12:43:27.000000,,#code-review,,Meeting,active,,Valid
+EVT01454,DEV002,PRJ102,Slack,notification,2026-12-18T15:39:24.000000,,#code-review,19.0,Slack notification,active,,Valid
+EVT00677,DEV004,PRJ101,IDE,coding_stop,2026-12-14T16:31:55.000000,SES0056,Jupyter Notebook,152.0,,stopped,Java,Valid
+EVT00735,DEV007,PRJ101,Slack,message,2026-12-13T15:20:54.000000,,#development,,Email,active,,Valid
+EVT01229,DEV009,PRJ103,IDE,coding_start,2026-12-07T08:31:53.000000,SES0007,VS Code,,,active,SQL,Valid
+EVT00452,DEV003,PRJ101,Slack,reply,2026-12-08T17:53:16.000000,,#development,12.0,None,active,,Valid
+EVT00658,DEV001,PRJ101,Slack,notification,2026-12-11T08:21:50.000000,,#development,,Email,active,,Valid
+EVT00530,DEV002,PRJ101,IDE,coding_pause,2026-12-06T15:05:43.000000,SES0159,Jupyter Notebook,87.0,Slack notification,paused,Python,Valid
+EVT00768,DEV008,PRJ101,GitHub,commit,2026-12-09T19:54:10.000000,,cognistream-dashboard,40.0,,active,,Valid
+EVT00460,DEV009,PRJ102,IDE,coding_stop,2026-12-21T10:23:25.000000,SES0058,VS Code,151.0,,stopped,SQL,Valid
+EVT00867,DEV001,PRJ102,GitHub,commit,2026-12-11T19:04:50.000000,,cognistream-api,29.0,,active,,Valid
+EVT00072,DEV007,PRJ103,IDE,coding_pause,2026-12-18T13:22:44.000000,SES0117,VS Code,70.0,Code review request,paused,SQL,Valid
+EVT01217,DEV009,PRJ101,IDE,file_save,2026-12-14T18:37:42.000000,SES0036,Jupyter Notebook,10.0,,active,SQL,Valid
+EVT00542,DEV009,PRJ103,Slack,reply,2026-12-08T17:40:11.000000,,#project-cognistream,,None,active,,Valid
+EVT01337,DEV002,PRJ102,IDE,coding_resume,2026-12-09T19:34:07.000000,SES0156,Jupyter Notebook,166.0,,active,Python,Valid
+EVT01027,DEV009,PRJ103,GitHub,code_review,2026-12-17T12:19:54.000000,,data-pipeline,18.0,,active,,Valid
+EVT00969,DEV002,PRJ101,IDE,coding_resume,2026-12-11T17:55:51.000000,SES0014,PyCharm,78.0,,active,Java,Valid
+EVT01484,DEV009,PRJ103,IDE,coding_stop,2026-12-21T08:43:06.000000,SES0017,VS Code,22.0,,stopped,Python,Valid
+EVT00508,DEV008,PRJ101,Slack,notification,2026-12-13T17:18:29.000000,,#development,,Meeting,active,,Valid
+EVT00949,DEV007,PRJ103,Slack,message,2026-12-17T12:59:31.000000,,#code-review,,Code review request,active,,Valid
+EVT01489,DEV007,PRJ102,IDE,coding_resume,2026-12-06T08:37:44.000000,SES0093,Jupyter Notebook,113.0,,active,JavaScript,Valid
+EVT00641,DEV001,PRJ101,IDE,coding_stop,2026-12-18T18:22:54.000000,SES0111,Jupyter Notebook,157.0,,stopped,SQL,Valid
+EVT00689,DEV002,PRJ101,Slack,mention,2026-12-15T09:05:25.000000,,#development,,Code review request,active,,Valid
+EVT00767,DEV007,PRJ102,Slack,reply,2026-12-19T11:01:01.000000,,#code-review,,None,active,,Valid
+EVT01415,DEV002,PRJ103,GitHub,commit,2026-12-20T17:55:23.000000,,cognistream-dashboard,43.0,,active,,Valid
+EVT00125,DEV009,PRJ103,Slack,notification,2026-12-14T09:50:44.000000,,#code-review,42.0,None,active,,Valid
+EVT00224,DEV009,PRJ102,IDE,coding_start,2026-12-17T19:23:04.000000,SES0145,VS Code,,,active,Python,Valid
+EVT00814,DEV005,PRJ103,IDE,file_save,2026-12-15T16:31:46.000000,SES0026,Jupyter Notebook,3.0,,active,SQL,Valid
+EVT00427,DEV010,PRJ103,IDE,coding_resume,2026-12-08T12:25:21.000000,SES0076,VS Code,116.0,,active,JavaScript,Valid
+EVT00895,DEV004,PRJ103,IDE,coding_resume,2026-12-19T16:48:29.000000,SES0119,Jupyter Notebook,88.0,,active,Python,Valid
+EVT00129,DEV001,PRJ102,IDE,coding_resume,2026-12-20T12:22:06.000000,SES0148,VS Code,,,active,JavaScript,Valid
+EVT01500,DEV006,PRJ103,IDE,coding_resume,2026-12-04T17:07:03.000000,SES0036,VS Code,52.0,,active,Python,Valid
+EVT00310,DEV005,PRJ103,IDE,file_save,2026-12-03T11:35:38.000000,SES0154,PyCharm,12.0,,active,,Valid
+EVT00352,DEV010,PRJ101,Slack,notification,2026-12-11T12:20:08.000000,,#code-review,,Email,active,,Valid
+EVT00835,DEV010,PRJ102,Slack,mention,2026-12-11T14:30:53.000000,,#development,,None,active,,Valid
+EVT00667,DEV010,PRJ103,GitHub,push,2026-12-02T17:11:45.000000,,cognistream-api,,,active,,Valid
+EVT00940,DEV001,PRJ101,GitHub,push,2026-12-03T18:45:58.000000,,data-pipeline,,,active,,Valid
+EVT00741,DEV006,PRJ101,IDE,coding_start,2026-12-01T16:20:02.000000,SES0118,PyCharm,,,active,Java,Valid
+EVT01370,DEV001,PRJ101,Slack,mention,2026-12-03T19:45:47.000000,,#code-review,24.0,Email,active,,Valid
+EVT01449,DEV005,PRJ101,IDE,coding_pause,2026-12-12T18:11:37.000000,SES0133,VS Code,43.0,Slack notification,paused,Java,Valid
+EVT00557,DEV002,PRJ103,IDE,coding_start,2026-12-14T14:23:22.000000,SES0049,Jupyter Notebook,,,active,SQL,Valid
+EVT00131,DEV010,PRJ103,IDE,coding_stop,2026-12-21T16:01:38.000000,SES0169,VS Code,178.0,,stopped,SQL,Valid
+EVT00902,DEV003,PRJ102,GitHub,commit,2026-12-14T14:10:07.000000,,cognistream-dashboard,27.0,,active,,Valid
+EVT01179,DEV008,PRJ102,IDE,coding_start,2026-12-21T14:55:04.000000,SES0146,VS Code,,,active,Python,Valid
+EVT00660,DEV010,PRJ101,IDE,coding_resume,2026-12-08T19:41:08.000000,SES0004,Jupyter Notebook,999.0,,active,Python,Suspicious
+EVT01068,DEV004,PRJ101,IDE,coding_resume,2026-12-20T17:04:09.000000,SES0146,VS Code,161.0,,active,Java,Valid
+EVT00165,DEV010,PRJ103,GitHub,code_review,2026-12-01T18:32:36.000000,,cognistream-dashboard,10.0,,active,,Valid
+EVT00904,DEV010,PRJ101,IDE,coding_pause,2026-12-17T19:43:29.000000,SES0071,Jupyter Notebook,52.0,Slack notification,paused,JavaScript,Valid
+EVT00301,DEV004,PRJ102,Slack,notification,2026-12-09T13:53:18.000000,,#code-review,37.0,Meeting,active,,Valid
+EVT00946,DEV005,PRJ102,IDE,file_save,2026-12-15T18:58:39.000000,,VS Code,14.0,,active,JavaScript,Valid
+EVT01267,DEV005,PRJ101,GitHub,push,2026-12-09T17:06:08.000000,,data-pipeline,,,active,,Valid
+EVT00533,DEV008,PRJ101,IDE,coding_stop,2026-12-19T10:34:22.000000,SES0083,PyCharm,120.0,,stopped,SQL,Valid
+EVT00337,DEV002,PRJ101,GitHub,code_review,2026-12-04T08:03:53.000000,,cognistream-api,,,active,,Valid
+EVT00150,DEV010,PRJ101,Slack,mention,2026-12-21T18:21:04.000000,,#project-cognistream,36.0,Email,active,,Valid
+EVT00375,DEV004,PRJ101,Slack,mention,2026-12-16T12:57:23.000000,,#project-cognistream,20.0,Code review request,active,,Valid
+EVT01142,DEV005,PRJ103,Slack,mention,2026-12-11T16:49:42.000000,,#project-cognistream,,None,active,,Valid
+EVT00183,DEV003,PRJ103,IDE,coding_stop,2026-12-03T09:19:25.000000,SES0123,Jupyter Notebook,135.0,,stopped,Java,Valid
+EVT00892,DEV006,PRJ101,GitHub,reply,2026-12-11T12:19:47.000000,,#development,,Code review request,active,,Valid
+EVT00488,DEV009,PRJ101,Slack,reply,2026-12-03T09:35:18.000000,,#code-review,,None,active,,Valid
+EVT01491,DEV003,PRJ101,Slack,notification,2026-12-07T18:20:18.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00665,DEV003,PRJ101,GitHub,code_review,2026-12-16T09:00:00.000000,,data-pipeline,6.0,,active,,Valid
+EVT00170,DEV005,PRJ103,IDE,coding_pause,2026-12-13T16:30:16.000000,SES0010,Jupyter Notebook,166.0,Meeting,paused,SQL,Valid
+EVT01050,DEV002,PRJ101,Slack,reply,2026-12-12T08:13:54.000000,,#development,36.0,Email,active,,Valid
+EVT00407,DEV002,PRJ103,GitHub,commit,2026-12-16T10:05:49.000000,,data-pipeline,,,active,,Valid
+EVT00864,DEV007,PRJ101,IDE,file_save,2026-12-08T11:10:21.000000,SES0080,VS Code,2.0,,active,Python,Valid
+EVT01487,DEV003,PRJ102,GitHub,push,2026-12-04T16:58:39.000000,,data-pipeline,,,active,,Valid
+EVT00440,DEV006,PRJ102,Slack,reply,2026-12-12T12:13:48.000000,,#code-review,,Email,active,,Valid
+EVT00947,DEV002,PRJ102,GitHub,code_review,2026-12-03T13:01:37.000000,,data-pipeline,32.0,,active,,Valid
+EVT00283,DEV010,PRJ101,IDE,coding_start,2026-12-18T10:23:20.000000,SES0051,VS Code,,,active,Java,Valid
+EVT01080,DEV007,PRJ103,GitHub,code_review,2026-12-07T18:57:16.000000,,cognistream-api,4.0,,active,,Valid
+EVT00037,DEV006,PRJ101,Slack,message,2026-12-08T18:06:22.000000,,#code-review,,Email,active,,Valid
+EVT00692,DEV009,PRJ103,GitHub,push,2026-12-11T14:37:21.000000,,cognistream-dashboard,,,active,,Valid
+EVT00495,DEV008,PRJ103,IDE,file_save,2026-12-07T11:47:15.000000,SES0068,VS Code,4.0,,active,JavaScript,Valid
+EVT00816,DEV005,PRJ102,Slack,message,2026-12-14T13:40:42.000000,,#development,34.0,Email,active,,Valid
+EVT00076,DEV005,PRJ102,IDE,coding_stop,2026-12-16T15:21:11.000000,SES0014,VS Code,65.0,,stopped,Java,Valid
+EVT01476,DEV006,PRJ103,IDE,file_save,2026-12-01T14:51:19.000000,SES0037,Jupyter Notebook,1.0,,active,Java,Valid
+EVT00384,DEV005,PRJ102,GitHub,pull_request,2026-12-13T13:29:16.000000,,data-pipeline,,,active,,Valid
+EVT00219,DEV006,PRJ101,IDE,coding_stop,2026-12-13T18:06:11.000000,SES0036,VS Code,123.0,,stopped,SQL,Valid
+EVT01486,DEV010,PRJ102,IDE,coding_pause,2026-12-19T15:30:21.000000,SES0045,PyCharm,75.0,Code review request,paused,Python,Valid
+EVT01352,DEV003,PRJ103,IDE,coding_start,2026-12-10T08:13:14.000000,SES0063,Jupyter Notebook,,,active,Java,Valid
+EVT00623,DEV007,PRJ103,IDE,coding_pause,2026-12-12T09:37:00.000000,SES0157,Jupyter Notebook,131.0,Email,paused,JavaScript,Valid
+EVT01007,DEV006,PRJ103,IDE,coding_start,2026-12-07T09:12:18.000000,SES0011,Jupyter Notebook,,,active,JavaScript,Valid
+EVT00617,DEV004,PRJ103,Slack,notification,2026-12-08T16:10:30.000000,,#development,,Code review request,active,,Valid
+EVT01095,DEV007,PRJ101,IDE,coding_stop,2026-12-21T14:46:11.000000,SES0104,Jupyter Notebook,82.0,,stopped,JavaScript,Valid
+EVT00461,DEV007,PRJ102,Slack,message,2026-12-17T08:42:15.000000,,#code-review,,None,active,,Valid
+EVT00472,DEV008,PRJ101,Slack,notification,2026-12-08T14:38:09.000000,,#code-review,,Meeting,active,,Valid
+EVT00890,DEV006,PRJ102,Slack,notification,2026-12-13T08:11:28.000000,,#project-cognistream,42.0,Slack notification,active,,Valid
+EVT00582,DEV007,PRJ102,GitHub,push,2026-12-11T15:01:11.000000,,data-pipeline,,,active,,Valid
+EVT01327,DEV005,PRJ101,IDE,coding_stop,2026-12-06T19:25:35.000000,SES0105,Jupyter Notebook,91.0,,stopped,JavaScript,Valid
+EVT00680,DEV008,PRJ102,Slack,message,2026-12-08T09:35:48.000000,,#development,27.0,Meeting,active,,Valid
+EVT01227,DEV003,PRJ101,GitHub,pull_request,2026-12-10T12:31:28.000000,,cognistream-dashboard,11.0,,active,,Valid
+EVT00664,DEV007,PRJ101,GitHub,push,2026-12-12T16:10:28.000000,,cognistream-api,38.0,,active,,Valid
+EVT01458,DEV002,PRJ103,IDE,coding_pause,2026-12-07T15:13:36.000000,SES0164,Jupyter Notebook,157.0,Slack notification,paused,Python,Valid
+EVT01331,DEV010,PRJ101,Slack,message,2026-12-05T17:39:32.000000,,#code-review,,None,active,,Valid
+EVT00802,DEV007,PRJ102,GitHub,code_review,2026-12-19T17:46:35.000000,,cognistream-api,,,active,,Valid
+EVT00093,DEV006,PRJ103,IDE,coding_resume,2026-12-09T08:18:46.000000,SES0077,VS Code,151.0,,active,Java,Valid
+EVT00338,DEV006,PRJ103,GitHub,code_review,2026-12-21T18:05:37.000000,,cognistream-api,,,active,,Valid
+EVT00311,DEV004,PRJ103,GitHub,pull_request,2026-12-20T16:12:47.000000,,data-pipeline,,,active,,Valid
+EVT00811,DEV010,PRJ101,Slack,message,2026-12-04T16:14:31.000000,,#development,22.0,Code review request,active,,Valid
+EVT00189,DEV007,PRJ103,IDE,coding_stop,2026-12-21T08:31:56.000000,SES0161,PyCharm,140.0,,stopped,SQL,Valid
+EVT00091,DEV008,PRJ103,IDE,file_save,2026-12-10T16:45:17.000000,SES0107,Jupyter Notebook,14.0,,active,Java,Valid
+EVT00085,DEV005,PRJ103,GitHub,commit,2026-12-02T10:30:33.000000,,cognistream-dashboard,,,active,,Valid
+EVT00563,DEV001,PRJ102,GitHub,pull_request,2026-12-21T08:04:24.000000,,data-pipeline,,,active,,Valid
+EVT00571,DEV003,PRJ103,IDE,coding_resume,2026-12-19T10:20:04.000000,SES0143,VS Code,137.0,,active,Python,Valid
+EVT00874,DEV001,PRJ101,IDE,file_save,2026-12-17T16:54:03.000000,SES0109,VS Code,,,active,JavaScript,Valid
+EVT01309,DEV003,PRJ101,IDE,coding_start,2026-12-11T19:37:16.000000,SES0051,Jupyter Notebook,,,active,Java,Valid
+EVT00043,DEV001,PRJ103,GitHub,code_review,2026-12-18T18:46:47.000000,,cognistream-api,,,active,,Valid
+EVT00606,DEV002,PRJ103,IDE,file_save,2026-12-05T11:46:02.000000,SES0118,VS Code,7.0,,active,Python,Valid
+EVT01388,DEV001,PRJ101,GitHub,code_review,2026-12-20T11:55:47.000000,,cognistream-dashboard,,,active,,Valid
+EVT00602,DEV001,PRJ102,IDE,coding_pause,2026-12-13T18:34:53.000000,SES0043,VS Code,147.0,None,paused,Java,Valid
+EVT00739,DEV010,PRJ101,IDE,coding_pause,2026-12-21T13:24:06.000000,SES0110,Jupyter Notebook,89.0,Code review request,paused,Java,Valid
+EVT00393,DEV009,PRJ102,Slack,notification,2026-12-14T08:55:54.000000,,#project-cognistream,13.0,Code review request,active,,Valid
+EVT00951,DEV001,PRJ102,IDE,coding_start,2026-12-13T19:53:56.000000,SES0036,PyCharm,,,active,Python,Valid
+EVT00426,DEV010,PRJ101,IDE,file_save,2026-12-05T09:24:42.000000,SES0154,PyCharm,10.0,,active,SQL,Valid
+EVT00643,DEV004,PRJ103,IDE,coding_stop,2026-12-11T18:44:11.000000,SES0081,PyCharm,141.0,,stopped,Python,Valid
+EVT01104,DEV008,PRJ103,IDE,coding_pause,2026-12-20T16:00:10.000000,SES0134,PyCharm,66.0,Slack notification,paused,JavaScript,Valid
+EVT00017,DEV003,PRJ102,IDE,coding_stop,2026-12-17T17:27:13.000000,SES0139,PyCharm,177.0,,stopped,JavaScript,Valid
+EVT01322,DEV008,PRJ101,Slack,mention,2026-12-15T19:31:13.000000,,#code-review,,Meeting,active,,Valid
+EVT00080,DEV004,PRJ101,IDE,file_save,2026-12-18T09:10:00.000000,SES0105,Jupyter Notebook,8.0,,active,Java,Valid
+EVT00004,DEV006,PRJ102,GitHub,commit,2026-12-20T12:51:02.000000,,data-pipeline,,,active,,Valid
+EVT01440,DEV006,PRJ103,IDE,coding_start,2026-12-04T09:39:04.000000,SES0136,PyCharm,,,active,Java,Valid
+EVT00715,DEV006,PRJ101,IDE,coding_resume,2026-12-04T11:09:32.000000,SES0057,Jupyter Notebook,49.0,,active,Python,Valid
+EVT01265,DEV006,PRJ103,GitHub,push,2026-12-01T11:17:18.000000,,cognistream-dashboard,,,active,,Valid
+EVT01375,DEV010,PRJ102,IDE,coding_start,2026-12-20T18:12:48.000000,SES0019,Jupyter Notebook,,,active,Java,Valid
+EVT00223,DEV006,PRJ102,IDE,coding_stop,2026-12-18T15:48:34.000000,SES0171,PyCharm,56.0,,stopped,JavaScript,Valid
+EVT01281,DEV009,PRJ101,IDE,coding_pause,2026-12-13T14:53:42.000000,SES0172,,16.0,Slack notification,paused,JavaScript,Valid
+EVT01374,DEV002,PRJ103,Slack,mention,2026-12-03T17:05:35.000000,,#development,,None,active,,Valid
+EVT01493,DEV008,PRJ102,IDE,coding_start,2026-12-06T08:41:15.000000,SES0180,Jupyter Notebook,,,active,SQL,Valid
+EVT00245,DEV003,PRJ101,IDE,file_save,2026-12-09T16:59:37.000000,SES0149,Jupyter Notebook,12.0,,active,Java,Valid
+EVT01341,DEV005,PRJ102,Slack,reply,2026-12-10T19:28:21.000000,,#code-review,,Code review request,active,,Valid
+EVT00516,DEV010,PRJ102,IDE,coding_resume,2026-12-17T18:40:34.000000,SES0080,PyCharm,,,active,Java,Valid
+EVT01464,DEV007,PRJ102,Slack,mention,2026-12-18T12:18:54.000000,,#development,,Slack notification,active,,Valid
+EVT00538,DEV001,PRJ103,Slack,message,2026-12-21T14:42:31.000000,,#project-cognistream,,,active,,Valid
+EVT00010,DEV008,PRJ101,IDE,coding_resume,2026-12-09T10:15:47.000000,SES0144,PyCharm,138.0,,active,SQL,Valid
+EVT01157,DEV005,PRJ101,IDE,coding_stop,2026-12-13T10:25:42.000000,SES0002,VS Code,119.0,,stopped,Java,Valid
+EVT01081,DEV006,PRJ102,IDE,coding_resume,2026-12-06T11:22:26.000000,SES0124,PyCharm,122.0,,active,JavaScript,Valid
+EVT00729,DEV010,PRJ101,GitHub,code_review,2026-12-06T09:23:12.000000,,cognistream-dashboard,39.0,,active,,Valid
+EVT00618,DEV007,PRJ102,IDE,coding_stop,2026-12-19T13:34:44.000000,SES0061,PyCharm,45.0,,stopped,Python,Valid
+EVT00699,DEV008,PRJ102,IDE,coding_stop,2026-12-04T19:30:57.000000,SES0011,Jupyter Notebook,36.0,,stopped,Python,Valid
+EVT00267,DEV008,PRJ103,Slack,reply,2026-12-20T11:29:06.000000,,#project-cognistream,1.0,Email,active,,Valid
+EVT01062,DEV004,PRJ102,IDE,coding_start,2026-12-03T17:36:02.000000,SES0145,VS Code,,,active,Java,Valid
+EVT00071,DEV005,PRJ101,IDE,coding_start,2026-12-13T19:15:19.000000,SES0170,Jupyter Notebook,,,active,SQL,Valid
+EVT00052,DEV007,PRJ103,IDE,coding_stop,2026-12-15T10:47:55.000000,SES0122,VS Code,116.0,,stopped,SQL,Valid
+EVT01135,DEV004,PRJ103,Slack,mention,2026-12-13T14:25:06.000000,,#project-cognistream,45.0,Code review request,active,,Valid
+EVT01149,DEV001,PRJ102,GitHub,commit,2026-12-10T08:27:22.000000,,cognistream-api,,,active,,Valid
+EVT00467,DEV001,PRJ103,GitHub,coding_stop,2026-12-05T15:10:14.000000,SES0020,VS Code,,,stopped,SQL,Valid
+EVT00982,DEV009,PRJ102,IDE,coding_pause,2026-12-05T17:31:44.000000,SES0081,PyCharm,134.0,Code review request,paused,JavaScript,Valid
+EVT00724,DEV006,PRJ103,Slack,coding_resume,2026-12-19T10:28:43.000000,SES0028,Jupyter Notebook,47.0,,active,SQL,Valid
+EVT00972,DEV002,PRJ103,GitHub,commit,2026-12-21T13:37:27.000000,,data-pipeline,,,active,,Valid
+EVT00939,DEV001,PRJ103,Slack,mention,2026-12-21T10:16:38.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00831,DEV009,PRJ103,IDE,file_save,2026-12-04T19:13:29.000000,SES0122,PyCharm,1.0,,active,JavaScript,Valid
+EVT00228,DEV006,PRJ103,GitHub,code_review,2026-12-03T16:03:59.000000,,cognistream-dashboard,,,active,,Valid
+EVT00470,DEV003,PRJ103,GitHub,push,2026-12-17T08:57:36.000000,,cognistream-dashboard,11.0,,active,,Valid
+EVT01148,DEV005,PRJ102,IDE,file_save,2026-12-10T09:51:18.000000,SES0004,VS Code,8.0,,active,Python,Valid
+EVT01323,DEV001,PRJ103,Slack,notification,2026-12-19T09:40:31.000000,,#development,,Code review request,active,,Valid
+EVT01346,DEV010,PRJ103,IDE,file_save,2026-12-11T16:23:24.000000,SES0125,PyCharm,11.0,,active,JavaScript,Valid
+EVT00690,DEV002,PRJ103,GitHub,pull_request,2026-12-05T15:09:55.000000,,cognistream-api,41.0,,active,,Valid
+EVT00725,DEV007,PRJ101,Slack,reply,2026-12-11T09:29:07.000000,,#project-cognistream,,Email,active,,Valid
+EVT00662,DEV004,PRJ101,IDE,coding_stop,2026-12-07T14:21:51.000000,SES0174,VS Code,103.0,,stopped,SQL,Valid
+EVT00509,DEV007,PRJ103,IDE,coding_pause,2026-12-20T17:25:54.000000,SES0019,VS Code,21.0,Meeting,paused,SQL,Valid
+EVT00883,DEV006,PRJ103,Slack,mention,2026-12-14T18:15:58.000000,,#development,40.0,None,active,,Valid
+EVT00825,DEV002,PRJ101,GitHub,pull_request,2026-12-21T09:28:19.000000,,cognistream-api,,,active,,Valid
+EVT01210,DEV003,PRJ101,IDE,coding_pause,2026-12-11T17:50:23.000000,SES0086,Jupyter Notebook,105.0,Code review request,paused,Java,Valid
+EVT00810,DEV006,PRJ103,Slack,mention,2026-12-06T10:52:55.000000,,#development,,Slack notification,active,,Valid
+EVT00322,DEV008,PRJ103,Slack,message,2026-12-06T13:10:16.000000,,#code-review,,None,active,,Valid
+EVT01260,DEV007,PRJ102,IDE,coding_stop,2026-12-01T12:07:27.000000,SES0076,PyCharm,174.0,,stopped,SQL,Valid
+EVT01332,DEV006,PRJ103,IDE,coding_start,2026-12-08T10:36:40.000000,SES0121,Jupyter Notebook,,,active,Python,Valid
+EVT01156,DEV002,PRJ101,IDE,coding_resume,2026-12-20T12:50:15.000000,SES0149,VS Code,132.0,,active,SQL,Valid
+EVT01434,DEV006,PRJ103,Slack,reply,2026-12-08T16:37:08.000000,,#code-review,,Email,active,,Valid
+EVT01406,DEV009,PRJ101,Slack,reply,2026-12-12T10:06:43.000000,,#development,41.0,None,active,,Valid
+EVT01132,DEV005,PRJ102,Slack,notification,2026-12-04T08:41:24.000000,,#development,,Email,active,,Valid
+EVT01225,DEV010,PRJ103,Slack,message,2026-12-17T17:32:54.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00971,DEV010,PRJ101,IDE,coding_pause,2026-12-05T14:27:43.000000,SES0044,Jupyter Notebook,15.0,Slack notification,paused,SQL,Valid
+EVT00696,DEV003,PRJ101,Slack,mention,2026-12-18T19:02:42.000000,,#project-cognistream,23.0,Meeting,active,,Valid
+EVT01096,DEV009,PRJ101,GitHub,push,2026-12-21T17:50:25.000000,,data-pipeline,,,active,,Valid
+EVT00216,DEV006,PRJ102,GitHub,commit,2026-12-15T18:34:33.000000,,cognistream-api,,,active,,Valid
+EVT01274,DEV010,PRJ103,IDE,file_save,2026-12-07T14:23:11.000000,SES0003,Jupyter Notebook,4.0,,active,Java,Valid
+EVT00287,DEV008,PRJ103,Slack,reply,2026-12-18T19:58:41.000000,,#code-review,,Meeting,active,,Valid
+EVT00154,DEV004,PRJ101,Slack,notification,2026-12-05T10:04:18.000000,,#code-review,,Slack notification,active,,Valid
+EVT00143,DEV004,PRJ101,IDE,file_save,2026-12-05T12:12:11.000000,SES0155,VS Code,3.0,,active,Python,Valid
+EVT00711,DEV005,PRJ101,Slack,message,2026-12-19T08:09:20.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00580,DEV005,PRJ102,IDE,file_save,2026-12-13T12:49:52.000000,SES0074,Jupyter Notebook,8.0,,active,JavaScript,Valid
+EVT00454,DEV006,PRJ102,IDE,coding_resume,2026-12-05T18:41:15.000000,SES0026,VS Code,73.0,,active,Python,Valid
+EVT00320,DEV003,PRJ103,GitHub,pull_request,2026-12-09T19:56:07.000000,,cognistream-api,,,active,,Valid
+EVT01468,DEV010,PRJ101,IDE,coding_start,2026-12-05T13:55:16.000000,SES0045,Jupyter Notebook,,,active,SQL,Valid
+EVT00632,DEV009,PRJ103,IDE,coding_start,2026-12-10T17:03:57.000000,SES0088,Jupyter Notebook,,,active,Python,Valid
+EVT00656,DEV002,PRJ103,GitHub,code_review,2026-12-12T15:05:56.000000,,data-pipeline,,,active,,Valid
+EVT01273,DEV006,PRJ101,GitHub,code_review,2026-12-01T13:54:29.000000,,cognistream-dashboard,,,active,,Valid
+EVT00801,DEV004,PRJ101,IDE,coding_stop,2026-12-10T17:53:53.000000,SES0101,VS Code,14.0,,stopped,SQL,Valid
+EVT00577,DEV004,PRJ102,Slack,notification,2026-12-13T08:38:47.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00232,DEV008,PRJ102,IDE,file_save,2026-12-05T12:12:59.000000,SES0029,PyCharm,1.0,,active,Java,Valid
+EVT01174,DEV002,PRJ101,GitHub,pull_request,2026-12-03T15:48:23.000000,,cognistream-api,,,active,,Valid
+EVT00796,DEV002,PRJ102,GitHub,pull_request,2026-12-18T08:00:25.000000,,data-pipeline,11.0,,active,,Valid
+EVT01023,DEV009,PRJ102,IDE,mention,2026-12-12T15:40:45.000000,,#project-cognistream,28.0,Slack notification,active,,Valid
+EVT01407,DEV009,PRJ103,IDE,file_save,2026-12-14T11:17:03.000000,SES0103,PyCharm,5.0,,active,Java,Valid
+EVT00015,DEV009,PRJ103,Slack,reply,2026-12-01T17:20:31.000000,,#development,,Code review request,active,,Valid
+EVT01294,DEV005,PRJ103,Slack,reply,2026-12-12T17:21:30.000000,,#development,,Code review request,active,,Valid
+EVT00931,DEV005,PRJ102,Slack,reply,2026-12-19T15:40:12.000000,,#project-cognistream,31.0,Slack notification,active,,Valid
+EVT00235,DEV006,PRJ103,IDE,coding_stop,2026-12-20T18:52:20.000000,SES0061,PyCharm,78.0,,stopped,JavaScript,Valid
+EVT00957,DEV004,PRJ101,IDE,file_save,2026-12-06T18:44:05.000000,SES0028,VS Code,7.0,,active,Python,Valid
+EVT01379,DEV005,PRJ101,IDE,file_save,2026-12-04T08:34:38.000000,SES0011,PyCharm,13.0,,active,JavaScript,Valid
+EVT00210,DEV005,PRJ103,Slack,notification,2026-12-16T11:12:52.000000,,#code-review,,None,active,,Valid
+EVT00891,DEV009,PRJ103,IDE,coding_pause,2026-12-18T18:05:50.000000,SES0071,VS Code,59.0,Slack notification,paused,Python,Valid
+EVT00738,DEV010,PRJ103,GitHub,code_review,2026-12-12T12:20:03.000000,,cognistream-api,3.0,,active,,Valid
+EVT01483,DEV003,PRJ102,Slack,reply,2026-12-11T15:15:55.000000,,#project-cognistream,,Email,active,,Valid
+EVT01443,DEV006,PRJ101,IDE,file_save,2026-12-04T12:22:11.000000,SES0111,Jupyter Notebook,15.0,,active,SQL,Valid
+EVT00453,DEV008,PRJ103,IDE,coding_stop,2026-12-18T09:18:42.000000,SES0018,VS Code,65.0,,stopped,Python,Valid
+EVT00124,DEV003,PRJ102,IDE,coding_start,2026-12-20T18:37:35.000000,SES0084,PyCharm,,,active,Java,Valid
+EVT01094,DEV004,PRJ103,GitHub,code_review,2026-12-13T11:39:41.000000,,cognistream-api,,,active,,Valid
+EVT01140,DEV010,PRJ103,GitHub,commit,2026-12-10T11:33:32.000000,,cognistream-api,10.0,,active,,Valid
+EVT01368,DEV002,PRJ102,Slack,mention,2026-12-05T19:04:20.000000,,#development,,Email,active,,Valid
+EVT00534,DEV003,PRJ101,IDE,coding_stop,2026-12-17T10:28:18.000000,SES0068,Jupyter Notebook,139.0,,stopped,SQL,Valid
+EVT00726,DEV001,PRJ101,IDE,coding_stop,2026-12-11T15:07:24.000000,SES0073,PyCharm,117.0,,stopped,SQL,Valid
+EVT00912,DEV008,PRJ102,IDE,coding_resume,2026-12-03T09:35:42.000000,SES0063,Jupyter Notebook,113.0,,active,JavaScript,Valid
+EVT00069,DEV005,PRJ102,Slack,mention,2026-12-09T17:44:56.000000,,#development,1.0,None,active,,Valid
+EVT01410,DEV007,PRJ103,IDE,coding_resume,2026-12-07T11:53:22.000000,SES0019,VS Code,58.0,,active,SQL,Valid
+EVT00200,DEV010,PRJ103,Slack,reply,2026-12-05T13:59:39.000000,,#code-review,26.0,None,active,,Valid
+EVT00872,DEV004,PRJ101,IDE,file_save,2026-12-02T08:08:19.000000,SES0150,Jupyter Notebook,7.0,,active,SQL,Valid
+EVT01472,DEV001,PRJ101,IDE,coding_pause,2026-12-04T18:14:00.000000,SES0098,Jupyter Notebook,1.0,None,paused,Python,Valid
+EVT00214,DEV010,PRJ101,GitHub,commit,2026-12-18T19:46:54.000000,,cognistream-api,,,active,,Valid
+EVT00687,DEV004,PRJ102,IDE,file_save,2026-12-12T12:32:43.000000,SES0109,VS Code,5.0,,active,Python,Valid
+EVT01078,DEV010,PRJ101,IDE,coding_pause,2026-12-20T14:03:59.000000,SES0093,VS Code,111.0,Email,paused,JavaScript,Valid
+EVT01315,DEV007,PRJ103,GitHub,commit,2026-12-03T13:59:40.000000,,cognistream-dashboard,,,active,,Valid
+EVT00127,DEV006,PRJ101,Slack,mention,2026-12-16T09:05:53.000000,,#code-review,,Slack notification,active,,Valid
+EVT01113,DEV009,PRJ101,IDE,file_save,2026-12-13T12:38:13.000000,SES0135,PyCharm,4.0,,active,Python,Valid
+EVT00197,DEV006,PRJ103,GitHub,push,2026-12-10T09:24:32.000000,,data-pipeline,,,active,,Valid
+EVT00377,DEV004,PRJ102,Slack,message,2026-12-07T14:47:31.000000,,#development,,Code review request,active,,Valid
+EVT00945,DEV008,PRJ101,IDE,file_save,2026-12-17T09:28:36.000000,SES0055,VS Code,3.0,,active,JavaScript,Valid
+EVT00980,DEV003,PRJ101,GitHub,push,2026-12-18T12:54:48.000000,,data-pipeline,8.0,,active,,Valid
+EVT01433,DEV005,PRJ103,IDE,coding_resume,2026-12-12T12:27:23.000000,SES0094,PyCharm,61.0,,active,SQL,Valid
+EVT01361,DEV003,PRJ102,IDE,coding_stop,2026-12-17T15:41:38.000000,SES0107,Jupyter Notebook,69.0,,stopped,JavaScript,Valid
+EVT00608,DEV004,PRJ102,IDE,coding_pause,2026-12-07T11:18:17.000000,SES0137,Jupyter Notebook,,Email,paused,Python,Valid
+EVT01266,DEV006,PRJ103,IDE,coding_pause,2026-12-13T12:35:34.000000,SES0165,PyCharm,169.0,Meeting,paused,Python,Valid
+EVT00110,DEV006,PRJ101,IDE,coding_pause,2026-12-15T09:09:48.000000,SES0058,VS Code,174.0,Email,paused,SQL,Valid
+EVT00434,DEV009,PRJ101,Slack,mention,2026-12-01T19:16:12.000000,,#development,,Email,active,,Valid
+EVT01161,DEV002,PRJ101,IDE,file_save,2026-12-01T10:38:56.000000,SES0031,VS Code,9.0,,active,Python,Valid
+EVT00979,DEV003,PRJ103,IDE,coding_start,2026-12-06T08:35:28.000000,SES0081,VS Code,,,active,Python,Valid
+EVT00274,DEV009,PRJ103,GitHub,pull_request,2026-12-21T09:06:49.000000,,cognistream-dashboard,43.0,,active,,Valid
+EVT01090,DEV008,PRJ103,Slack,message,2026-12-19T08:42:18.000000,,#development,,Meeting,active,,Valid
+EVT01191,DEV004,PRJ101,IDE,coding_start,2026-12-03T08:08:28.000000,SES0047,VS Code,,,active,SQL,Valid
+EVT00374,DEV003,PRJ102,IDE,coding_start,2026-12-13T10:39:38.000000,SES0175,VS Code,,,active,Java,Valid
+EVT00156,DEV003,PRJ103,IDE,coding_stop,2026-12-15T08:26:23.000000,SES0174,PyCharm,,,stopped,Java,Valid
+EVT00997,DEV009,PRJ103,GitHub,coding_resume,2026-12-05T15:31:32.000000,SES0176,Jupyter Notebook,174.0,,active,Python,Valid
+EVT01418,DEV005,PRJ101,Slack,notification,2026-12-16T16:38:53.000000,,#code-review,,None,active,,Valid
+EVT00302,DEV001,PRJ101,IDE,coding_pause,2026-12-04T18:50:53.000000,SES0118,Jupyter Notebook,5.0,Slack notification,paused,JavaScript,Valid
+EVT00481,DEV008,PRJ101,IDE,coding_stop,2026-12-12T16:35:30.000000,SES0065,PyCharm,79.0,,stopped,SQL,Valid
+EVT00146,DEV008,PRJ101,GitHub,code_review,2026-12-02T13:53:18.000000,,data-pipeline,6.0,,active,,Valid
+EVT00271,DEV008,PRJ103,IDE,coding_start,2026-12-07T15:51:18.000000,SES0178,Jupyter Notebook,,,active,Python,Valid
+EVT00678,DEV004,PRJ101,GitHub,code_review,2026-12-11T14:37:14.000000,,data-pipeline,,,active,,Valid
+EVT00413,DEV010,PRJ101,Slack,mention,2026-12-05T15:58:31.000000,,#development,27.0,Email,active,,Valid
+EVT00862,DEV005,PRJ101,Slack,notification,2026-12-17T15:31:23.000000,,#code-review,,Slack notification,active,,Valid
+EVT01155,DEV008,PRJ102,Slack,mention,2026-12-14T15:26:26.000000,,#development,,None,active,,Valid
+EVT00086,DEV008,PRJ101,GitHub,code_review,2026-12-16T13:26:21.000000,,cognistream-api,7.0,,active,,Valid
+EVT00920,DEV007,PRJ103,Slack,message,2026-12-11T08:24:13.000000,,#code-review,,Slack notification,active,,Valid
+EVT00833,DEV005,PRJ102,Slack,mention,2026-12-16T08:50:09.000000,,#development,38.0,Email,active,,Valid
+EVT00669,DEV004,PRJ102,Slack,notification,2026-12-02T11:07:50.000000,,#development,31.0,Email,active,,Valid
+EVT00721,DEV010,PRJ101,IDE,file_save,2026-12-06T18:22:01.000000,SES0024,PyCharm,3.0,,active,SQL,Valid
+EVT00804,DEV007,PRJ103,GitHub,commit,2026-12-11T16:04:17.000000,,cognistream-dashboard,,,active,,Valid
+EVT00103,DEV008,PRJ102,GitHub,pull_request,2026-12-01T15:57:18.000000,,,,,active,,Valid
+EVT01325,DEV010,PRJ102,GitHub,pull_request,2026-12-14T08:48:18.000000,,cognistream-dashboard,,,active,,Valid
+EVT01240,DEV010,PRJ102,IDE,coding_resume,2026-12-08T08:18:17.000000,SES0130,,56.0,,active,Java,Valid
+EVT00358,DEV003,PRJ102,Slack,notification,2026-12-16T14:22:34.000000,,#code-review,,Email,active,,Valid
+EVT00181,DEV009,PRJ103,IDE,coding_start,2026-12-10T12:54:10.000000,SES0180,Jupyter Notebook,,,active,JavaScript,Valid
+EVT00423,DEV002,PRJ102,IDE,coding_resume,2026-12-20T11:12:07.000000,SES0101,VS Code,56.0,,active,Java,Valid
+EVT00020,DEV005,PRJ103,GitHub,push,2026-12-16T11:34:08.000000,,data-pipeline,,,active,,Valid
+EVT01097,DEV003,PRJ102,IDE,coding_stop,2026-12-07T09:05:01.000000,SES0112,VS Code,3.0,,stopped,JavaScript,Valid
+EVT00184,DEV003,PRJ102,IDE,coding_start,2026-12-21T09:28:29.000000,SES0175,VS Code,,,active,SQL,Valid
+EVT00067,DEV008,PRJ102,IDE,coding_stop,2026-12-14T19:37:17.000000,SES0083,Jupyter Notebook,63.0,,stopped,Python,Valid
+EVT01302,DEV004,PRJ102,IDE,file_save,2026-12-12T13:32:52.000000,SES0001,VS Code,,,active,Java,Valid
+EVT01040,DEV004,PRJ101,Slack,reply,2026-12-18T19:17:40.000000,,#development,,Slack notification,active,,Valid
+EVT00363,DEV007,PRJ101,GitHub,commit,2026-12-10T18:40:38.000000,,cognistream-api,,,active,,Valid
+EVT00194,DEV004,PRJ101,IDE,coding_pause,2026-12-16T16:29:31.000000,SES0079,Jupyter Notebook,128.0,Slack notification,paused,Python,Valid
+EVT01226,DEV003,PRJ101,Slack,reply,2026-12-07T14:33:17.000000,,#project-cognistream,,None,active,,Valid
+EVT01038,DEV005,PRJ101,GitHub,commit,2026-12-21T17:00:50.000000,,cognistream-api,,,active,,Valid
+EVT01201,DEV009,PRJ102,IDE,coding_pause,2026-12-14T17:46:36.000000,SES0133,Jupyter Notebook,67.0,Meeting,paused,Java,Valid
+EVT00504,DEV008,PRJ101,GitHub,push,2026-12-06T14:31:08.000000,,data-pipeline,,,active,,Valid
+EVT01017,DEV006,PRJ101,IDE,file_save,2026-12-06T08:00:03.000000,SES0170,VS Code,12.0,,active,SQL,Valid
+EVT00858,DEV001,PRJ101,GitHub,push,2026-12-21T14:07:55.000000,,cognistream-dashboard,33.0,,active,,Valid
+EVT01207,DEV003,PRJ103,GitHub,commit,2026-12-17T15:37:20.000000,,cognistream-api,15.0,,active,,Valid
+EVT00634,DEV010,PRJ102,IDE,coding_pause,2026-12-02T18:30:37.000000,SES0044,PyCharm,147.0,Slack notification,paused,SQL,Valid
+EVT00014,DEV009,PRJ101,IDE,coding_pause,2026-12-17T09:55:40.000000,SES0077,VS Code,164.0,None,paused,JavaScript,Valid
+EVT00334,DEV004,PRJ102,Slack,mention,2026-12-10T15:16:54.000000,,#code-review,11.0,Code review request,active,,Valid
+EVT01194,DEV006,PRJ103,GitHub,pull_request,2026-12-18T16:06:03.000000,,data-pipeline,27.0,,active,,Valid
+EVT00464,DEV006,PRJ102,IDE,coding_stop,2026-12-16T15:56:02.000000,SES0011,VS Code,167.0,,stopped,SQL,Valid
+EVT00314,DEV008,PRJ101,Slack,reply,2026-12-01T17:04:00.000000,,#project-cognistream,3.0,Slack notification,active,,Valid
+EVT00929,DEV002,PRJ102,Slack,message,2026-12-03T11:03:40.000000,,#development,,Meeting,active,,Valid
+EVT00756,DEV009,PRJ102,IDE,coding_stop,2026-12-16T09:15:38.000000,SES0032,PyCharm,81.0,,stopped,SQL,Valid
+EVT00056,DEV006,PRJ102,Slack,message,2026-12-13T14:34:47.000000,,#development,,None,active,,Valid
+EVT00988,DEV002,PRJ102,GitHub,code_review,2026-12-21T09:23:58.000000,,cognistream-api,18.0,,active,,Valid
+EVT00291,DEV003,PRJ102,GitHub,pull_request,2026-12-19T19:49:49.000000,,data-pipeline,,,active,,Valid
+EVT01437,DEV008,PRJ103,GitHub,pull_request,2026-12-05T09:43:22.000000,,data-pipeline,18.0,,active,,Valid
+EVT00965,DEV005,PRJ103,GitHub,pull_request,2026-12-04T12:54:45.000000,,data-pipeline,,,active,,Valid
+EVT00829,DEV009,PRJ102,Slack,mention,2026-12-19T16:33:49.000000,,#code-review,,Code review request,active,,Valid
+EVT00636,DEV002,PRJ103,IDE,coding_start,2026-12-06T17:47:09.000000,SES0169,Jupyter Notebook,,,active,Java,Valid
+EVT01065,DEV008,PRJ103,IDE,coding_resume,2026-12-02T12:10:09.000000,SES0175,PyCharm,119.0,,active,Python,Valid
+EVT00323,DEV009,PRJ101,IDE,file_save,2026-12-02T08:15:02.000000,SES0121,VS Code,6.0,,active,Java,Valid
+EVT01414,DEV007,PRJ103,GitHub,code_review,2026-12-06T19:44:55.000000,,cognistream-dashboard,,,active,,Valid
+EVT00666,DEV007,PRJ103,IDE,coding_pause,2026-12-16T19:08:13.000000,SES0037,Jupyter Notebook,164.0,Code review request,paused,Java,Valid
+EVT00510,DEV005,PRJ103,Slack,mention,2026-12-21T14:17:56.000000,,#code-review,,Code review request,active,,Valid
+EVT01022,DEV006,PRJ102,IDE,coding_stop,2026-12-16T11:34:46.000000,SES0040,VS Code,12.0,,stopped,JavaScript,Valid
+EVT00040,DEV004,PRJ101,Slack,reply,2026-12-07T14:21:17.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00205,DEV009,PRJ103,IDE,coding_resume,2026-12-16T19:46:03.000000,SES0036,PyCharm,133.0,,active,JavaScript,Valid
+EVT01164,DEV003,PRJ101,GitHub,commit,2026-12-08T10:32:47.000000,,cognistream-api,,,active,,Valid
+EVT00672,DEV007,PRJ101,Slack,mention,2026-12-11T11:49:07.000000,,#code-review,7.0,Meeting,active,,Valid
+EVT01069,DEV005,PRJ103,IDE,file_save,2026-12-03T15:06:29.000000,SES0081,VS Code,3.0,,active,SQL,Valid
+EVT01317,DEV005,PRJ102,IDE,coding_stop,2026-12-20T16:34:54.000000,SES0063,Jupyter Notebook,178.0,,stopped,Python,Valid
+EVT00885,DEV010,PRJ101,IDE,coding_resume,2026-12-06T16:24:48.000000,SES0166,Jupyter Notebook,131.0,,active,SQL,Valid
+EVT00598,DEV005,PRJ102,GitHub,commit,2026-12-17T16:20:49.000000,,cognistream-dashboard,44.0,,active,,Valid
+EVT00491,DEV005,PRJ103,IDE,coding_stop,2026-12-15T14:36:30.000000,SES0063,PyCharm,87.0,,stopped,Java,Valid
+EVT01008,DEV001,PRJ101,Slack,mention,2026-12-07T15:42:17.000000,,#project-cognistream,32.0,None,active,,Valid
+EVT00924,DEV009,PRJ103,Slack,reply,2026-12-01T11:01:39.000000,,#project-cognistream,,,active,,Valid
+EVT01344,DEV003,PRJ103,GitHub,push,2026-12-10T14:16:40.000000,,data-pipeline,14.0,,active,,Valid
+EVT00463,DEV006,PRJ101,IDE,coding_resume,2026-12-08T15:14:04.000000,SES0068,VS Code,95.0,,active,JavaScript,Valid
+EVT00088,DEV009,PRJ101,IDE,coding_resume,2026-12-18T15:26:03.000000,,PyCharm,133.0,,active,SQL,Valid
+EVT00685,DEV008,PRJ103,GitHub,pull_request,2026-12-02T13:23:11.000000,,data-pipeline,,,active,,Valid
+EVT00177,DEV008,PRJ102,GitHub,push,2026-12-12T15:48:04.000000,,data-pipeline,,,active,,Valid
+EVT00148,DEV003,PRJ101,IDE,coding_stop,2026-12-15T09:51:57.000000,SES0088,VS Code,22.0,,stopped,JavaScript,Valid
+EVT00149,DEV008,PRJ103,GitHub,code_review,2026-12-17T17:10:23.000000,,cognistream-dashboard,,,active,,Valid
+EVT01114,DEV010,PRJ103,GitHub,commit,2026-12-14T18:48:27.000000,,cognistream-api,21.0,,active,,Valid
+EVT00370,DEV001,PRJ102,IDE,file_save,2026-12-03T18:27:12.000000,SES0161,Jupyter Notebook,3.0,,active,SQL,Valid
+EVT01093,DEV001,PRJ101,IDE,coding_resume,2026-12-01T10:50:23.000000,SES0133,Jupyter Notebook,154.0,,active,SQL,Valid
+EVT01393,DEV007,PRJ103,IDE,coding_resume,2026-12-15T10:54:38.000000,SES0164,Jupyter Notebook,1.0,,active,SQL,Valid
+EVT00709,DEV007,PRJ101,IDE,coding_pause,2026-12-16T19:41:15.000000,SES0008,VS Code,31.0,Code review request,paused,Java,Valid
+EVT00117,DEV001,PRJ102,Slack,mention,2026-12-09T11:07:54.000000,,#code-review,,Slack notification,active,,Valid
+EVT00347,DEV004,PRJ103,Slack,message,2026-12-13T13:59:53.000000,,#development,,Meeting,active,,Valid
+EVT00798,DEV005,PRJ101,IDE,coding_resume,2026-12-05T10:00:12.000000,SES0029,VS Code,5.0,,active,JavaScript,Valid
+EVT01270,DEV003,PRJ103,Slack,message,2026-12-15T14:42:30.000000,,#development,33.0,,active,,Valid
+EVT00730,DEV008,PRJ102,GitHub,code_review,2026-12-19T17:17:48.000000,,data-pipeline,,,active,,Valid
+EVT01445,DEV010,PRJ101,Slack,message,2026-12-18T08:43:23.000000,,#development,1.0,None,active,,Valid
+EVT00958,DEV007,PRJ102,IDE,coding_pause,2026-12-08T19:16:42.000000,SES0122,PyCharm,172.0,Slack notification,paused,JavaScript,Valid
+EVT00264,DEV010,PRJ103,GitHub,commit,2026-12-11T14:00:18.000000,,cognistream-api,,,active,,Valid
+EVT00359,DEV003,PRJ102,IDE,file_save,2026-12-03T08:18:01.000000,SES0082,VS Code,5.0,,active,Python,Valid
+EVT00486,DEV004,PRJ101,GitHub,pull_request,,,data-pipeline,11.0,,active,,Valid
+EVT01304,DEV005,PRJ102,GitHub,push,2026-12-13T18:52:30.000000,,cognistream-api,27.0,,active,,Valid
+EVT01099,DEV005,PRJ101,GitHub,push,2026-12-18T11:46:49.000000,,cognistream-dashboard,,,active,,Valid
+EVT01413,DEV002,PRJ103,IDE,coding_pause,2026-12-20T15:09:04.000000,SES0088,Jupyter Notebook,70.0,Slack notification,paused,Java,Valid
+EVT00984,DEV010,PRJ102,IDE,file_save,2026-12-09T10:46:39.000000,SES0109,Jupyter Notebook,2.0,,active,SQL,Valid
+EVT00583,DEV002,PRJ102,IDE,coding_resume,2026-12-11T19:41:58.000000,SES0042,VS Code,32.0,,active,Python,Valid
+EVT00777,DEV001,PRJ101,GitHub,pull_request,2026-12-16T12:47:23.000000,,cognistream-dashboard,,,active,,Valid
+EVT01175,DEV002,PRJ103,IDE,coding_pause,2026-12-15T14:08:40.000000,SES0147,Jupyter Notebook,143.0,Meeting,paused,JavaScript,Valid
+EVT00419,DEV001,PRJ101,Slack,notification,2026-12-13T14:02:35.000000,,#code-review,,Slack notification,active,,Valid
+EVT00751,DEV005,PRJ102,GitHub,code_review,2026-12-21T10:16:43.000000,,cognistream-dashboard,,,active,,Valid
+EVT00757,DEV007,PRJ101,IDE,file_save,2026-12-05T09:11:13.000000,SES0071,Jupyter Notebook,8.0,,active,Java,Valid
+EVT01498,DEV003,PRJ101,IDE,coding_start,2026-12-08T09:11:23.000000,SES0017,PyCharm,,,active,JavaScript,Valid
+EVT01356,DEV006,PRJ103,GitHub,push,2026-12-16T16:18:41.000000,,cognistream-api,35.0,,active,,Valid
+EVT01244,DEV006,PRJ103,GitHub,pull_request,2026-12-03T18:03:33.000000,,cognistream-api,35.0,,active,,Valid
+EVT00847,DEV005,PRJ103,GitHub,push,2026-12-14T15:05:54.000000,,cognistream-api,,,active,,Valid
+EVT01146,DEV010,PRJ103,Slack,message,2026-12-11T17:07:27.000000,,#project-cognistream,,None,active,,Valid
+EVT01371,DEV006,PRJ102,IDE,file_save,2026-12-08T15:23:21.000000,SES0051,Jupyter Notebook,11.0,,active,SQL,Valid
+EVT01257,DEV008,PRJ103,IDE,coding_stop,2026-12-16T13:41:15.000000,SES0083,PyCharm,119.0,,stopped,Java,Valid
+EVT00710,DEV010,PRJ102,IDE,coding_pause,2026-12-19T14:55:16.000000,SES0161,Jupyter Notebook,176.0,Email,paused,Python,Valid
+EVT00590,DEV001,PRJ101,GitHub,commit,2026-12-14T10:10:43.000000,,,43.0,,active,,Valid
+EVT00914,DEV005,PRJ101,GitHub,commit,2026-12-15T13:11:13.000000,,data-pipeline,,,active,,Valid
+EVT00574,DEV006,PRJ101,GitHub,commit,2026-12-16T10:32:54.000000,,data-pipeline,,,active,,Valid
+EVT01127,DEV006,PRJ101,GitHub,commit,2026-12-19T16:32:54.000000,,data-pipeline,20.0,,active,,Valid
+EVT01224,DEV006,PRJ102,IDE,coding_resume,2026-12-06T16:46:37.000000,SES0072,Jupyter Notebook,25.0,,active,JavaScript,Valid
+EVT00379,DEV001,PRJ101,GitHub,push,2026-12-02T15:03:58.000000,,,,,active,,Valid
+EVT01475,DEV008,PRJ103,Slack,reply,2026-12-12T11:09:18.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00167,DEV007,PRJ102,Slack,message,2026-12-02T18:24:23.000000,,#development,2.0,Code review request,active,,Valid
+EVT00996,DEV003,PRJ103,IDE,coding_start,2026-12-02T09:47:18.000000,SES0142,VS Code,,,active,Java,Valid
+EVT00983,DEV004,PRJ101,GitHub,commit,2026-12-07T10:19:54.000000,,cognistream-api,,,active,,Valid
+EVT00456,DEV001,PRJ102,IDE,file_save,2026-12-08T11:45:47.000000,SES0165,Jupyter Notebook,7.0,,active,SQL,Valid
+EVT01264,DEV009,PRJ102,GitHub,commit,2026-12-11T09:03:39.000000,,cognistream-api,,,active,,Valid
+EVT00642,DEV005,PRJ103,GitHub,commit,2026-12-19T14:29:49.000000,,cognistream-api,,,active,,Valid
+EVT00430,DEV009,PRJ102,Slack,notification,2026-12-14T08:33:06.000000,,#code-review,10.0,Slack notification,active,,Valid
+EVT00023,DEV003,PRJ102,GitHub,code_review,2026-12-06T12:29:15.000000,,cognistream-api,,,active,,Valid
+EVT00772,DEV006,PRJ103,Slack,reply,2026-12-21T15:05:00.000000,,#code-review,,Code review request,active,,Valid
+EVT01006,DEV009,PRJ102,Slack,reply,2026-12-04T15:42:53.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00716,DEV002,PRJ101,Slack,message,2026-12-01T15:22:19.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00875,DEV002,PRJ102,IDE,file_save,2026-12-07T18:30:44.000000,SES0178,PyCharm,8.0,,active,SQL,Valid
+EVT01051,DEV006,PRJ102,IDE,coding_start,2026-12-05T12:29:09.000000,SES0142,VS Code,,,active,Java,Valid
+EVT00341,DEV003,PRJ102,Slack,notification,2026-12-07T10:17:17.000000,,#development,,Meeting,active,,Valid
+EVT00350,DEV001,PRJ102,GitHub,code_review,2026-12-20T11:51:08.000000,,cognistream-dashboard,12.0,,active,,Valid
+EVT01297,DEV003,PRJ102,IDE,coding_pause,2026-12-15T14:10:29.000000,SES0001,VS Code,169.0,Meeting,paused,JavaScript,Valid
+EVT01395,DEV004,PRJ101,IDE,coding_stop,2026-12-08T16:08:51.000000,SES0037,PyCharm,58.0,,stopped,Python,Valid
+EVT00429,DEV009,PRJ103,GitHub,push,2026-12-21T13:45:07.000000,,data-pipeline,,,active,,Valid
+EVT00803,DEV009,PRJ103,Slack,notification,2026-12-20T18:57:52.000000,,#code-review,,Meeting,active,,Valid
+EVT00670,DEV001,PRJ103,GitHub,commit,2026-12-12T12:13:27.000000,,cognistream-dashboard,40.0,,active,,Valid
+EVT00943,DEV007,PRJ103,GitHub,push,2026-12-10T08:10:52.000000,,cognistream-api,,,active,,Valid
+EVT00321,DEV005,PRJ103,Slack,notification,2026-12-03T12:45:36.000000,,#project-cognistream,,Email,active,,Valid
+EVT00381,DEV010,PRJ103,Slack,notification,2026-12-12T13:10:53.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT01150,DEV006,PRJ102,GitHub,push,2026-12-17T18:49:35.000000,,data-pipeline,6.0,,active,,Valid
+EVT00822,DEV004,PRJ102,Slack,notification,2026-12-03T08:34:21.000000,,#code-review,,Meeting,active,,Valid
+EVT00367,DEV009,PRJ102,GitHub,pull_request,2026-12-19T11:35:03.000000,,data-pipeline,,,active,,Valid
+EVT01314,DEV004,PRJ103,IDE,coding_stop,2026-12-17T17:29:02.000000,SES0020,VS Code,84.0,,stopped,SQL,Valid
+EVT01451,DEV004,PRJ102,GitHub,push,,,,31.0,,active,,Valid
+EVT00966,DEV005,PRJ103,IDE,coding_resume,2026-12-13T08:51:21.000000,SES0040,PyCharm,54.0,,active,JavaScript,Valid
+EVT01403,DEV008,PRJ101,GitHub,push,2026-12-04T16:45:18.000000,,cognistream-dashboard,23.0,,active,,Valid
+EVT00523,DEV005,PRJ102,GitHub,commit,2026-12-05T19:28:46.000000,,cognistream-api,6.0,,active,,Valid
+EVT00537,DEV009,PRJ103,Slack,message,2026-12-03T08:53:08.000000,,#development,3.0,Meeting,active,,Valid
+EVT00166,DEV004,PRJ103,Slack,mention,2026-12-14T10:42:42.000000,,#code-review,24.0,Slack notification,active,,Valid
+EVT00140,DEV005,PRJ101,IDE,coding_resume,2026-12-13T08:20:10.000000,SES0159,VS Code,118.0,,active,SQL,Valid
+EVT01416,DEV007,PRJ101,IDE,coding_resume,2026-12-21T09:55:49.000000,SES0072,PyCharm,71.0,,active,SQL,Valid
+EVT00820,DEV007,PRJ103,IDE,coding_resume,2026-12-18T12:46:47.000000,SES0081,Jupyter Notebook,89.0,,active,Python,Valid
+EVT00987,DEV006,PRJ102,GitHub,push,2026-12-13T08:38:15.000000,,data-pipeline,8.0,,active,,Valid
+EVT01363,DEV007,PRJ101,Slack,notification,2026-12-13T08:26:22.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT01241,DEV005,PRJ103,IDE,coding_pause,2026-12-11T14:25:51.000000,SES0114,VS Code,109.0,,paused,SQL,Valid
+EVT00747,DEV005,PRJ102,IDE,coding_stop,2026-12-18T13:12:26.000000,SES0103,PyCharm,65.0,,stopped,Java,Valid
+EVT01204,DEV005,PRJ101,Slack,mention,2026-12-15T15:01:28.000000,,#project-cognistream,3.0,Code review request,active,,Valid
+EVT01335,DEV004,PRJ101,GitHub,code_review,2026-12-15T16:41:07.000000,,cognistream-dashboard,,,active,,Valid
+EVT00188,DEV010,PRJ101,GitHub,pull_request,2026-12-01T09:02:41.000000,,,,,active,,Valid
+EVT00737,DEV009,PRJ103,IDE,coding_resume,2026-12-18T17:30:30.000000,SES0144,Jupyter Notebook,41.0,,active,Python,Valid
+EVT01138,DEV001,PRJ103,IDE,file_save,2026-12-16T14:21:01.000000,SES0046,VS Code,5.0,,active,Python,Valid
+EVT00313,DEV006,PRJ102,IDE,coding_start,2026-12-05T14:55:53.000000,,Jupyter Notebook,,,active,Java,Valid
+EVT01330,DEV008,PRJ103,Slack,mention,2026-12-06T18:58:06.000000,,#project-cognistream,,Email,active,,Valid
+EVT00388,DEV005,PRJ102,GitHub,code_review,2026-12-14T14:24:47.000000,,cognistream-api,,,active,,Valid
+EVT00250,DEV008,PRJ103,IDE,coding_stop,2026-12-16T08:00:34.000000,SES0142,VS Code,106.0,,stopped,Python,Valid
+EVT01002,DEV004,PRJ102,IDE,coding_resume,2026-12-21T16:52:57.000000,SES0010,VS Code,119.0,,active,Java,Valid
+EVT00693,DEV008,PRJ102,Slack,notification,2026-12-19T10:57:50.000000,,#project-cognistream,17.0,Meeting,active,,Valid
+EVT00813,DEV010,PRJ101,IDE,coding_stop,2026-12-18T08:32:06.000000,SES0043,VS Code,162.0,,stopped,Python,Valid
+EVT00839,DEV010,PRJ103,IDE,file_save,2026-12-19T08:36:33.000000,SES0049,PyCharm,13.0,,active,Java,Valid
+EVT01253,DEV007,PRJ101,GitHub,commit,2026-12-15T13:30:36.000000,,cognistream-dashboard,20.0,,active,,Valid
+EVT00769,DEV002,PRJ102,IDE,file_save,2026-12-06T17:07:00.000000,SES0135,PyCharm,7.0,,active,Java,Valid
+EVT00255,DEV007,PRJ103,GitHub,code_review,2026-12-11T17:54:06.000000,,cognistream-api,,,active,,Valid
+EVT01151,DEV007,PRJ103,GitHub,push,2026-12-03T12:14:02.000000,,cognistream-dashboard,,,active,,Valid
+EVT01143,DEV003,PRJ102,GitHub,commit,2026-12-08T18:09:22.000000,,cognistream-api,,,active,,Valid
+EVT00418,DEV004,PRJ101,IDE,coding_resume,2026-12-15T15:51:36.000000,SES0115,Jupyter Notebook,23.0,,active,Java,Valid
+EVT01128,DEV009,PRJ101,Slack,reply,2026-12-05T11:58:23.000000,,#code-review,,Email,active,,Valid
+EVT01247,DEV001,PRJ101,GitHub,pull_request,2026-12-21T19:15:02.000000,,cognistream-dashboard,8.0,,active,,Valid
+EVT00752,DEV004,PRJ101,GitHub,push,2026-12-08T12:29:31.000000,,cognistream-dashboard,,,active,,Valid
+EVT00843,DEV005,PRJ102,IDE,file_save,2026-12-06T08:39:20.000000,SES0047,Jupyter Notebook,1.0,,active,Python,Valid
+EVT00094,DEV006,PRJ102,Slack,notification,2026-12-18T16:24:29.000000,,#code-review,,Meeting,active,,Valid
+EVT00712,DEV006,PRJ102,GitHub,pull_request,2026-12-21T13:03:18.000000,,cognistream-api,41.0,,active,,Valid
+EVT01064,DEV002,PRJ102,Slack,reply,2026-12-14T19:32:06.000000,,#development,,Meeting,active,,Valid
+EVT00790,DEV007,PRJ101,IDE,coding_resume,2026-12-02T16:21:29.000000,,Jupyter Notebook,58.0,,active,JavaScript,Valid
+EVT01200,DEV010,PRJ101,IDE,coding_pause,2026-12-01T13:46:53.000000,SES0160,VS Code,112.0,Email,paused,Python,Valid
+EVT00881,DEV006,PRJ101,IDE,coding_start,2026-12-10T15:15:23.000000,SES0096,PyCharm,,,active,JavaScript,Valid
+EVT00444,DEV009,PRJ101,IDE,coding_stop,2026-12-21T09:13:42.000000,SES0162,VS Code,55.0,,stopped,Java,Valid
+EVT00196,DEV007,PRJ101,Slack,message,2026-12-09T19:23:48.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT01044,DEV003,PRJ101,IDE,coding_stop,2026-12-14T16:21:38.000000,SES0047,VS Code,174.0,,stopped,Java,Valid
+EVT00053,DEV009,PRJ102,IDE,coding_pause,2026-12-21T11:17:28.000000,SES0020,Jupyter Notebook,74.0,Meeting,paused,SQL,Valid
+EVT01215,DEV004,PRJ102,Slack,mention,,,#development,27.0,Code review request,active,,Valid
+EVT01494,DEV006,PRJ101,Slack,notification,2026-12-09T19:48:42.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00432,DEV006,PRJ102,GitHub,commit,2026-12-04T17:55:43.000000,,cognistream-api,,,active,,Valid
+EVT01420,DEV006,PRJ103,IDE,file_save,2026-12-20T14:52:25.000000,SES0011,Jupyter Notebook,6.0,,active,Java,Valid
+EVT01333,DEV009,PRJ103,GitHub,code_review,2026-12-07T10:29:23.000000,,cognistream-api,,,active,,Valid
+EVT00048,DEV002,PRJ101,GitHub,pull_request,2026-12-10T11:51:12.000000,,cognistream-api,3.0,,active,,Valid
+EVT01308,DEV006,PRJ103,Slack,notification,2026-12-12T09:50:11.000000,,#project-cognistream,,None,active,,Valid
+EVT00027,DEV001,PRJ103,IDE,coding_start,2026-12-16T16:58:54.000000,SES0136,VS Code,,,active,JavaScript,Valid
+EVT00852,DEV008,PRJ102,IDE,coding_pause,2026-12-08T18:20:21.000000,SES0054,VS Code,118.0,None,paused,SQL,Valid
+EVT00698,DEV001,PRJ103,IDE,file_save,2026-12-18T16:21:41.000000,SES0076,PyCharm,8.0,,active,SQL,Valid
+EVT01387,DEV006,PRJ101,GitHub,pull_request,2026-12-05T11:11:36.000000,,cognistream-api,34.0,,active,,Valid
+EVT00262,DEV007,PRJ102,IDE,file_save,2026-12-12T09:05:00.000000,SES0079,Jupyter Notebook,8.0,,active,SQL,Valid
+EVT01188,DEV001,PRJ102,GitHub,code_review,2026-12-13T19:08:27.000000,,data-pipeline,,,active,,Valid
+EVT00032,DEV005,PRJ101,IDE,coding_pause,2026-12-15T16:45:19.000000,SES0157,PyCharm,168.0,None,paused,Python,Valid
+EVT01405,DEV009,PRJ103,GitHub,pull_request,2026-12-05T17:55:33.000000,,,,,active,,Valid
+EVT01428,DEV010,PRJ103,Slack,notification,2026-12-03T11:05:05.000000,,#project-cognistream,,Email,active,,Valid
+EVT00339,DEV004,PRJ103,GitHub,commit,2026-12-15T10:05:57.000000,,cognistream-dashboard,,,active,,Valid
+EVT00449,DEV007,PRJ102,IDE,coding_resume,2026-12-01T15:10:34.000000,SES0057,PyCharm,35.0,,active,Java,Valid
+EVT01077,DEV002,PRJ102,GitHub,code_review,2026-12-15T08:34:09.000000,,cognistream-api,,,active,,Valid
+EVT00136,DEV005,PRJ103,Slack,message,2026-12-19T15:33:42.000000,,#code-review,15.0,Email,active,,Valid
+EVT00978,DEV009,PRJ102,IDE,coding_stop,2026-12-03T16:53:37.000000,SES0138,VS Code,167.0,,stopped,Python,Valid
+EVT00728,DEV008,PRJ103,Slack,message,2026-12-04T14:28:33.000000,,#development,,Slack notification,active,,Valid
+EVT00599,DEV003,PRJ101,Slack,message,2026-12-11T13:59:43.000000,,#development,,Email,active,,Valid
+EVT01285,DEV001,PRJ101,IDE,file_save,2026-12-21T13:29:05.000000,SES0064,PyCharm,5.0,,active,JavaScript,Valid
+EVT01490,DEV010,PRJ102,IDE,coding_resume,2026-12-11T09:56:23.000000,SES0018,PyCharm,46.0,,active,JavaScript,Valid
+EVT01073,DEV010,PRJ103,Slack,message,2026-12-02T19:50:15.000000,,#development,,None,active,,Valid
+EVT01425,DEV006,PRJ102,IDE,file_save,2026-12-04T19:05:40.000000,SES0104,PyCharm,6.0,,active,Java,Valid
+EVT00846,DEV001,PRJ102,Slack,notification,2026-12-21T11:58:56.000000,,#code-review,36.0,None,active,,Valid
+EVT00860,DEV010,PRJ101,GitHub,pull_request,2026-12-17T19:50:17.000000,,cognistream-api,44.0,,active,,Valid
+EVT01052,DEV001,PRJ103,GitHub,push,2026-12-05T09:44:45.000000,,data-pipeline,2.0,,active,,Valid
+EVT01071,DEV003,PRJ101,IDE,coding_resume,2026-12-19T15:02:23.000000,SES0074,PyCharm,103.0,,active,Java,Valid
+EVT00007,DEV003,PRJ102,GitHub,pull_request,2026-12-12T11:42:17.000000,,data-pipeline,,,active,,Valid
+EVT00078,DEV009,PRJ102,IDE,coding_start,2026-12-20T17:50:39.000000,SES0058,Jupyter Notebook,,,active,Java,Valid
+EVT00967,DEV008,PRJ103,IDE,file_save,2026-12-13T12:52:42.000000,SES0041,Jupyter Notebook,1.0,,active,Java,Valid
+EVT00406,DEV007,PRJ102,IDE,coding_pause,2026-12-06T08:35:31.000000,SES0054,VS Code,177.0,Email,paused,SQL,Valid
+EVT01083,DEV001,PRJ101,Slack,mention,2026-12-15T10:31:55.000000,,#project-cognistream,44.0,Email,active,,Valid
+EVT01277,DEV008,PRJ103,GitHub,commit,2026-12-21T15:31:11.000000,,data-pipeline,,,active,,Valid
+EVT00911,DEV004,PRJ102,Slack,notification,2026-12-02T08:16:07.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT01058,DEV007,PRJ101,IDE,coding_stop,2026-12-07T14:39:03.000000,SES0057,PyCharm,101.0,,stopped,JavaScript,Valid
+EVT00395,DEV005,PRJ101,GitHub,code_review,2026-12-06T17:48:10.000000,,,,,active,,Valid
+EVT00317,DEV005,PRJ103,IDE,coding_start,2026-12-14T19:54:15.000000,SES0015,VS Code,,,active,JavaScript,Valid
+EVT00266,DEV002,PRJ101,GitHub,push,2026-12-14T12:26:19.000000,,cognistream-api,,,active,,Valid
+EVT01228,DEV010,PRJ101,IDE,coding_pause,2026-12-08T18:17:09.000000,SES0025,VS Code,53.0,None,paused,JavaScript,Valid
+EVT00190,DEV004,PRJ103,IDE,coding_resume,2026-12-13T12:29:04.000000,SES0177,Jupyter Notebook,16.0,,active,JavaScript,Valid
+EVT00309,DEV002,PRJ101,IDE,file_save,2026-12-05T09:37:46.000000,SES0099,Jupyter Notebook,6.0,,active,Java,Valid
+EVT00416,DEV003,PRJ103,IDE,coding_resume,2026-12-20T08:00:41.000000,SES0041,Jupyter Notebook,130.0,,active,Java,Valid
+EVT00964,DEV004,PRJ102,GitHub,pull_request,2026-12-15T10:38:18.000000,,data-pipeline,43.0,,active,,Valid
+EVT01067,DEV009,PRJ102,IDE,coding_stop,2026-12-15T10:21:18.000000,SES0093,VS Code,160.0,,stopped,Java,Valid
+EVT00451,DEV010,PRJ103,GitHub,commit,2026-12-13T16:35:05.000000,,cognistream-api,23.0,,active,,Valid
+EVT00261,DEV002,PRJ103,IDE,coding_resume,2026-12-10T11:45:04.000000,SES0022,Jupyter Notebook,999.0,,active,JavaScript,Suspicious
+EVT00021,DEV008,PRJ102,IDE,file_save,2026-12-07T09:06:42.000000,SES0111,Jupyter Notebook,6.0,,active,Java,Valid
+EVT00128,DEV009,PRJ101,IDE,file_save,2026-12-19T16:35:21.000000,SES0172,Jupyter Notebook,2.0,,active,Java,Valid
+EVT00977,DEV006,PRJ101,IDE,coding_start,2026-12-18T10:25:52.000000,SES0180,Jupyter Notebook,,,active,Python,Valid
+EVT00627,DEV008,PRJ103,IDE,file_save,2026-12-14T10:05:08.000000,SES0165,Jupyter Notebook,13.0,,active,Java,Valid
+EVT00785,DEV010,PRJ103,IDE,coding_pause,2026-12-01T13:02:41.000000,SES0160,VS Code,116.0,Code review request,paused,JavaScript,Valid
+EVT00329,DEV005,PRJ101,IDE,coding_resume,2026-12-07T16:15:26.000000,SES0126,PyCharm,16.0,,active,JavaScript,Valid
+EVT01009,DEV006,PRJ102,IDE,file_save,2026-12-17T19:59:47.000000,SES0100,VS Code,3.0,,active,Python,Valid
+EVT00256,DEV005,PRJ101,GitHub,code_review,2026-12-03T18:59:17.000000,,data-pipeline,,,active,,Valid
+EVT00844,DEV003,PRJ102,Slack,mention,2026-12-11T12:24:52.000000,,#development,,Slack notification,active,,Valid
+EVT01189,DEV002,PRJ103,GitHub,code_review,2026-12-12T13:12:21.000000,,cognistream-api,,,active,,Valid
+EVT00109,DEV009,PRJ103,GitHub,pull_request,2026-12-09T10:16:58.000000,,cognistream-dashboard,,,active,,Valid
+EVT00135,DEV007,PRJ102,GitHub,code_review,2026-12-20T15:26:17.000000,,cognistream-api,33.0,,active,,Valid
+EVT01012,DEV004,PRJ102,GitHub,push,2026-12-04T12:44:15.000000,,cognistream-dashboard,,,active,,Valid
+EVT00299,DEV002,PRJ103,Slack,notification,2026-12-03T14:32:47.000000,,#project-cognistream,24.0,Email,active,,Valid
+EVT00191,DEV004,PRJ102,Slack,notification,2026-12-20T10:20:55.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT01016,DEV001,PRJ103,Slack,notification,2026-12-14T18:03:19.000000,,#project-cognistream,24.0,Code review request,active,,Valid
+EVT01036,DEV004,PRJ102,GitHub,code_review,2026-12-21T14:06:46.000000,,data-pipeline,,,active,,Valid
+EVT00880,DEV001,PRJ101,GitHub,push,2026-12-09T09:01:53.000000,,cognistream-dashboard,,,active,,Valid
+EVT00998,DEV001,PRJ103,GitHub,push,2026-12-14T19:34:47.000000,,data-pipeline,43.0,,active,,Valid
+EVT00063,DEV003,PRJ102,IDE,coding_start,2026-12-04T17:01:59.000000,SES0080,Jupyter Notebook,,,active,Java,Valid
+EVT00422,DEV009,PRJ103,Slack,mention,2026-12-12T19:06:02.000000,,#development,,Email,active,,Valid
+EVT00077,DEV008,PRJ101,IDE,coding_resume,2026-12-19T18:43:03.000000,SES0039,VS Code,39.0,,active,SQL,Valid
+EVT00812,DEV005,PRJ101,IDE,coding_stop,2026-12-17T17:42:06.000000,SES0013,VS Code,113.0,,stopped,Java,Valid
+EVT00959,DEV002,PRJ103,IDE,coding_resume,2026-12-11T11:59:36.000000,SES0154,Jupyter Notebook,17.0,,active,SQL,Valid
+EVT00153,DEV002,PRJ103,IDE,coding_stop,2026-12-14T16:23:01.000000,SES0093,VS Code,80.0,,stopped,JavaScript,Valid
+EVT01072,DEV008,PRJ102,IDE,file_save,2026-12-17T17:20:23.000000,SES0022,PyCharm,11.0,,active,Java,Valid
+EVT00411,DEV008,PRJ102,GitHub,code_review,2026-12-21T10:07:08.000000,,cognistream-api,,,active,,Valid
+EVT00918,DEV003,PRJ103,GitHub,commit,2026-12-06T08:26:32.000000,,cognistream-dashboard,21.0,,active,,Valid
+EVT01389,DEV007,PRJ101,IDE,file_save,2026-12-06T16:09:47.000000,SES0172,VS Code,3.0,,active,SQL,Valid
+EVT00348,DEV006,PRJ103,GitHub,pull_request,2026-12-01T19:44:22.000000,,data-pipeline,,,active,,Valid
+EVT00218,DEV005,PRJ103,GitHub,pull_request,2026-12-07T10:39:54.000000,,cognistream-dashboard,,,active,,Valid
+EVT01259,DEV004,PRJ102,IDE,file_save,2026-12-04T08:56:27.000000,SES0127,VS Code,3.0,,active,Java,Valid
+EVT00353,DEV003,PRJ103,IDE,coding_pause,2026-12-18T19:56:59.000000,SES0158,Jupyter Notebook,92.0,Meeting,paused,JavaScript,Valid
+EVT01369,DEV005,PRJ103,IDE,coding_stop,2026-12-07T16:05:28.000000,SES0063,PyCharm,84.0,,stopped,SQL,Valid
+EVT00372,DEV010,PRJ103,IDE,coding_stop,2026-12-14T09:26:09.000000,SES0038,VS Code,146.0,,stopped,Python,Valid
+EVT00364,DEV005,PRJ101,GitHub,push,2026-12-16T09:19:50.000000,,cognistream-dashboard,,,active,,Valid
+EVT00740,DEV004,PRJ101,GitHub,push,2026-12-21T12:37:05.000000,,cognistream-api,,,active,,Valid
+EVT01397,DEV010,PRJ103,Slack,notification,2026-12-17T17:56:17.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00921,DEV006,PRJ101,IDE,coding_stop,2026-12-03T11:26:19.000000,SES0154,PyCharm,128.0,,stopped,Python,Valid
+EVT00628,DEV007,PRJ103,IDE,coding_stop,2026-12-06T15:32:27.000000,SES0142,Jupyter Notebook,116.0,,stopped,Java,Valid
+EVT00993,DEV010,PRJ103,GitHub,code_review,2026-12-09T08:58:46.000000,,cognistream-dashboard,,,active,,Valid
+EVT00503,DEV002,PRJ103,GitHub,push,2026-12-09T11:35:27.000000,,cognistream-api,,,active,,Valid
+EVT00928,DEV004,PRJ103,GitHub,commit,2026-12-08T17:55:24.000000,,cognistream-api,,,active,,Valid
+EVT00172,DEV008,PRJ103,Slack,reply,2026-12-16T13:59:51.000000,,#code-review,,Slack notification,active,,Valid
+EVT01092,DEV009,PRJ102,IDE,file_save,2026-12-09T18:16:19.000000,SES0107,VS Code,11.0,,active,JavaScript,Valid
+EVT00089,DEV001,PRJ101,IDE,coding_resume,2026-12-09T16:08:59.000000,SES0074,VS Code,113.0,,active,Java,Valid
+EVT00990,DEV010,PRJ102,Slack,mention,2026-12-04T16:22:44.000000,,#code-review,,Code review request,active,,Valid
+EVT00185,DEV010,PRJ101,IDE,coding_stop,2026-12-05T14:32:58.000000,SES0015,Jupyter Notebook,32.0,,stopped,JavaScript,Valid
+EVT00788,DEV005,PRJ103,GitHub,code_review,2026-12-20T10:22:42.000000,,data-pipeline,24.0,,active,,Valid
+EVT01202,DEV003,PRJ101,IDE,file_save,2026-12-09T18:17:05.000000,SES0064,Jupyter Notebook,13.0,,active,SQL,Valid
+EVT00654,DEV006,PRJ103,Slack,mention,2026-12-10T14:03:40.000000,,#project-cognistream,,,active,,Valid
+EVT00105,DEV008,PRJ101,GitHub,code_review,2026-12-08T14:36:22.000000,,data-pipeline,,,active,,Valid
+EVT01091,DEV007,PRJ101,IDE,coding_stop,2026-12-07T15:07:22.000000,SES0119,VS Code,106.0,,stopped,Java,Valid
+EVT01249,DEV003,PRJ101,IDE,coding_stop,,SES0156,Jupyter Notebook,80.0,,stopped,SQL,Valid
+EVT00799,DEV004,PRJ102,GitHub,push,2026-12-21T16:12:05.000000,,cognistream-api,30.0,,active,,Valid
+EVT00507,DEV006,PRJ101,IDE,coding_pause,2026-12-14T09:22:55.000000,SES0174,Jupyter Notebook,156.0,Meeting,paused,JavaScript,Valid
+EVT01220,DEV001,PRJ103,IDE,coding_resume,2026-12-06T09:08:32.000000,SES0136,Jupyter Notebook,100.0,,active,Java,Valid
+EVT01358,DEV002,PRJ102,Slack,reply,2026-12-10T09:59:55.000000,,#development,,None,active,,Valid
+EVT01485,DEV006,PRJ101,IDE,coding_start,2026-12-11T13:12:47.000000,SES0039,Jupyter Notebook,,,active,JavaScript,Valid
+EVT01141,DEV008,PRJ102,GitHub,pull_request,2026-12-12T16:16:42.000000,,cognistream-dashboard,,,active,,Valid
+EVT00746,DEV005,PRJ101,GitHub,pull_request,2026-12-19T16:30:27.000000,,data-pipeline,5.0,,active,,Valid
+EVT00445,DEV002,PRJ103,GitHub,code_review,2026-12-05T08:29:45.000000,,cognistream-api,6.0,,active,,Valid
+EVT01021,DEV001,PRJ103,IDE,coding_start,2026-12-21T11:12:45.000000,SES0115,VS Code,,,active,Python,Valid
+EVT01196,DEV001,PRJ101,Slack,reply,2026-12-15T18:48:29.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT01193,DEV008,PRJ103,IDE,file_save,2026-12-12T11:28:45.000000,SES0078,PyCharm,6.0,,active,SQL,Valid
+EVT01481,DEV004,PRJ102,Slack,reply,2026-12-18T10:42:24.000000,,#development,,Email,active,,Valid
+EVT01422,DEV002,PRJ102,GitHub,pull_request,2026-12-14T08:46:29.000000,,cognistream-dashboard,,,active,,Valid
+EVT01390,DEV008,PRJ101,IDE,coding_start,2026-12-10T14:40:23.000000,SES0068,VS Code,,,active,SQL,Valid
+EVT01312,DEV001,PRJ103,Slack,mention,2026-12-04T13:46:02.000000,,#development,,Email,active,,Valid
+EVT00866,DEV004,PRJ101,IDE,coding_stop,2026-12-20T17:28:48.000000,SES0025,PyCharm,161.0,,stopped,Java,Valid
+EVT01070,DEV006,PRJ101,GitHub,pull_request,2026-12-03T10:45:49.000000,,cognistream-dashboard,,,active,,Valid
+EVT00899,DEV002,PRJ103,GitHub,code_review,2026-12-13T11:30:06.000000,,data-pipeline,29.0,,active,,Valid
+EVT00668,DEV006,PRJ102,IDE,coding_pause,2026-12-01T16:15:12.000000,SES0031,PyCharm,136.0,Slack notification,paused,SQL,Valid
+EVT01268,DEV006,PRJ103,IDE,coding_resume,2026-12-19T17:17:51.000000,SES0158,VS Code,172.0,,active,Java,Valid
+EVT00626,DEV006,PRJ102,GitHub,code_review,2026-12-05T12:55:42.000000,,cognistream-api,1.0,,active,,Valid
+EVT00195,DEV004,PRJ103,Slack,reply,2026-12-12T08:03:18.000000,,#project-cognistream,,Email,active,,Valid
+EVT01423,DEV006,PRJ101,Slack,mention,2026-12-09T15:50:03.000000,,#development,45.0,Code review request,active,,Valid
+EVT00005,DEV002,PRJ103,GitHub,code_review,2026-12-10T18:39:56.000000,,data-pipeline,,,active,,Valid
+EVT00179,DEV008,PRJ101,GitHub,pull_request,2026-12-20T12:44:58.000000,,cognistream-api,,,active,,Valid
+EVT00062,DEV010,PRJ101,GitHub,commit,2026-12-15T19:16:49.000000,,data-pipeline,,,active,,Valid
+EVT00679,DEV001,PRJ102,IDE,coding_stop,2026-12-02T08:30:46.000000,SES0130,PyCharm,,,stopped,Java,Valid
+EVT00240,DEV006,PRJ101,IDE,coding_resume,2026-12-18T19:53:12.000000,SES0014,PyCharm,69.0,,active,Java,Valid
+EVT01197,DEV005,PRJ103,IDE,coding_pause,2026-12-13T12:52:05.000000,SES0016,Jupyter Notebook,72.0,None,paused,Java,Valid
+EVT01279,DEV001,PRJ102,GitHub,commit,2026-12-21T19:03:20.000000,,cognistream-dashboard,35.0,,active,,Valid
+EVT00280,DEV002,PRJ103,GitHub,pull_request,2026-12-06T19:15:33.000000,,cognistream-dashboard,11.0,,active,,Valid
+EVT00098,DEV006,PRJ103,IDE,coding_pause,2026-12-13T18:05:54.000000,SES0085,Jupyter Notebook,173.0,None,paused,Java,Valid
+EVT00522,DEV008,PRJ102,IDE,coding_stop,2026-12-20T15:12:20.000000,SES0005,PyCharm,39.0,,stopped,Python,Valid
+EVT00158,DEV008,PRJ102,Slack,notification,2026-12-13T16:33:26.000000,,#code-review,,Meeting,active,,Valid
+EVT01385,DEV008,PRJ101,GitHub,commit,2026-12-01T14:51:26.000000,,,,,active,,Valid
+EVT01177,DEV004,PRJ101,IDE,coding_start,2026-12-05T08:23:49.000000,SES0105,Jupyter Notebook,,,active,Python,Valid
+EVT00485,DEV005,PRJ103,IDE,coding_stop,2026-12-20T08:49:52.000000,SES0045,Jupyter Notebook,164.0,,stopped,Java,Valid
+EVT00873,DEV003,PRJ101,IDE,coding_stop,2026-12-16T12:38:21.000000,SES0075,PyCharm,95.0,,stopped,Python,Valid
+EVT00459,DEV009,PRJ103,IDE,coding_start,2026-12-01T17:37:25.000000,SES0152,VS Code,,,active,JavaScript,Valid
+EVT00401,DEV002,PRJ102,GitHub,push,2026-12-21T08:24:56.000000,,data-pipeline,,,active,,Valid
+EVT00651,DEV003,PRJ103,GitHub,code_review,2026-12-21T08:59:02.000000,,cognistream-dashboard,,,active,,Valid
+EVT00876,DEV010,PRJ102,IDE,coding_pause,2026-12-14T13:10:06.000000,SES0117,VS Code,11.0,Email,paused,JavaScript,Valid
+EVT00281,DEV004,PRJ102,IDE,coding_resume,2026-12-21T10:11:40.000000,SES0169,VS Code,111.0,,active,Java,Valid
+EVT00248,DEV001,PRJ103,IDE,coding_stop,2026-12-02T09:52:42.000000,SES0013,VS Code,2.0,,stopped,Java,Valid
+EVT01466,DEV001,PRJ102,GitHub,push,2026-12-06T09:48:44.000000,,cognistream-api,,,active,,Valid
+EVT00458,DEV005,PRJ101,GitHub,commit,2026-12-18T11:16:46.000000,,cognistream-api,,,active,,Valid
+EVT00832,DEV010,PRJ102,Slack,message,2026-12-04T09:23:36.000000,,#development,34.0,Meeting,active,,Valid
+EVT01495,DEV010,PRJ101,IDE,file_save,2026-12-19T08:19:24.000000,SES0052,Jupyter Notebook,15.0,,active,Java,Valid
+EVT00433,DEV007,PRJ101,IDE,coding_stop,2026-12-17T19:18:44.000000,SES0171,Jupyter Notebook,13.0,,stopped,Java,Valid
+EVT00447,DEV006,PRJ101,IDE,coding_resume,2026-12-13T18:07:34.000000,SES0002,PyCharm,,,active,Python,Valid
+EVT00907,DEV007,PRJ101,IDE,file_save,2026-12-06T17:46:27.000000,SES0118,,7.0,,active,JavaScript,Valid
+EVT01384,DEV006,PRJ103,IDE,coding_stop,2026-12-11T14:12:13.000000,SES0024,Jupyter Notebook,130.0,,stopped,SQL,Valid
+EVT01313,DEV003,PRJ103,GitHub,commit,2026-12-05T18:31:27.000000,,cognistream-dashboard,,,active,,Valid
+EVT00259,DEV006,PRJ101,IDE,coding_stop,2026-12-04T14:14:53.000000,SES0020,Jupyter Notebook,88.0,,stopped,Java,Valid
+EVT00861,DEV010,PRJ102,IDE,coding_stop,2026-12-18T15:00:27.000000,SES0165,Jupyter Notebook,173.0,,stopped,Python,Valid
+EVT01173,DEV006,PRJ101,IDE,coding_resume,2026-12-08T09:57:56.000000,SES0045,VS Code,999.0,,active,Java,Suspicious
+EVT00157,DEV004,PRJ103,GitHub,code_review,2026-12-08T12:51:50.000000,,cognistream-api,,,active,,Valid
+EVT01364,DEV004,PRJ101,Slack,coding_start,2026-12-09T12:53:23.000000,SES0007,Jupyter Notebook,,,active,SQL,Valid
+EVT00469,DEV008,PRJ101,GitHub,code_review,,,cognistream-api,,,active,,Valid
+EVT01349,DEV004,PRJ103,IDE,coding_stop,2026-12-07T13:42:02.000000,SES0103,Jupyter Notebook,161.0,,stopped,Python,Valid
+EVT00244,DEV008,PRJ101,Slack,notification,2026-12-16T13:58:13.000000,,#development,,Email,active,,Valid
+EVT01084,DEV008,PRJ101,Slack,message,2026-12-21T15:40:37.000000,,#project-cognistream,14.0,Meeting,active,,Valid
+EVT01015,DEV007,PRJ102,GitHub,commit,2026-12-17T12:44:40.000000,,,,,active,,Valid
+EVT00745,DEV010,PRJ102,GitHub,pull_request,2026-12-08T17:47:05.000000,,data-pipeline,,,active,,Valid
+EVT00500,DEV006,PRJ103,IDE,coding_resume,2026-12-01T08:43:13.000000,SES0098,Jupyter Notebook,149.0,,active,Python,Valid
+EVT00029,DEV004,PRJ103,IDE,coding_stop,2026-12-20T08:39:05.000000,SES0108,Jupyter Notebook,169.0,,stopped,,Valid
+EVT00265,DEV004,PRJ103,IDE,coding_stop,2026-12-17T10:43:24.000000,SES0044,Jupyter Notebook,36.0,,stopped,SQL,Valid
+EVT01238,DEV010,PRJ102,Slack,notification,2026-12-18T15:18:06.000000,,#project-cognistream,19.0,Email,active,,Valid
+EVT00139,DEV007,PRJ101,Slack,message,2026-12-15T09:55:20.000000,,#project-cognistream,,None,active,,Valid
+EVT01457,DEV003,PRJ103,IDE,coding_stop,2026-12-12T18:44:02.000000,SES0055,VS Code,26.0,,stopped,Java,Valid
+EVT01275,DEV010,PRJ102,Slack,message,2026-12-11T09:58:23.000000,,#development,,None,active,,Valid
+EVT00207,DEV010,PRJ102,IDE,coding_pause,2026-12-07T11:17:35.000000,SES0077,PyCharm,58.0,Code review request,paused,SQL,Valid
+EVT00917,DEV007,PRJ101,GitHub,commit,2026-12-01T13:52:12.000000,,cognistream-api,,,active,,Valid
+EVT00482,DEV002,PRJ103,Slack,reply,2026-12-08T15:50:44.000000,,#development,,Slack notification,active,,Valid
+EVT01376,DEV006,PRJ101,Slack,reply,2026-12-06T18:36:21.000000,,#development,,Email,active,,Valid
+EVT00717,DEV009,PRJ102,IDE,coding_stop,2026-12-06T19:19:01.000000,SES0031,PyCharm,57.0,,stopped,JavaScript,Valid
+EVT01043,DEV004,PRJ101,GitHub,commit,2026-12-10T13:04:39.000000,,cognistream-api,24.0,,active,,Valid
+EVT00986,DEV004,PRJ103,GitHub,pull_request,2026-12-12T17:42:41.000000,,data-pipeline,,,active,,Valid
+EVT00101,DEV007,PRJ101,GitHub,pull_request,2026-12-08T16:26:36.000000,,cognistream-api,,,active,,Valid
+EVT00952,DEV004,PRJ102,GitHub,pull_request,2026-12-15T17:43:42.000000,,data-pipeline,,,active,,Valid
+EVT00102,DEV010,PRJ102,GitHub,commit,2026-12-20T18:15:31.000000,,cognistream-api,,,active,,Valid
+EVT00152,DEV010,PRJ103,IDE,file_save,2026-12-03T12:35:24.000000,SES0165,VS Code,13.0,,active,SQL,Valid
+EVT00570,DEV010,PRJ103,GitHub,push,2026-12-07T10:19:44.000000,,data-pipeline,,,active,,Valid
+EVT00944,DEV009,PRJ102,GitHub,code_review,2026-12-21T12:46:27.000000,,cognistream-api,24.0,,active,,Valid
+EVT01411,DEV010,PRJ103,IDE,coding_start,2026-12-05T11:28:09.000000,SES0173,Jupyter Notebook,,,active,SQL,Valid
+EVT01237,DEV008,PRJ103,GitHub,pull_request,2026-12-06T12:53:14.000000,,data-pipeline,,,active,,Valid
+EVT01261,DEV010,PRJ103,Slack,mention,2026-12-06T10:18:33.000000,,#code-review,,None,active,,Valid
+EVT00572,DEV001,PRJ102,Slack,reply,2026-12-14T14:19:28.000000,,#development,,Code review request,active,,Valid
+EVT01212,DEV004,PRJ102,Slack,mention,2026-12-19T08:42:46.000000,,#development,42.0,Slack notification,active,,Valid
+EVT00387,DEV004,PRJ101,IDE,coding_pause,2026-12-17T11:57:03.000000,SES0154,PyCharm,104.0,Code review request,paused,JavaScript,Valid
+EVT00011,DEV007,PRJ102,IDE,coding_stop,2026-12-08T10:32:31.000000,SES0024,VS Code,13.0,,stopped,Python,Valid
+EVT00910,DEV004,PRJ103,Slack,mention,2026-12-02T15:01:04.000000,,#project-cognistream,,Email,active,,Valid
+EVT01030,DEV003,PRJ102,Slack,mention,2026-12-20T12:20:03.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00855,DEV010,PRJ102,GitHub,code_review,2026-12-13T10:53:49.000000,,cognistream-api,,,active,,Valid
+EVT00412,DEV002,PRJ102,IDE,file_save,2026-12-19T15:51:36.000000,SES0174,PyCharm,8.0,,active,JavaScript,Valid
+EVT00807,DEV003,PRJ102,Slack,notification,2026-12-13T14:53:43.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00405,DEV005,PRJ101,IDE,coding_start,2026-12-04T15:12:38.000000,SES0052,,,,active,SQL,Valid
+EVT00595,DEV009,PRJ103,IDE,coding_resume,2026-12-21T15:31:51.000000,SES0047,PyCharm,157.0,,active,JavaScript,Valid
+EVT01452,DEV002,PRJ103,IDE,coding_stop,2026-12-03T18:41:20.000000,SES0135,PyCharm,145.0,,stopped,Java,Valid
+EVT00960,DEV009,PRJ102,IDE,coding_resume,2026-12-08T11:16:07.000000,SES0075,VS Code,23.0,,active,Python,Valid
+EVT00565,DEV002,PRJ101,IDE,coding_stop,2026-12-07T16:29:35.000000,SES0006,PyCharm,11.0,,stopped,JavaScript,Valid
+EVT00916,DEV001,PRJ103,IDE,coding_resume,2026-12-01T08:49:24.000000,SES0052,VS Code,64.0,,active,SQL,Valid
+EVT00853,DEV001,PRJ103,IDE,file_save,2026-12-16T08:57:00.000000,SES0173,PyCharm,3.0,,active,Java,Valid
+EVT00442,DEV007,PRJ101,IDE,coding_pause,2026-12-13T12:34:46.000000,SES0073,PyCharm,7.0,None,paused,SQL,Valid
+EVT01465,DEV002,PRJ103,Slack,reply,2026-12-16T11:08:33.000000,,#project-cognistream,,Email,active,,Valid
+EVT00113,DEV002,PRJ103,IDE,file_save,2026-12-15T19:19:41.000000,SES0105,VS Code,2.0,,active,JavaScript,Valid
+EVT01125,DEV004,PRJ101,IDE,coding_resume,2026-12-09T12:45:05.000000,SES0091,PyCharm,143.0,,active,JavaScript,Valid
+EVT00174,DEV003,PRJ103,Slack,notification,2026-12-15T13:28:02.000000,,#code-review,,Code review request,active,,Valid
+EVT00655,DEV002,PRJ102,Slack,mention,2026-12-10T18:12:11.000000,,#code-review,,Email,active,,Valid
+EVT00201,DEV006,PRJ103,IDE,coding_stop,2026-12-17T16:31:45.000000,SES0145,VS Code,77.0,,stopped,Java,Valid
+EVT00013,DEV005,PRJ103,IDE,coding_stop,2026-12-11T09:18:27.000000,SES0041,PyCharm,,,stopped,Python,Valid
+EVT01372,DEV003,PRJ101,IDE,coding_start,2026-12-21T14:27:25.000000,SES0125,PyCharm,,,active,Python,Valid
+EVT00171,DEV006,PRJ102,IDE,coding_start,2026-12-04T13:27:56.000000,SES0103,Jupyter Notebook,,,active,Java,Valid
+EVT00446,DEV009,PRJ101,GitHub,pull_request,2026-12-19T11:58:16.000000,,cognistream-dashboard,,,active,,Valid
+EVT00897,DEV001,PRJ102,IDE,coding_pause,2026-12-12T13:14:26.000000,SES0109,Jupyter Notebook,176.0,Email,paused,SQL,Valid
+EVT00119,DEV006,PRJ101,IDE,file_save,2026-12-20T08:17:54.000000,SES0038,VS Code,3.0,,active,SQL,Valid
+EVT01461,DEV004,PRJ103,IDE,coding_pause,2026-12-09T14:44:00.000000,SES0107,VS Code,106.0,Email,paused,SQL,Valid
+EVT00097,DEV001,PRJ103,Slack,notification,2026-12-05T14:55:41.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT01463,DEV002,PRJ103,IDE,file_save,2026-12-04T09:10:57.000000,SES0126,PyCharm,2.0,,active,JavaScript,Valid
+EVT00691,DEV008,PRJ102,Slack,push,2026-12-14T15:47:41.000000,,cognistream-api,13.0,,active,,Valid
+EVT00226,DEV002,PRJ103,GitHub,code_review,2026-12-15T08:29:08.000000,,cognistream-dashboard,,,active,,Valid
+EVT00727,DEV004,PRJ103,IDE,coding_resume,2026-12-14T12:54:27.000000,SES0049,PyCharm,18.0,,active,Java,Valid
+EVT00521,DEV005,PRJ103,IDE,coding_pause,2026-12-18T12:26:12.000000,SES0018,VS Code,47.0,Meeting,paused,SQL,Valid
+EVT00003,DEV001,PRJ101,GitHub,pull_request,2026-12-14T13:17:09.000000,,cognistream-api,22.0,,active,,Valid
+EVT00526,DEV007,PRJ102,GitHub,push,2026-12-08T19:02:12.000000,,cognistream-api,,,active,,Valid
+EVT00391,DEV002,PRJ101,IDE,coding_pause,2026-12-12T11:47:55.000000,SES0079,Jupyter Notebook,108.0,Code review request,paused,SQL,Valid
+EVT00318,DEV008,PRJ103,IDE,coding_start,2026-12-20T08:19:42.000000,SES0169,VS Code,,,active,JavaScript,Valid
+EVT00382,DEV003,PRJ103,GitHub,commit,2026-12-07T11:41:14.000000,,,,,active,,Valid
+EVT00424,DEV007,PRJ101,IDE,coding_start,2026-12-21T18:37:07.000000,SES0116,PyCharm,,,active,Java,Valid
+EVT00525,DEV001,PRJ102,Slack,reply,2026-12-13T09:34:30.000000,,#development,17.0,Email,active,,Valid
+EVT00604,DEV003,PRJ101,GitHub,pull_request,2026-12-12T08:49:12.000000,,cognistream-dashboard,,,active,,Valid
+EVT00242,DEV005,PRJ101,IDE,coding_pause,2026-12-07T11:47:07.000000,SES0123,Jupyter Notebook,63.0,None,paused,JavaScript,Valid
+EVT00657,DEV004,PRJ101,GitHub,commit,2026-12-19T11:31:24.000000,,,35.0,,active,,Valid
+EVT00784,DEV006,PRJ101,Slack,message,2026-12-01T09:29:53.000000,,#project-cognistream,,Email,active,,Valid
+EVT00176,DEV001,PRJ101,IDE,coding_resume,2026-12-03T11:49:41.000000,SES0094,PyCharm,93.0,,active,Java,Valid
+EVT01163,DEV009,PRJ102,IDE,file_save,2026-12-20T18:28:54.000000,SES0169,Jupyter Notebook,10.0,,active,Python,Valid
+EVT01354,DEV010,PRJ102,GitHub,push,2026-12-10T17:00:37.000000,,cognistream-api,,,active,,Valid
+EVT00398,DEV005,PRJ101,IDE,coding_pause,2026-12-04T14:32:37.000000,SES0079,Jupyter Notebook,43.0,Slack notification,paused,Python,Valid
+EVT00397,DEV006,PRJ103,Slack,message,2026-12-07T08:43:00.000000,,#development,,Meeting,active,,Valid
+EVT01360,DEV010,PRJ101,GitHub,pull_request,2026-12-19T18:09:20.000000,,cognistream-api,26.0,,active,,Valid
+EVT00477,DEV002,PRJ102,IDE,coding_stop,2026-12-05T12:30:49.000000,SES0060,PyCharm,22.0,,stopped,SQL,Valid
+EVT00733,DEV007,PRJ103,IDE,file_save,2026-12-11T10:19:39.000000,SES0160,PyCharm,2.0,,active,Python,Valid
+EVT00163,DEV008,PRJ102,IDE,file_save,2026-12-20T08:57:05.000000,SES0005,,,,active,JavaScript,Valid
+EVT00559,DEV004,PRJ103,GitHub,push,2026-12-12T10:48:46.000000,,cognistream-api,,,active,,Valid
+EVT00288,DEV003,PRJ101,GitHub,pull_request,2026-12-11T15:39:03.000000,,cognistream-api,,,active,,Valid
+EVT00435,DEV010,PRJ103,IDE,coding_pause,2026-12-20T11:49:46.000000,SES0050,PyCharm,76.0,Email,paused,JavaScript,Valid
+EVT00962,DEV010,PRJ103,GitHub,commit,2026-12-07T14:27:20.000000,,data-pipeline,,,active,,Valid
+EVT01118,DEV005,PRJ102,GitHub,code_review,2026-12-11T13:25:05.000000,,cognistream-dashboard,,,active,,Valid
+EVT00771,DEV004,PRJ102,IDE,coding_pause,2026-12-06T14:50:09.000000,SES0008,PyCharm,75.0,Code review request,paused,JavaScript,Valid
+EVT01001,DEV009,PRJ101,IDE,file_save,2026-12-10T12:30:18.000000,SES0068,PyCharm,4.0,,active,Python,Valid
+EVT00550,DEV008,PRJ101,IDE,coding_pause,2026-12-16T19:44:36.000000,SES0025,PyCharm,153.0,Code review request,paused,Python,Valid
+EVT01239,DEV002,PRJ101,Slack,notification,2026-12-15T13:42:07.000000,,#project-cognistream,26.0,Meeting,active,,Valid
+EVT00750,DEV005,PRJ102,GitHub,push,2026-12-14T13:55:53.000000,,data-pipeline,,,active,,Valid
+EVT01366,DEV010,PRJ102,GitHub,code_review,2026-12-02T18:24:44.000000,,data-pipeline,,,active,,Valid
+EVT00493,DEV007,PRJ102,IDE,coding_pause,2026-12-17T16:00:44.000000,SES0068,Jupyter Notebook,64.0,Code review request,paused,Python,Valid
+EVT01439,DEV009,PRJ103,IDE,coding_pause,2026-12-10T13:14:36.000000,SES0131,VS Code,105.0,Meeting,paused,SQL,Valid
+EVT00552,DEV001,PRJ103,IDE,coding_stop,2026-12-21T14:03:19.000000,SES0135,PyCharm,11.0,,stopped,SQL,Valid
+EVT00676,DEV004,PRJ102,Slack,mention,2026-12-20T10:50:50.000000,,#development,,None,active,,Valid
+EVT00246,DEV004,PRJ102,GitHub,pull_request,2026-12-19T11:31:35.000000,,data-pipeline,,,active,,Valid
+EVT00871,DEV004,PRJ103,IDE,coding_stop,2026-12-05T18:32:16.000000,SES0091,PyCharm,108.0,,stopped,Java,Valid
+EVT00681,DEV002,PRJ101,Slack,reply,2026-12-16T18:19:10.000000,,#code-review,,None,active,,Valid
+EVT00568,DEV003,PRJ101,GitHub,code_review,2026-12-13T16:43:39.000000,,data-pipeline,,,active,,Valid
+EVT00277,DEV007,PRJ102,GitHub,pull_request,2026-12-19T19:32:09.000000,,cognistream-dashboard,2.0,,active,,Valid
+EVT01171,DEV010,PRJ103,IDE,file_save,2026-12-17T18:33:16.000000,SES0034,PyCharm,12.0,,active,SQL,Valid
+EVT00084,DEV009,PRJ103,IDE,coding_pause,2026-12-16T15:05:38.000000,SES0011,VS Code,111.0,Code review request,paused,SQL,Valid
+EVT00133,DEV002,PRJ103,GitHub,commit,2026-12-17T11:24:26.000000,,cognistream-api,,,active,,Valid
+EVT00209,DEV007,PRJ102,GitHub,code_review,2026-12-05T12:02:18.000000,,cognistream-api,,,active,,Valid
+EVT01271,DEV007,PRJ103,IDE,coding_resume,2026-12-16T13:19:53.000000,SES0134,PyCharm,82.0,,active,Python,Valid
+EVT00824,DEV010,PRJ102,IDE,coding_stop,2026-12-08T12:46:27.000000,SES0130,Jupyter Notebook,29.0,,stopped,Python,Valid
+EVT01190,DEV010,PRJ101,GitHub,commit,2026-12-08T14:47:48.000000,,data-pipeline,,,active,,Valid
+EVT01283,DEV005,PRJ102,GitHub,commit,2026-12-18T13:07:21.000000,,data-pipeline,,,active,,Valid
+EVT00694,DEV001,PRJ101,Slack,mention,2026-12-12T12:29:10.000000,,#code-review,,Meeting,active,,Valid
+EVT01272,DEV005,PRJ103,IDE,file_save,2026-12-05T14:35:28.000000,SES0126,PyCharm,12.0,,active,SQL,Valid
+EVT00342,DEV004,PRJ103,IDE,coding_stop,2026-12-10T15:26:56.000000,SES0141,VS Code,123.0,,stopped,Python,Valid
+EVT00169,DEV003,PRJ101,Slack,notification,2026-12-03T19:49:29.000000,,#development,13.0,Slack notification,active,,Valid
+EVT01336,DEV004,PRJ102,IDE,file_save,2026-12-03T08:47:02.000000,SES0175,PyCharm,11.0,,active,Java,Valid
+EVT00961,DEV002,PRJ103,Slack,reply,2026-12-12T10:54:20.000000,,,,None,active,,Valid
+EVT00192,DEV009,PRJ103,GitHub,pull_request,2026-12-04T13:15:29.000000,,cognistream-api,29.0,,active,,Valid
+EVT01195,DEV005,PRJ101,IDE,coding_resume,2026-12-07T10:53:33.000000,SES0060,VS Code,79.0,,active,JavaScript,Valid
+EVT01305,DEV008,PRJ101,GitHub,commit,2026-12-12T18:46:06.000000,,cognistream-dashboard,,,active,,Valid
+EVT00206,DEV009,PRJ102,Slack,notification,2026-12-11T10:29:58.000000,,#project-cognistream,,None,active,,Valid
+EVT01289,DEV007,PRJ101,IDE,coding_stop,2026-12-18T17:13:44.000000,SES0112,VS Code,89.0,,stopped,SQL,Valid
+EVT00386,DEV005,PRJ103,IDE,coding_pause,2026-12-04T15:04:21.000000,SES0071,Jupyter Notebook,,Code review request,paused,SQL,Valid
+EVT00312,DEV008,PRJ102,GitHub,push,2026-12-04T11:31:40.000000,,data-pipeline,,,active,,Valid
+EVT01185,DEV010,PRJ103,IDE,coding_resume,2026-12-20T09:56:35.000000,SES0123,PyCharm,34.0,,active,SQL,Valid
+EVT00556,DEV010,PRJ103,IDE,coding_stop,2026-12-17T11:15:04.000000,SES0069,PyCharm,111.0,,stopped,SQL,Valid
+EVT00932,DEV008,PRJ102,Slack,reply,2026-12-14T16:39:47.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT01131,DEV009,PRJ101,Slack,message,2026-12-12T14:13:09.000000,,#code-review,,Email,active,,Valid
+EVT00425,DEV003,PRJ102,IDE,coding_stop,2026-12-01T16:47:03.000000,SES0142,PyCharm,111.0,,stopped,Java,Valid
+EVT00663,DEV009,PRJ101,IDE,coding_stop,2026-12-11T11:48:02.000000,SES0152,VS Code,45.0,,stopped,SQL,Valid
+EVT00134,DEV010,PRJ103,Slack,mention,2026-12-03T08:09:10.000000,,#code-review,,Slack notification,active,,Valid
+EVT00064,DEV002,PRJ103,IDE,file_save,2026-12-21T11:06:44.000000,SES0078,PyCharm,14.0,,active,Python,Valid
+EVT00187,DEV010,PRJ103,GitHub,pull_request,2026-12-03T16:41:10.000000,,data-pipeline,,,active,,Valid
+EVT00270,DEV007,PRJ102,IDE,coding_pause,2026-12-13T13:07:59.000000,SES0145,PyCharm,52.0,None,paused,JavaScript,Valid
+EVT01037,DEV010,PRJ101,IDE,coding_start,2026-12-13T14:01:07.000000,SES0004,VS Code,,,active,Python,Valid
+EVT00994,DEV010,PRJ102,IDE,file_save,2026-12-15T10:28:22.000000,SES0120,Jupyter Notebook,9.0,,active,SQL,Valid
+EVT00307,DEV006,PRJ102,GitHub,coding_start,2026-12-10T10:24:49.000000,SES0035,VS Code,,,active,JavaScript,Valid
+EVT00090,DEV003,PRJ102,GitHub,push,2026-12-18T08:35:26.000000,,cognistream-dashboard,8.0,,active,,Valid
+EVT00948,DEV001,PRJ102,IDE,coding_start,2026-12-01T18:37:50.000000,SES0011,VS Code,,,active,Python,Valid
+EVT01326,DEV009,PRJ101,IDE,coding_resume,2026-12-13T17:54:07.000000,SES0025,VS Code,102.0,,active,JavaScript,Valid
+EVT01103,DEV003,PRJ101,IDE,coding_resume,2026-12-10T08:57:11.000000,SES0169,VS Code,146.0,,active,Python,Valid
+EVT01203,DEV010,PRJ102,IDE,coding_start,2026-12-12T12:42:16.000000,SES0168,VS Code,,,active,Python,Valid
+EVT00083,DEV010,PRJ103,GitHub,pull_request,2026-12-19T12:28:07.000000,,cognistream-dashboard,,,active,,Valid
+EVT01102,DEV001,PRJ102,Slack,notification,2026-12-03T15:40:04.000000,,#project-cognistream,27.0,Email,active,,Valid
+EVT00160,DEV005,PRJ102,GitHub,push,2026-12-17T10:53:27.000000,,cognistream-dashboard,15.0,,active,,Valid
+EVT00938,DEV006,PRJ103,Slack,notification,2026-12-02T18:24:59.000000,,#development,,Meeting,active,,Valid
+EVT00652,DEV007,PRJ103,GitHub,pull_request,2026-12-01T16:45:49.000000,,cognistream-dashboard,,,active,,Valid
+EVT01367,DEV010,PRJ103,Slack,mention,2026-12-13T08:06:03.000000,,#code-review,,Code review request,active,,Valid
+EVT00579,DEV004,PRJ103,Slack,message,2026-12-18T14:47:02.000000,,#code-review,,None,active,,Valid
+EVT00609,DEV002,PRJ101,GitHub,pull_request,2026-12-20T16:32:06.000000,,data-pipeline,23.0,,active,,Valid
+EVT01144,DEV006,PRJ101,IDE,coding_resume,2026-12-03T11:58:24.000000,SES0164,PyCharm,28.0,,active,SQL,Valid
+EVT00520,DEV007,PRJ102,Slack,reply,2026-12-08T12:05:27.000000,,#code-review,,None,active,,Valid
+EVT01029,DEV004,PRJ101,GitHub,commit,2026-12-18T09:00:41.000000,,cognistream-dashboard,39.0,,active,,Valid
+EVT00553,DEV009,PRJ103,IDE,coding_pause,2026-12-08T10:03:43.000000,SES0101,VS Code,115.0,None,paused,Python,Valid
+EVT01456,DEV001,PRJ102,GitHub,commit,2026-12-13T11:22:34.000000,,cognistream-dashboard,44.0,,active,,Valid
+EVT00114,DEV008,PRJ101,IDE,coding_pause,2026-12-04T11:56:34.000000,SES0035,PyCharm,100.0,Email,paused,SQL,Valid
+EVT01417,DEV005,PRJ102,Slack,notification,2026-12-03T08:06:45.000000,,#code-review,,Meeting,active,,Valid
+EVT00629,DEV010,PRJ101,GitHub,code_review,2026-12-19T15:54:46.000000,,cognistream-dashboard,33.0,,active,,Valid
+EVT00220,DEV004,PRJ102,GitHub,code_review,2026-12-09T13:19:37.000000,,cognistream-api,,,active,,Valid
+EVT00107,DEV004,PRJ103,IDE,coding_pause,2026-12-12T11:40:12.000000,SES0159,PyCharm,65.0,Meeting,paused,Python,Valid
+EVT00336,DEV005,PRJ101,GitHub,pull_request,2026-12-01T14:54:28.000000,,data-pipeline,,,active,,Valid
+EVT00619,DEV008,PRJ101,IDE,coding_stop,2026-12-19T17:29:20.000000,SES0143,VS Code,25.0,,stopped,Java,Valid
+EVT00394,DEV003,PRJ102,IDE,coding_resume,2026-12-06T09:31:21.000000,SES0162,PyCharm,46.0,,active,SQL,Valid
+EVT00349,DEV008,PRJ103,GitHub,push,2026-12-10T10:31:02.000000,,data-pipeline,15.0,,active,,Valid
+EVT01024,DEV003,PRJ103,Slack,message,2026-12-09T19:08:18.000000,,#code-review,37.0,,active,,Valid
+EVT01421,DEV001,PRJ102,IDE,coding_stop,2026-12-21T19:49:27.000000,SES0172,PyCharm,7.0,,stopped,JavaScript,Valid
+EVT00480,DEV010,PRJ102,GitHub,code_review,2026-12-20T12:43:25.000000,,cognistream-dashboard,,,active,,Valid
+EVT00058,DEV003,PRJ103,GitHub,code_review,2026-12-18T08:58:25.000000,,data-pipeline,,,active,,Valid
+EVT00622,DEV009,PRJ102,GitHub,coding_resume,2026-12-13T17:36:28.000000,SES0051,Jupyter Notebook,53.0,,active,SQL,Valid
+EVT00028,DEV003,PRJ101,IDE,coding_start,2026-12-20T09:43:55.000000,SES0061,VS Code,,,active,Java,Valid
+EVT01187,DEV001,PRJ101,GitHub,commit,2026-12-18T17:55:24.000000,,data-pipeline,,,active,,Valid
+EVT00033,DEV002,PRJ101,IDE,coding_pause,2026-12-09T09:56:06.000000,SES0142,PyCharm,40.0,Code review request,paused,SQL,Valid
+EVT00762,DEV008,PRJ103,GitHub,push,2026-12-11T18:26:50.000000,,cognistream-dashboard,6.0,,active,,Valid
+EVT00736,DEV003,PRJ102,GitHub,pull_request,2026-12-14T10:19:45.000000,,cognistream-api,,,active,,Valid
+EVT01391,DEV001,PRJ102,IDE,coding_pause,2026-12-02T19:55:09.000000,SES0105,PyCharm,12.0,None,paused,Java,Valid
+EVT00036,DEV003,PRJ103,GitHub,commit,2026-12-02T13:37:35.000000,,cognistream-api,9.0,,active,,Valid
+EVT00646,DEV010,PRJ101,IDE,coding_start,2026-12-13T18:48:57.000000,SES0166,VS Code,,,active,JavaScript,Valid
+EVT01168,DEV005,PRJ101,IDE,coding_resume,2026-12-06T13:32:54.000000,SES0129,PyCharm,54.0,,active,SQL,Valid
+EVT00877,DEV008,PRJ103,IDE,file_save,2026-12-07T11:30:47.000000,SES0085,VS Code,13.0,,active,Java,Valid
+EVT00331,DEV009,PRJ101,GitHub,commit,2026-12-21T14:04:37.000000,,cognistream-dashboard,,,active,,Valid
+EVT00845,DEV008,PRJ103,GitHub,push,2026-12-17T14:07:17.000000,,data-pipeline,,,active,,Valid
+EVT00828,DEV007,PRJ102,Slack,reply,2026-12-03T09:03:27.000000,,#development,,Email,active,,Valid
+EVT00527,DEV008,PRJ102,Slack,reply,2026-12-10T13:10:40.000000,,#code-review,,None,active,,Valid
+EVT00496,DEV006,PRJ101,IDE,coding_stop,2026-12-04T09:58:05.000000,SES0174,PyCharm,170.0,,stopped,Java,Valid
+EVT00786,DEV006,PRJ101,IDE,coding_pause,2026-12-03T16:38:24.000000,SES0024,VS Code,103.0,Code review request,paused,JavaScript,Valid
+EVT00436,DEV009,PRJ101,GitHub,push,2026-12-13T08:27:17.000000,,cognistream-api,,,active,,Valid
+EVT01254,DEV002,PRJ103,GitHub,commit,2026-12-06T11:55:31.000000,,cognistream-api,,,active,,Valid
+EVT01402,DEV006,PRJ103,Slack,message,2026-12-09T09:50:23.000000,,#code-review,,Slack notification,active,,Valid
+EVT01467,DEV008,PRJ103,Slack,mention,2026-12-05T15:38:49.000000,,#development,33.0,,active,,Valid
+EVT00950,DEV006,PRJ102,Slack,mention,2026-12-08T13:42:25.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00087,DEV005,PRJ103,Slack,notification,2026-12-13T16:02:29.000000,,#development,17.0,Code review request,active,,Valid
+EVT00118,DEV001,PRJ102,GitHub,commit,2026-12-08T10:50:36.000000,,cognistream-api,36.0,,active,,Valid
+EVT01004,DEV007,PRJ102,Slack,message,2026-12-07T09:33:32.000000,,#development,,Email,active,,Valid
+EVT00806,DEV008,PRJ102,GitHub,push,2026-12-15T11:32:14.000000,,data-pipeline,,,active,,Valid
+EVT01318,DEV007,PRJ102,IDE,file_save,2026-12-06T12:32:42.000000,SES0012,VS Code,10.0,,active,Java,Valid
+EVT00854,DEV007,PRJ103,IDE,coding_resume,2026-12-03T18:41:04.000000,SES0138,PyCharm,8.0,,active,Java,Valid
+EVT01120,DEV001,PRJ101,IDE,coding_start,2026-12-02T08:08:06.000000,SES0083,VS Code,,,active,Java,Valid
+EVT01019,DEV009,PRJ101,GitHub,commit,2026-12-11T13:47:51.000000,,data-pipeline,,,active,,Valid
+EVT00415,DEV009,PRJ103,IDE,coding_stop,2026-12-20T09:27:42.000000,SES0064,PyCharm,124.0,,stopped,SQL,Valid
+EVT00906,DEV002,PRJ102,Slack,message,2026-12-21T15:22:44.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT01101,DEV002,PRJ101,Slack,message,2026-12-10T12:57:11.000000,,#development,32.0,Code review request,active,,Valid
+EVT00354,DEV003,PRJ101,Slack,mention,2026-12-01T19:36:25.000000,,#development,,None,active,,Valid
+EVT00674,DEV003,PRJ102,IDE,coding_resume,2026-12-12T10:29:46.000000,SES0050,Jupyter Notebook,162.0,,active,SQL,Valid
+EVT00934,DEV005,PRJ102,GitHub,code_review,2026-12-10T14:35:38.000000,,cognistream-dashboard,,,active,,Valid
+EVT00615,DEV008,PRJ101,Slack,message,2026-12-12T15:29:54.000000,,#code-review,23.0,,active,,Valid
+EVT01045,DEV010,PRJ102,IDE,coding_pause,2026-12-12T09:17:58.000000,SES0128,PyCharm,170.0,Code review request,paused,SQL,Valid
+EVT01409,DEV010,PRJ101,IDE,coding_stop,2026-12-02T14:08:09.000000,SES0124,Jupyter Notebook,42.0,,stopped,JavaScript,Valid
+EVT01056,DEV001,PRJ103,GitHub,commit,2026-12-06T16:10:00.000000,,cognistream-dashboard,,,active,,Valid
+EVT00778,DEV010,PRJ102,IDE,coding_pause,2026-12-17T13:27:57.000000,SES0043,PyCharm,81.0,Email,paused,JavaScript,Valid
+EVT01108,DEV007,PRJ101,IDE,coding_pause,2026-12-19T17:19:10.000000,SES0053,Jupyter Notebook,125.0,Email,paused,Java,Valid
+EVT00821,DEV003,PRJ103,IDE,coding_stop,2026-12-13T15:41:13.000000,SES0140,PyCharm,160.0,,stopped,Java,Valid
+EVT01033,DEV010,PRJ103,Slack,reply,2026-12-13T10:28:14.000000,,#project-cognistream,,Email,active,,Valid
+EVT00092,DEV007,PRJ101,GitHub,push,2026-12-20T16:47:56.000000,,cognistream-dashboard,5.0,,active,,Valid
+EVT01300,DEV004,PRJ101,IDE,coding_resume,2026-12-13T10:20:48.000000,SES0035,Jupyter Notebook,103.0,,active,SQL,Valid
+EVT00054,DEV003,PRJ101,Slack,message,2026-12-08T14:44:09.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00688,DEV008,PRJ103,Slack,notification,2026-12-17T09:30:45.000000,,#project-cognistream,,None,active,,Valid
+EVT00630,DEV001,PRJ101,Slack,mention,2026-12-19T15:45:23.000000,,#development,31.0,Slack notification,active,,Valid
+EVT01011,DEV007,PRJ102,IDE,coding_start,2026-12-10T12:31:05.000000,SES0110,PyCharm,,,active,JavaScript,Valid
+EVT01319,DEV001,PRJ102,IDE,coding_pause,2026-12-07T08:50:26.000000,SES0169,Jupyter Notebook,34.0,Code review request,paused,SQL,Valid
+EVT00941,DEV009,PRJ101,IDE,coding_start,2026-12-14T10:53:27.000000,SES0065,PyCharm,,,active,SQL,Valid
+EVT01059,DEV002,PRJ103,IDE,coding_stop,2026-12-15T15:20:41.000000,SES0165,VS Code,104.0,,stopped,Java,Valid
+EVT01180,DEV002,PRJ101,IDE,coding_pause,2026-12-16T11:03:38.000000,SES0139,Jupyter Notebook,85.0,Slack notification,paused,JavaScript,Valid
+EVT01473,DEV004,PRJ103,IDE,coding_start,2026-12-02T17:34:04.000000,SES0006,PyCharm,,,active,Java,Valid
+EVT00815,DEV004,PRJ102,IDE,coding_start,2026-12-14T08:15:53.000000,SES0122,Jupyter Notebook,,,active,SQL,Valid
+EVT00070,DEV008,PRJ103,GitHub,code_review,2026-12-08T19:30:41.000000,,cognistream-dashboard,,,active,,Valid
+EVT01054,DEV004,PRJ101,Slack,message,2026-12-01T17:53:52.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT01431,DEV004,PRJ101,Slack,reply,2026-12-15T18:51:13.000000,,#development,,Meeting,active,,Valid
+EVT00851,DEV002,PRJ101,Slack,notification,2026-12-18T12:56:27.000000,,#code-review,33.0,Code review request,active,,Valid
+EVT00601,DEV009,PRJ103,GitHub,pull_request,2026-12-01T11:36:43.000000,,cognistream-api,23.0,,active,,Valid
+EVT00230,DEV007,PRJ101,Slack,notification,2026-12-18T10:41:55.000000,,#project-cognistream,12.0,None,active,,Valid
+EVT00497,DEV008,PRJ102,GitHub,commit,2026-12-20T13:31:57.000000,,data-pipeline,,,active,,Valid
+EVT00282,DEV008,PRJ103,IDE,file_save,2026-12-14T14:00:45.000000,SES0055,PyCharm,4.0,,active,SQL,Valid
+EVT00327,DEV010,PRJ101,IDE,coding_pause,2026-12-15T13:37:31.000000,SES0051,VS Code,140.0,Meeting,paused,JavaScript,Valid
+EVT01107,DEV008,PRJ103,IDE,coding_pause,2026-12-16T14:32:25.000000,SES0050,PyCharm,65.0,Meeting,paused,JavaScript,Valid
+EVT00968,DEV006,PRJ102,Slack,notification,2026-12-13T09:33:46.000000,,#code-review,45.0,Meeting,active,,Valid
+EVT00303,DEV004,PRJ103,Slack,notification,2026-12-05T18:19:10.000000,,#development,,Code review request,active,,Valid
+EVT00304,DEV002,PRJ102,IDE,coding_pause,2026-12-21T10:03:25.000000,SES0161,PyCharm,79.0,Meeting,paused,Java,Valid
+EVT00332,DEV004,PRJ102,IDE,file_save,2026-12-09T13:59:51.000000,SES0101,Jupyter Notebook,12.0,,active,SQL,Valid
+EVT01378,DEV009,PRJ102,IDE,coding_pause,2026-12-21T18:12:49.000000,SES0148,VS Code,91.0,None,paused,JavaScript,Valid
+EVT01133,DEV003,PRJ103,GitHub,code_review,2026-12-09T16:38:31.000000,,cognistream-api,,,active,,Valid
+EVT00159,DEV001,PRJ103,GitHub,pull_request,2026-12-16T13:35:59.000000,,cognistream-api,34.0,,active,,Valid
+EVT01018,DEV010,PRJ101,GitHub,pull_request,2026-12-14T10:16:31.000000,,cognistream-dashboard,,,active,,Valid
+EVT00263,DEV003,PRJ102,GitHub,commit,2026-12-15T16:35:32.000000,,cognistream-api,,,active,,Valid
+EVT00794,DEV003,PRJ101,GitHub,code_review,2026-12-13T08:05:26.000000,,cognistream-dashboard,,,active,,Valid
+EVT00099,DEV009,PRJ101,IDE,coding_resume,2026-12-20T09:15:40.000000,SES0176,PyCharm,74.0,,active,JavaScript,Valid
+EVT00901,DEV007,PRJ102,GitHub,commit,2026-12-07T11:18:42.000000,,cognistream-dashboard,,,active,,Valid
+EVT00779,DEV001,PRJ101,IDE,coding_resume,2026-12-05T08:14:11.000000,SES0010,VS Code,121.0,,active,SQL,Valid
+EVT00222,DEV002,PRJ103,IDE,coding_pause,2026-12-10T13:39:14.000000,SES0057,Jupyter Notebook,35.0,Email,paused,JavaScript,Valid
+EVT01166,DEV008,PRJ102,IDE,coding_start,2026-12-14T10:01:18.000000,SES0118,PyCharm,,,active,Python,Valid
+EVT00774,DEV008,PRJ102,Slack,reply,2026-12-20T18:51:38.000000,,#development,,Slack notification,active,,Valid
+EVT00059,DEV003,PRJ102,GitHub,code_review,2026-12-06T08:16:24.000000,,cognistream-dashboard,30.0,,active,,Valid
+EVT00621,DEV002,PRJ101,Slack,message,2026-12-05T17:57:48.000000,,#development,,Slack notification,active,,Valid
+EVT01234,DEV003,PRJ103,IDE,file_save,2026-12-13T11:43:12.000000,SES0068,Jupyter Notebook,8.0,,active,JavaScript,Valid
+EVT01480,DEV004,PRJ102,Slack,mention,2026-12-05T15:06:34.000000,,#code-review,,Code review request,active,,Valid
+EVT00732,DEV004,PRJ103,GitHub,code_review,2026-12-05T08:06:47.000000,,cognistream-dashboard,5.0,,active,,Valid
+EVT01438,DEV010,PRJ102,GitHub,commit,2026-12-14T19:48:08.000000,,cognistream-api,,,active,,Valid
+EVT00252,DEV003,PRJ101,IDE,coding_stop,2026-12-07T17:33:16.000000,SES0091,VS Code,69.0,,stopped,Java,Valid
+EVT00041,DEV009,PRJ102,IDE,coding_resume,2026-12-01T09:56:16.000000,SES0046,VS Code,149.0,,active,SQL,Valid
+EVT00116,DEV004,PRJ102,GitHub,pull_request,2026-12-15T11:54:23.000000,,cognistream-dashboard,44.0,,active,,Valid
+EVT00640,DEV008,PRJ102,IDE,coding_resume,2026-12-05T16:55:27.000000,SES0004,Jupyter Notebook,74.0,,active,Java,Valid
+EVT00016,DEV002,PRJ103,GitHub,commit,2026-12-16T09:48:34.000000,,cognistream-api,,,active,,Valid
+EVT01292,DEV001,PRJ101,IDE,coding_pause,2026-12-14T15:21:21.000000,SES0166,Jupyter Notebook,26.0,Meeting,paused,SQL,Valid
+EVT00558,DEV005,PRJ101,IDE,coding_start,2026-12-12T17:52:51.000000,SES0114,Jupyter Notebook,,,active,JavaScript,Valid
+EVT00554,DEV003,PRJ101,Slack,notification,2026-12-11T09:30:36.000000,,#project-cognistream,,None,active,,Valid
+EVT01291,DEV003,PRJ102,IDE,coding_resume,2026-12-19T13:23:36.000000,SES0097,Jupyter Notebook,169.0,,active,Python,Valid
+EVT01392,DEV003,PRJ101,IDE,file_save,2026-12-01T13:57:14.000000,SES0024,VS Code,7.0,,active,Python,Valid
+EVT00684,DEV010,PRJ101,IDE,coding_stop,2026-12-03T17:56:21.000000,SES0015,VS Code,132.0,,stopped,SQL,Valid
+EVT00564,DEV002,PRJ101,IDE,coding_pause,2026-12-10T18:24:14.000000,SES0098,Jupyter Notebook,131.0,Slack notification,paused,SQL,Valid
+EVT00528,DEV005,PRJ101,GitHub,code_review,2026-12-12T08:55:42.000000,,cognistream-api,8.0,,active,,Valid
+EVT01109,DEV006,PRJ103,IDE,coding_pause,2026-12-04T17:24:27.000000,SES0052,PyCharm,146.0,Code review request,paused,SQL,Valid
+EVT00719,DEV007,PRJ101,GitHub,code_review,2026-12-07T09:02:50.000000,,data-pipeline,,,active,,Valid
+EVT01216,DEV006,PRJ103,Slack,message,2026-12-16T17:14:28.000000,,#code-review,,Meeting,active,,Valid
+EVT00142,DEV003,PRJ101,Slack,mention,2026-12-17T18:07:33.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00703,DEV006,PRJ102,IDE,coding_resume,2026-12-12T08:18:22.000000,SES0090,PyCharm,79.0,,active,Java,Valid
+EVT00647,DEV005,PRJ102,IDE,coding_pause,2026-12-03T18:29:59.000000,SES0071,VS Code,110.0,Code review request,paused,SQL,Valid
+EVT00065,DEV009,PRJ102,IDE,coding_pause,2026-12-12T09:32:41.000000,SES0088,VS Code,4.0,Email,paused,Java,Valid
+EVT00180,DEV008,PRJ101,GitHub,commit,2026-12-15T09:51:43.000000,,cognistream-dashboard,,,active,,Valid
+EVT00927,DEV009,PRJ102,IDE,coding_start,2026-12-21T12:48:01.000000,,Jupyter Notebook,,,active,SQL,Valid
+EVT01435,DEV006,PRJ103,Slack,reply,2026-12-21T16:52:14.000000,,#development,,None,active,,Valid
+EVT00837,DEV006,PRJ103,GitHub,code_review,2026-12-02T18:56:28.000000,,data-pipeline,,,active,,Valid
+EVT01049,DEV009,PRJ103,Slack,notification,2026-12-16T16:34:52.000000,,#code-review,6.0,None,active,,Valid
+EVT01112,DEV002,PRJ101,GitHub,pull_request,2026-12-11T19:00:45.000000,,data-pipeline,30.0,,active,,Valid
+EVT01165,DEV005,PRJ103,Slack,mention,2026-12-04T17:31:23.000000,,#project-cognistream,,Email,active,,Valid
+EVT00919,DEV010,PRJ101,IDE,file_save,2026-12-18T14:27:07.000000,SES0060,Jupyter Notebook,4.0,,active,Python,Valid
+EVT00450,DEV005,PRJ103,GitHub,push,2026-12-21T13:00:35.000000,,cognistream-api,,,active,,Valid
+EVT00720,DEV005,PRJ101,GitHub,commit,2026-12-03T12:42:00.000000,,cognistream-api,,,active,,Valid
+EVT00368,DEV010,PRJ101,Slack,notification,2026-12-16T12:05:25.000000,,#code-review,,Slack notification,active,,Valid
+EVT00213,DEV007,PRJ103,IDE,file_save,2026-12-16T15:41:12.000000,SES0074,PyCharm,6.0,,active,SQL,Valid
+EVT00981,DEV007,PRJ103,GitHub,push,2026-12-01T11:19:02.000000,,data-pipeline,,,active,,Valid
+EVT00290,DEV003,PRJ101,IDE,coding_resume,2026-12-19T08:50:48.000000,SES0057,Jupyter Notebook,75.0,,active,Python,Valid
+EVT01298,DEV003,PRJ101,Slack,message,2026-12-07T14:05:46.000000,,#project-cognistream,44.0,None,active,,Valid
+EVT00545,DEV007,PRJ103,IDE,coding_resume,2026-12-11T17:15:36.000000,SES0140,PyCharm,55.0,,active,Java,Valid
+EVT01307,DEV007,PRJ101,Slack,notification,2026-12-10T14:16:47.000000,,#project-cognistream,,None,active,,Valid
+EVT01233,DEV007,PRJ101,IDE,coding_start,2026-12-17T13:12:53.000000,SES0143,PyCharm,,,active,Python,Valid
+EVT01398,DEV010,PRJ103,Slack,reply,2026-12-02T19:57:51.000000,,#development,,Slack notification,active,,Valid
+EVT00008,DEV003,PRJ103,IDE,coding_stop,2026-12-08T10:29:24.000000,SES0070,,164.0,,stopped,JavaScript,Valid
+EVT00886,DEV006,PRJ103,Slack,reply,2026-12-12T16:44:30.000000,,#project-cognistream,,Email,active,,Valid
+EVT01242,DEV006,PRJ103,GitHub,push,2026-12-02T12:28:26.000000,,data-pipeline,11.0,,active,,Valid
+EVT00723,DEV005,PRJ101,GitHub,push,2026-12-18T08:46:06.000000,,data-pipeline,,,active,,Valid
+EVT00518,DEV006,PRJ102,IDE,file_save,2026-12-16T16:00:44.000000,SES0126,Jupyter Notebook,13.0,,active,Java,Valid
+EVT00403,DEV009,PRJ102,Slack,message,2026-12-16T19:09:13.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00734,DEV008,PRJ101,IDE,coding_resume,2026-12-10T18:31:31.000000,SES0130,PyCharm,67.0,,active,SQL,Valid
+EVT00144,DEV008,PRJ103,IDE,coding_resume,2026-12-19T15:43:59.000000,SES0145,PyCharm,165.0,,active,SQL,Valid
+EVT00819,DEV003,PRJ103,GitHub,commit,2026-12-02T18:45:51.000000,,data-pipeline,,,active,,Valid
+EVT00560,DEV010,PRJ101,IDE,file_save,2026-12-10T08:21:44.000000,SES0029,Jupyter Notebook,5.0,,active,Java,Valid
+EVT01184,DEV001,PRJ101,Slack,mention,2026-12-16T09:51:36.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00360,DEV003,PRJ103,Slack,notification,2026-12-03T16:57:05.000000,,#code-review,40.0,Email,active,,Valid
+EVT01124,DEV009,PRJ103,Slack,message,2026-12-08T17:30:42.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00704,DEV007,PRJ102,GitHub,code_review,2026-12-10T10:51:46.000000,,cognistream-dashboard,,,active,,Valid
+EVT00060,DEV005,PRJ102,Slack,notification,2026-12-09T09:30:01.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00926,DEV001,PRJ101,GitHub,push,2026-12-20T15:47:56.000000,,cognistream-dashboard,18.0,,active,,Valid
+EVT00879,DEV001,PRJ101,IDE,coding_pause,2026-12-07T11:18:11.000000,SES0057,PyCharm,68.0,Meeting,paused,SQL,Valid
+EVT00012,DEV010,PRJ101,IDE,coding_resume,2026-12-13T14:38:29.000000,SES0136,PyCharm,65.0,,active,Python,Valid
+EVT00539,DEV010,PRJ103,GitHub,push,2026-12-03T08:59:58.000000,,cognistream-api,32.0,,active,,Valid
+EVT00414,DEV001,PRJ103,GitHub,pull_request,2026-12-17T19:36:46.000000,,data-pipeline,,,active,,Valid
+EVT01198,DEV007,PRJ102,GitHub,code_review,2026-12-02T11:13:24.000000,,data-pipeline,28.0,,active,,Valid
+EVT00075,DEV005,PRJ101,IDE,file_save,2026-12-02T16:18:44.000000,SES0033,VS Code,11.0,,active,Java,Valid
+EVT00585,DEV010,PRJ103,IDE,coding_pause,2026-12-05T10:55:09.000000,SES0046,Jupyter Notebook,,Email,paused,SQL,Valid
+EVT01111,DEV006,PRJ102,GitHub,push,2026-12-06T13:15:04.000000,,cognistream-dashboard,,,active,,Valid
+EVT00178,DEV005,PRJ101,Slack,mention,2026-12-04T08:47:11.000000,,#code-review,,Email,active,,Valid
+EVT01147,DEV008,PRJ103,GitHub,commit,2026-12-05T15:43:09.000000,,cognistream-dashboard,,,active,,Valid
+EVT01430,DEV006,PRJ101,IDE,coding_start,2026-12-15T08:15:35.000000,SES0040,VS Code,,,active,SQL,Valid
+EVT00605,DEV009,PRJ101,Slack,notification,2026-12-07T13:59:30.000000,,#project-cognistream,,None,active,,Valid
+EVT00490,DEV009,PRJ101,Slack,message,2026-12-17T12:21:07.000000,,#code-review,,Code review request,active,,Valid
+EVT00765,DEV006,PRJ103,Slack,mention,2026-12-03T09:10:15.000000,,#code-review,,Meeting,active,,Valid
+EVT00956,DEV005,PRJ103,Slack,message,2026-12-18T15:10:57.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00748,DEV001,PRJ103,IDE,file_save,2026-12-17T10:36:31.000000,SES0055,Jupyter Notebook,11.0,,active,Java,Valid
+EVT00708,DEV004,PRJ101,Slack,notification,2026-12-01T10:16:19.000000,,#development,,Email,active,,Valid
+EVT00081,DEV005,PRJ103,GitHub,pull_request,2026-12-15T09:43:14.000000,,data-pipeline,,,active,,Valid
+EVT00474,DEV009,PRJ103,GitHub,push,2026-12-14T10:38:06.000000,,data-pipeline,40.0,,active,,Valid
+EVT00473,DEV003,PRJ103,IDE,coding_pause,2026-12-11T15:38:37.000000,SES0018,VS Code,59.0,Email,paused,Java,Valid
+EVT00229,DEV003,PRJ101,GitHub,code_review,2026-12-21T19:41:26.000000,,cognistream-dashboard,,,active,,Valid
+EVT01013,DEV009,PRJ103,GitHub,commit,2026-12-06T11:54:37.000000,,cognistream-api,,,active,,Valid
+EVT00942,DEV010,PRJ102,IDE,coding_resume,2026-12-14T19:55:05.000000,SES0028,VS Code,163.0,,active,SQL,Valid
+EVT00783,DEV004,PRJ102,Slack,message,2026-12-04T13:01:18.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00884,DEV003,PRJ102,IDE,coding_pause,2026-12-08T08:40:50.000000,SES0072,VS Code,33.0,None,paused,Java,Valid
+EVT01301,DEV010,PRJ102,IDE,coding_resume,2026-12-18T09:22:31.000000,SES0172,VS Code,151.0,,active,Python,Valid
+EVT00648,DEV001,PRJ102,IDE,coding_pause,2026-12-13T13:03:16.000000,SES0068,Jupyter Notebook,46.0,Email,paused,Python,Valid
+EVT00254,DEV002,PRJ102,IDE,coding_start,2026-12-13T14:35:30.000000,SES0015,PyCharm,,,active,Python,Valid
+EVT01299,DEV006,PRJ101,GitHub,push,2026-12-16T16:43:25.000000,,cognistream-dashboard,,,active,,Valid
+EVT00764,DEV008,PRJ103,Slack,mention,2026-12-01T08:41:41.000000,,#development,29.0,Meeting,active,,Valid
+EVT00766,DEV008,PRJ102,IDE,coding_pause,2026-12-05T12:11:43.000000,SES0152,VS Code,84.0,Code review request,paused,JavaScript,Valid
+EVT00731,DEV008,PRJ103,IDE,coding_pause,2026-12-20T14:31:32.000000,SES0072,VS Code,38.0,Email,paused,Python,Valid
+EVT00594,DEV007,PRJ103,Slack,mention,2026-12-11T12:33:36.000000,,#development,,Code review request,active,,Valid
+EVT01276,DEV005,PRJ103,IDE,coding_start,2026-12-16T14:02:44.000000,SES0065,PyCharm,,,active,SQL,Valid
+EVT00438,DEV008,PRJ103,GitHub,pull_request,2026-12-18T13:04:50.000000,,data-pipeline,,,active,,Valid
+EVT00106,DEV005,PRJ101,GitHub,code_review,2026-12-19T18:49:47.000000,,data-pipeline,,,active,,Valid
+EVT00753,DEV004,PRJ101,Slack,message,2026-12-09T10:01:16.000000,,#code-review,,Code review request,active,,Valid
+EVT00775,DEV005,PRJ102,GitHub,code_review,2026-12-12T10:57:35.000000,,cognistream-dashboard,12.0,,active,,Valid
+EVT00569,DEV010,PRJ101,IDE,push,2026-12-14T12:58:38.000000,,cognistream-api,35.0,,active,,Valid
+EVT01450,DEV006,PRJ102,IDE,coding_stop,2026-12-18T14:50:28.000000,SES0030,Jupyter Notebook,172.0,,stopped,Python,Valid
+EVT00025,DEV004,PRJ102,Slack,notification,2026-12-02T10:24:00.000000,,#project-cognistream,,,active,,Valid
+EVT01396,DEV005,PRJ103,GitHub,code_review,2026-12-04T11:14:16.000000,,cognistream-dashboard,43.0,,active,,Valid
+EVT00164,DEV002,PRJ102,Slack,notification,2026-12-08T12:07:03.000000,,#project-cognistream,41.0,,active,,Valid
+EVT00635,DEV008,PRJ101,IDE,coding_pause,2026-12-05T16:04:54.000000,SES0072,Jupyter Notebook,65.0,Meeting,paused,SQL,Valid
+EVT00365,DEV002,PRJ103,IDE,coding_pause,2026-12-18T14:11:23.000000,SES0098,VS Code,95.0,Meeting,paused,Java,Valid
+EVT00695,DEV003,PRJ103,Slack,reply,2026-12-05T10:15:07.000000,,#development,21.0,None,active,,Valid
+EVT01324,DEV005,PRJ102,GitHub,pull_request,2026-12-11T15:43:29.000000,,data-pipeline,40.0,,active,,Valid
+EVT00400,DEV003,PRJ102,Slack,reply,2026-12-01T11:14:46.000000,,#code-review,,Meeting,active,,Valid
+EVT01338,DEV005,PRJ102,Slack,message,2026-12-02T13:25:45.000000,,#project-cognistream,,Email,active,,Valid
+EVT01474,DEV010,PRJ102,IDE,coding_pause,2026-12-15T19:15:43.000000,SES0126,PyCharm,157.0,Code review request,paused,SQL,Valid
+EVT01057,DEV009,PRJ103,IDE,coding_resume,2026-12-09T17:32:19.000000,SES0059,Jupyter Notebook,109.0,,active,JavaScript,Valid
+EVT01404,DEV009,PRJ101,Slack,message,2026-12-13T16:12:09.000000,,#development,,Meeting,active,,Valid
+EVT00344,DEV006,PRJ102,IDE,coding_resume,2026-12-18T15:22:58.000000,SES0145,Jupyter Notebook,129.0,,active,SQL,Valid
+EVT01339,DEV003,PRJ102,IDE,coding_start,2026-12-19T09:46:10.000000,SES0094,PyCharm,,,active,Java,Valid
+EVT00589,DEV001,PRJ103,GitHub,push,2026-12-12T08:09:54.000000,,data-pipeline,37.0,,active,,Valid
+EVT00532,DEV006,PRJ103,GitHub,code_review,2026-12-05T12:57:02.000000,,cognistream-dashboard,,,active,,Valid
+EVT00035,DEV001,PRJ101,IDE,coding_pause,2026-12-11T10:40:16.000000,SES0042,PyCharm,114.0,None,paused,Java,Valid
+EVT00760,DEV004,PRJ102,IDE,coding_start,2026-12-18T14:19:40.000000,SES0180,PyCharm,,,active,SQL,Valid
+EVT01351,DEV004,PRJ101,GitHub,push,2026-12-15T10:02:38.000000,,cognistream-api,18.0,,active,,Valid
+EVT00315,DEV007,PRJ103,Slack,notification,2026-12-13T09:40:34.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00237,DEV008,PRJ101,IDE,coding_stop,2026-12-12T18:42:24.000000,SES0135,Jupyter Notebook,82.0,,stopped,Java,Valid
+EVT01293,DEV001,PRJ102,GitHub,push,2026-12-20T15:37:36.000000,,data-pipeline,,,active,,Valid
+EVT01499,DEV002,PRJ101,IDE,coding_start,2026-12-01T19:51:21.000000,SES0159,,,,active,Python,Valid
+EVT00096,DEV008,PRJ101,Slack,reply,2026-12-05T16:37:21.000000,,#development,,Email,active,,Valid
+EVT00186,DEV004,PRJ102,GitHub,pull_request,2026-12-17T12:54:05.000000,,data-pipeline,41.0,,active,,Valid
+EVT00573,DEV003,PRJ101,IDE,coding_start,2026-12-01T17:39:17.000000,SES0156,PyCharm,,,active,JavaScript,Valid
+EVT00531,DEV002,PRJ101,IDE,coding_stop,2026-12-16T11:20:35.000000,SES0166,PyCharm,89.0,,stopped,Java,Valid
+EVT00818,DEV009,PRJ101,Slack,message,2026-12-03T13:20:25.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00610,DEV005,PRJ103,Slack,reply,2026-12-08T10:04:19.000000,,#code-review,,Code review request,active,,Valid
+EVT00340,DEV001,PRJ101,GitHub,code_review,2026-12-19T14:52:46.000000,,cognistream-api,,,active,,Valid
+EVT00295,DEV007,PRJ101,IDE,coding_stop,2026-12-20T10:50:13.000000,SES0053,PyCharm,,,stopped,SQL,Valid
+EVT00031,DEV002,PRJ103,GitHub,commit,2026-12-07T16:16:08.000000,,cognistream-api,,,active,,Valid
+EVT01329,DEV008,PRJ102,IDE,coding_resume,2026-12-15T10:59:55.000000,SES0046,VS Code,103.0,,active,SQL,Valid
+EVT00744,DEV004,PRJ102,GitHub,code_review,2026-12-21T09:53:54.000000,,cognistream-dashboard,,,active,,Valid
+EVT00258,DEV010,PRJ102,GitHub,push,2026-12-18T13:24:48.000000,,data-pipeline,,,active,,Valid
+EVT01223,DEV010,PRJ103,IDE,file_save,2026-12-03T10:57:00.000000,SES0152,PyCharm,10.0,,active,SQL,Valid
+EVT01170,DEV005,PRJ103,IDE,file_save,2026-12-10T14:04:58.000000,SES0166,Jupyter Notebook,8.0,,active,Java,Valid
+EVT01286,DEV005,PRJ101,IDE,file_save,2026-12-13T19:18:11.000000,SES0072,Jupyter Notebook,3.0,,active,SQL,Valid
+EVT00925,DEV004,PRJ103,GitHub,code_review,2026-12-03T08:08:23.000000,,cognistream-api,,,active,,Valid
+EVT00900,DEV003,PRJ101,IDE,coding_start,2026-12-18T10:02:52.000000,SES0177,VS Code,,,active,Java,Valid
+EVT01079,DEV007,PRJ102,GitHub,commit,2026-12-09T18:11:05.000000,,cognistream-dashboard,18.0,,active,,Valid
+EVT01256,DEV003,PRJ101,Slack,mention,2026-12-11T19:36:38.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00637,DEV004,PRJ102,IDE,coding_pause,2026-12-06T16:55:02.000000,SES0088,Jupyter Notebook,22.0,Meeting,paused,JavaScript,Valid
+EVT00705,DEV003,PRJ103,IDE,coding_resume,2026-12-20T09:09:13.000000,SES0078,VS Code,,,active,SQL,Valid
+EVT00937,DEV002,PRJ102,Slack,message,2026-12-19T10:12:48.000000,,#code-review,,Code review request,active,,Valid
+EVT00441,DEV002,PRJ103,IDE,coding_start,2026-12-12T15:15:57.000000,SES0165,VS Code,,,active,JavaScript,Valid
+EVT01028,DEV001,PRJ103,GitHub,push,2026-12-08T12:02:40.000000,,cognistream-api,18.0,,active,,Valid
+EVT00221,DEV004,PRJ101,GitHub,pull_request,2026-12-04T15:19:10.000000,,data-pipeline,,,active,,Valid
+EVT00974,DEV008,PRJ103,IDE,coding_start,2026-12-13T12:40:41.000000,SES0114,VS Code,,,active,SQL,Valid
+EVT01000,DEV009,PRJ102,GitHub,push,2026-12-02T14:31:24.000000,,cognistream-dashboard,8.0,,active,,Valid
+EVT01251,DEV002,PRJ101,Slack,notification,2026-12-14T16:17:30.000000,,#code-review,45.0,None,active,,Valid
+EVT00328,DEV004,PRJ103,Slack,coding_start,2026-12-12T18:53:44.000000,SES0003,VS Code,,,active,SQL,Valid
+EVT00697,DEV009,PRJ102,Slack,reply,2026-12-04T08:25:59.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT01154,DEV009,PRJ101,GitHub,code_review,2026-12-13T14:06:08.000000,,data-pipeline,,,active,,Valid
+EVT00390,DEV003,PRJ103,Slack,code_review,2026-12-09T19:51:35.000000,,cognistream-api,,,active,,Valid
+EVT01100,DEV005,PRJ101,IDE,coding_start,2026-12-05T18:01:40.000000,SES0149,VS Code,,,active,Python,Valid
+EVT01345,DEV005,PRJ102,Slack,message,2026-12-17T19:55:33.000000,,#development,,None,active,,Valid
+EVT00761,DEV008,PRJ102,GitHub,push,2026-12-01T14:59:58.000000,,cognistream-api,6.0,,active,,Valid
+EVT01303,DEV008,PRJ101,IDE,file_save,2026-12-02T11:19:27.000000,SES0024,PyCharm,6.0,,active,Java,Valid
+EVT01110,DEV003,PRJ101,IDE,coding_resume,2026-12-17T12:37:26.000000,SES0076,Jupyter Notebook,155.0,,active,SQL,Valid
+EVT00204,DEV001,PRJ103,GitHub,push,2026-12-04T11:01:28.000000,,cognistream-dashboard,10.0,,active,,Valid
+EVT00857,DEV004,PRJ101,IDE,coding_pause,2026-12-20T18:19:51.000000,SES0057,VS Code,60.0,Email,paused,SQL,Valid
+EVT00898,DEV001,PRJ101,IDE,coding_stop,2026-12-05T13:36:40.000000,SES0155,Jupyter Notebook,156.0,,stopped,Java,Valid
+EVT00923,DEV008,PRJ101,GitHub,pull_request,2026-12-11T08:38:58.000000,,cognistream-dashboard,,,active,,Valid
+EVT00614,DEV010,PRJ102,IDE,file_save,2026-12-12T14:11:44.000000,SES0171,Jupyter Notebook,6.0,,active,SQL,Valid
+EVT01199,DEV001,PRJ103,GitHub,pull_request,2026-12-12T08:58:38.000000,,cognistream-dashboard,,,active,,Valid
+EVT00057,DEV007,PRJ102,Slack,mention,2026-12-01T14:21:42.000000,,#code-review,,Email,active,,Valid
+EVT01087,DEV009,PRJ102,Slack,mention,2026-12-17T13:07:59.000000,,#development,,Code review request,active,,Valid
+EVT00915,DEV001,PRJ103,Slack,notification,2026-12-17T18:42:45.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00289,DEV007,PRJ103,Slack,reply,2026-12-17T18:31:26.000000,,#code-review,,Email,active,,Valid
+EVT00378,DEV002,PRJ102,Slack,reply,2026-12-17T14:08:49.000000,,#development,,None,active,,Valid
+EVT01098,DEV002,PRJ103,IDE,coding_stop,2026-12-13T08:47:46.000000,SES0034,VS Code,117.0,,stopped,SQL,Valid
+EVT00296,DEV006,PRJ103,GitHub,push,2026-12-10T12:36:17.000000,,data-pipeline,,,active,,Valid
+EVT00492,DEV008,PRJ101,Slack,message,2026-12-09T09:24:40.000000,,#code-review,,Meeting,active,,Valid
+EVT01005,DEV003,PRJ103,IDE,coding_start,2026-12-09T11:30:25.000000,SES0096,Jupyter Notebook,,,active,SQL,Valid
+EVT00462,DEV008,PRJ101,GitHub,push,2026-12-06T17:36:42.000000,,cognistream-api,,,active,,Valid
+EVT00362,DEV005,PRJ103,IDE,coding_stop,2026-12-10T12:15:06.000000,SES0013,VS Code,101.0,,stopped,Java,Valid
+EVT00587,DEV009,PRJ101,Slack,notification,2026-12-20T15:15:13.000000,,#project-cognistream,,Email,active,,Valid
+EVT01046,DEV003,PRJ103,IDE,coding_start,2026-12-05T13:09:24.000000,SES0115,VS Code,,,active,Java,Valid
+EVT00215,DEV001,PRJ102,Slack,reply,2026-12-16T10:59:47.000000,,#development,,Code review request,active,,Valid
+EVT00198,DEV003,PRJ101,GitHub,commit,2026-12-13T13:50:21.000000,,cognistream-dashboard,,,active,,Valid
+EVT01282,DEV002,PRJ101,GitHub,pull_request,2026-12-15T08:17:38.000000,,cognistream-dashboard,33.0,,active,,Valid
+EVT00018,DEV008,PRJ103,Slack,mention,2026-12-15T09:15:14.000000,,#code-review,2.0,None,active,,Valid
+EVT00193,DEV005,PRJ102,GitHub,commit,2026-12-20T14:15:55.000000,,cognistream-dashboard,,,active,,Valid
+EVT00151,DEV006,PRJ101,GitHub,push,2026-12-19T18:09:58.000000,,data-pipeline,42.0,,active,,Valid
+EVT00373,DEV005,PRJ103,IDE,coding_start,2026-12-12T14:16:24.000000,SES0168,PyCharm,,,active,Java,Valid
+EVT00544,DEV003,PRJ103,Slack,mention,2026-12-20T15:59:22.000000,,#project-cognistream,,None,active,,Valid
+EVT01250,DEV005,PRJ102,Slack,message,2026-12-15T11:06:16.000000,,#project-cognistream,,None,active,,Valid
+EVT00112,DEV002,PRJ103,Slack,mention,2026-12-08T15:01:39.000000,,#project-cognistream,,None,active,,Valid
+EVT00079,DEV010,PRJ102,IDE,coding_pause,2026-12-10T17:39:03.000000,SES0157,Jupyter Notebook,26.0,Meeting,paused,JavaScript,Valid
+EVT00502,DEV004,PRJ102,GitHub,code_review,2026-12-12T13:54:25.000000,,data-pipeline,12.0,,active,,Valid
+EVT00593,DEV004,PRJ103,Slack,reply,2026-12-02T09:36:46.000000,,#development,,None,active,,Valid
+EVT00475,DEV002,PRJ102,GitHub,commit,2026-12-05T17:34:52.000000,,data-pipeline,44.0,,active,,Valid
+EVT00856,DEV004,PRJ102,GitHub,pull_request,2026-12-01T11:47:01.000000,,data-pipeline,,,active,,Valid
+EVT00366,DEV005,PRJ101,GitHub,code_review,2026-12-09T17:03:09.000000,,data-pipeline,,,active,,Valid
+EVT00797,DEV010,PRJ103,Slack,notification,2026-12-16T12:39:52.000000,,#code-review,,Code review request,active,,Valid
+EVT01020,DEV004,PRJ103,Slack,mention,2026-12-09T11:37:24.000000,,#code-review,7.0,Meeting,active,,Valid
+EVT00121,DEV009,PRJ101,GitHub,code_review,2026-12-03T15:28:49.000000,,data-pipeline,,,active,,Valid
+EVT00515,DEV008,PRJ102,Slack,mention,2026-12-18T12:35:28.000000,,#development,45.0,None,active,,Valid
+EVT00592,DEV002,PRJ102,Slack,notification,2026-12-18T09:18:30.000000,,#project-cognistream,45.0,Code review request,active,,Valid
+EVT00782,DEV010,PRJ103,Slack,mention,2026-12-19T11:37:00.000000,,#development,,None,active,,Valid
+EVT00494,DEV002,PRJ103,IDE,coding_pause,2026-12-06T15:20:22.000000,SES0056,PyCharm,,Code review request,paused,JavaScript,Valid
+EVT01218,DEV002,PRJ102,Slack,message,2026-12-14T16:09:36.000000,,#development,,Meeting,active,,Valid
+EVT01462,DEV005,PRJ103,IDE,coding_resume,2026-12-01T18:44:25.000000,SES0011,VS Code,179.0,,active,Java,Valid
+EVT00613,DEV008,PRJ101,IDE,coding_start,2026-12-15T12:43:41.000000,SES0120,VS Code,,,active,Java,Valid
+EVT01222,DEV008,PRJ102,GitHub,pull_request,2026-12-21T15:47:53.000000,,cognistream-dashboard,,,active,,Valid
+EVT00251,DEV009,PRJ102,Slack,mention,2026-12-01T16:52:44.000000,,#development,,Meeting,active,,Valid
+EVT00001,DEV005,PRJ101,IDE,coding_start,2026-12-08T10:47:06.000000,SES0174,PyCharm,,,active,Python,Valid
+EVT00168,DEV010,PRJ103,Slack,message,2026-12-11T10:02:22.000000,,#code-review,,Meeting,active,,Valid
+EVT00355,DEV010,PRJ101,GitHub,pull_request,2026-12-21T17:06:59.000000,,cognistream-dashboard,,,active,,Valid
+EVT00484,DEV002,PRJ101,IDE,coding_resume,2026-12-09T11:23:05.000000,SES0156,Jupyter Notebook,10.0,,active,Java,Valid
+EVT00908,DEV001,PRJ101,IDE,coding_resume,2026-12-06T12:56:40.000000,SES0138,PyCharm,75.0,,active,Python,Valid
+EVT00791,DEV005,PRJ102,Slack,message,2026-12-14T09:58:51.000000,,#development,,Meeting,active,,Valid
+EVT01284,DEV002,PRJ101,GitHub,code_review,2026-12-03T10:46:05.000000,,data-pipeline,38.0,,active,,Valid
+EVT00306,DEV002,PRJ102,GitHub,pull_request,2026-12-05T15:04:14.000000,,data-pipeline,,,active,,Valid
+EVT01003,DEV006,PRJ102,Slack,notification,2026-12-12T09:00:22.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00239,DEV007,PRJ102,IDE,coding_stop,2026-12-18T16:08:24.000000,SES0063,Jupyter Notebook,66.0,,stopped,JavaScript,Valid
+EVT00639,DEV001,PRJ101,IDE,coding_start,2026-12-15T14:30:19.000000,SES0122,Jupyter Notebook,,,active,JavaScript,Valid
+EVT00823,DEV004,PRJ101,IDE,coding_pause,2026-12-17T16:19:33.000000,SES0088,VS Code,163.0,Meeting,paused,Python,Valid
+EVT00834,DEV005,PRJ101,IDE,coding_pause,2026-12-06T19:31:00.000000,SES0032,VS Code,141.0,Code review request,paused,Python,Valid
+EVT00269,DEV008,PRJ102,Slack,reply,2026-12-06T14:20:18.000000,,#code-review,,Email,active,,Valid
+EVT00155,DEV001,PRJ103,IDE,coding_stop,2026-12-11T17:08:38.000000,SES0097,VS Code,40.0,,stopped,JavaScript,Valid
+EVT00743,DEV002,PRJ103,IDE,coding_resume,2026-12-07T13:31:32.000000,SES0171,PyCharm,87.0,,active,JavaScript,Valid
+EVT00887,DEV010,PRJ103,GitHub,code_review,2026-12-02T11:14:57.000000,,,16.0,,active,,Valid
+EVT01295,DEV009,PRJ101,IDE,file_save,2026-12-14T14:49:17.000000,,VS Code,7.0,,active,Python,Valid
+EVT00115,DEV007,PRJ103,IDE,coding_stop,2026-12-05T14:41:06.000000,SES0126,Jupyter Notebook,158.0,,stopped,Java,Valid
+EVT00976,DEV005,PRJ103,IDE,coding_resume,2026-12-04T17:11:24.000000,SES0124,Jupyter Notebook,166.0,,active,Java,Valid
+EVT01496,DEV007,PRJ102,Slack,mention,2026-12-12T16:54:50.000000,,#development,,Code review request,active,,Valid
+EVT01115,DEV008,PRJ101,GitHub,code_review,2026-12-09T14:07:07.000000,,data-pipeline,,,active,,Valid
+EVT00211,DEV010,PRJ103,GitHub,commit,2026-12-19T11:15:03.000000,,data-pipeline,,,active,,Valid
+EVT00227,DEV008,PRJ103,IDE,coding_stop,2026-12-10T19:01:25.000000,SES0066,PyCharm,1.0,,stopped,JavaScript,Valid
+EVT01477,DEV004,PRJ102,IDE,coding_stop,2026-12-05T18:22:13.000000,SES0104,Jupyter Notebook,108.0,,stopped,Java,Valid
+EVT00909,DEV008,PRJ102,IDE,file_save,2026-12-18T09:23:04.000000,SES0027,Jupyter Notebook,9.0,,active,SQL,Valid
+EVT00870,DEV008,PRJ103,IDE,coding_start,2026-12-11T17:12:06.000000,SES0027,PyCharm,,,active,Python,Valid
+EVT01429,DEV009,PRJ102,GitHub,pull_request,2026-12-13T10:58:24.000000,,data-pipeline,19.0,,active,,Valid
+EVT00300,DEV002,PRJ103,Slack,message,2026-12-15T18:42:44.000000,,#code-review,,Slack notification,active,,Valid
+EVT01176,DEV004,PRJ101,Slack,mention,2026-12-06T14:52:33.000000,,#development,,Meeting,active,,Valid
+EVT00478,DEV005,PRJ101,IDE,coding_resume,2026-12-01T19:47:50.000000,SES0002,,148.0,,active,Python,Valid
+EVT01119,DEV007,PRJ102,Slack,message,2026-12-15T15:54:41.000000,,#project-cognistream,,,active,,Valid
+EVT00356,DEV006,PRJ102,IDE,file_save,2026-12-06T18:56:05.000000,SES0172,Jupyter Notebook,11.0,,active,SQL,Valid
+EVT01447,DEV003,PRJ103,IDE,coding_resume,2026-12-07T13:06:55.000000,SES0175,,40.0,,active,SQL,Valid
+EVT00673,DEV007,PRJ101,Slack,reply,2026-12-03T15:37:31.000000,,#development,28.0,Meeting,active,,Valid
+EVT01288,DEV006,PRJ103,Slack,mention,2026-12-17T15:53:40.000000,,#development,,Meeting,active,,Valid
+EVT00260,DEV008,PRJ102,GitHub,pull_request,2026-12-08T13:35:24.000000,,data-pipeline,,,active,,Valid
+EVT00889,DEV004,PRJ103,Slack,mention,2026-12-02T15:32:39.000000,,#project-cognistream,29.0,Email,active,,Valid
+EVT00631,DEV005,PRJ102,IDE,coding_stop,2026-12-17T09:33:56.000000,SES0157,Jupyter Notebook,23.0,,stopped,JavaScript,Valid
+EVT01061,DEV003,PRJ103,GitHub,pull_request,2026-12-04T09:13:38.000000,,cognistream-api,20.0,,active,,Valid
+EVT01383,DEV003,PRJ103,IDE,coding_start,2026-12-19T19:33:07.000000,SES0042,VS Code,,,active,JavaScript,Valid
+EVT00335,DEV004,PRJ102,IDE,coding_start,2026-12-05T09:45:15.000000,SES0092,PyCharm,,,active,Java,Valid
+EVT01026,DEV007,PRJ103,Slack,notification,2026-12-09T11:11:00.000000,,#code-review,14.0,None,active,,Valid
+EVT00975,DEV002,PRJ102,GitHub,commit,2026-12-21T18:58:32.000000,,,38.0,,active,,Valid
+EVT00671,DEV009,PRJ101,GitHub,commit,2026-12-06T08:31:32.000000,,data-pipeline,16.0,,active,,Valid
+EVT01488,DEV005,PRJ103,IDE,coding_resume,2026-12-08T09:42:09.000000,SES0114,VS Code,25.0,,active,Python,Valid
+EVT01025,DEV008,PRJ103,GitHub,code_review,2026-12-18T16:04:10.000000,,data-pipeline,,,active,,Valid
+EVT01066,DEV004,PRJ103,GitHub,push,2026-12-21T10:49:45.000000,,data-pipeline,33.0,,active,,Valid
+EVT00547,DEV001,PRJ102,GitHub,pull_request,2026-12-08T11:54:20.000000,,cognistream-dashboard,45.0,,active,,Valid
+EVT00145,DEV002,PRJ102,Slack,notification,2026-12-15T18:19:50.000000,,#code-review,4.0,Code review request,active,,Valid
+EVT00581,DEV009,PRJ101,GitHub,commit,2026-12-15T18:28:05.000000,,cognistream-api,,,active,,Valid
+EVT00330,DEV004,PRJ103,GitHub,commit,2026-12-14T19:57:23.000000,,data-pipeline,,,active,,Valid
+EVT01035,DEV005,PRJ101,IDE,file_save,2026-12-10T10:56:11.000000,SES0101,VS Code,11.0,,active,JavaScript,Valid
+EVT00420,DEV009,PRJ103,IDE,coding_pause,2026-12-07T18:42:29.000000,SES0088,Jupyter Notebook,94.0,Slack notification,paused,JavaScript,Valid
+EVT01262,DEV008,PRJ102,Slack,mention,2026-12-07T13:59:47.000000,,#development,,Meeting,active,,Valid
+EVT01214,DEV008,PRJ103,IDE,coding_stop,2026-12-17T16:28:20.000000,SES0069,VS Code,,,stopped,SQL,Valid
+EVT01478,DEV007,PRJ102,IDE,coding_resume,2026-12-12T13:20:42.000000,SES0103,VS Code,35.0,,active,JavaScript,Valid
+EVT01432,DEV008,PRJ102,IDE,coding_resume,2026-12-18T16:36:12.000000,SES0106,PyCharm,48.0,,active,Java,Valid
+EVT00770,DEV004,PRJ101,Slack,reply,2026-12-09T12:47:31.000000,,#development,,Email,active,,Valid
+EVT00298,DEV004,PRJ103,GitHub,pull_request,2026-12-13T15:09:36.000000,,data-pipeline,,,active,,Valid
+EVT00706,DEV007,PRJ101,IDE,coding_stop,2026-12-01T14:40:58.000000,SES0070,PyCharm,107.0,,stopped,JavaScript,Valid
+EVT00409,DEV007,PRJ103,IDE,coding_pause,2026-12-04T09:54:48.000000,SES0012,Jupyter Notebook,3.0,Meeting,paused,JavaScript,Valid
+EVT01373,DEV001,PRJ103,GitHub,pull_request,2026-12-14T08:32:55.000000,,data-pipeline,,,active,,Valid
+EVT01063,DEV005,PRJ101,GitHub,commit,2026-12-12T12:25:32.000000,,data-pipeline,26.0,,active,,Valid
+EVT00607,DEV010,PRJ101,Slack,message,2026-12-11T15:56:02.000000,,#development,43.0,Code review request,active,,Valid
+EVT00893,DEV009,PRJ102,IDE,file_save,2026-12-01T12:18:52.000000,SES0089,Jupyter Notebook,13.0,,active,Java,Valid
+EVT00498,DEV003,PRJ103,IDE,coding_resume,2026-12-09T14:14:48.000000,SES0148,PyCharm,33.0,,active,Python,Valid
+EVT00108,DEV008,PRJ101,IDE,coding_pause,2026-12-19T13:46:08.000000,SES0024,VS Code,76.0,Code review request,paused,Java,Valid
+EVT01310,DEV001,PRJ101,GitHub,pull_request,2026-12-16T15:23:03.000000,,data-pipeline,,,active,,Valid
+EVT01106,DEV002,PRJ103,Slack,reply,2026-12-05T12:17:30.000000,,#code-review,6.0,Code review request,active,,Valid
+EVT00126,DEV008,PRJ101,IDE,coding_resume,2026-12-14T13:52:29.000000,SES0103,,107.0,,active,Python,Valid
+EVT00471,DEV007,PRJ103,IDE,coding_stop,2026-12-19T18:01:56.000000,SES0170,VS Code,73.0,,stopped,Python,Valid
+EVT00421,DEV006,PRJ103,Slack,notification,2026-12-15T09:06:48.000000,,#project-cognistream,,Slack notification,active,,Valid
+EVT00742,DEV005,PRJ101,Slack,notification,2026-12-16T17:01:20.000000,,#project-cognistream,,Email,active,,Valid
+EVT01208,DEV005,PRJ101,IDE,coding_pause,2026-12-12T16:45:02.000000,SES0154,VS Code,61.0,Code review request,paused,Python,Valid
+EVT01426,DEV004,PRJ102,GitHub,code_review,2026-12-16T13:21:51.000000,,cognistream-dashboard,,,active,,Valid
+EVT00247,DEV008,PRJ102,Slack,notification,2026-12-06T19:50:22.000000,,#development,35.0,Email,active,,Valid
+EVT01230,DEV008,PRJ103,GitHub,code_review,2026-12-05T15:18:58.000000,,cognistream-dashboard,8.0,,active,,Valid
+EVT00268,DEV006,PRJ102,IDE,coding_resume,2026-12-11T14:52:52.000000,SES0167,Jupyter Notebook,153.0,,active,JavaScript,Valid
+EVT00546,DEV006,PRJ102,IDE,coding_pause,2026-12-15T14:00:46.000000,SES0009,PyCharm,73.0,None,paused,Python,Valid
+EVT00050,DEV002,PRJ102,GitHub,commit,2026-12-08T10:51:44.000000,,cognistream-api,,,active,,Valid
+EVT00162,DEV002,PRJ103,GitHub,pull_request,2026-12-21T13:50:09.000000,,cognistream-dashboard,19.0,,active,,Valid
+EVT00208,DEV006,PRJ102,GitHub,code_review,2026-12-12T16:59:59.000000,,cognistream-dashboard,,,active,,Valid
+EVT00578,DEV010,PRJ103,IDE,coding_stop,2026-12-17T18:56:45.000000,SES0010,Jupyter Notebook,134.0,,stopped,Python,Valid
+EVT00514,DEV008,PRJ103,GitHub,pull_request,2026-12-05T10:33:53.000000,,data-pipeline,,,active,,Valid
+EVT00068,DEV008,PRJ103,IDE,file_save,2026-12-20T18:24:21.000000,SES0008,VS Code,8.0,,active,SQL,Valid
+EVT01446,DEV005,PRJ101,GitHub,code_review,2026-12-19T17:23:54.000000,,cognistream-api,12.0,,active,,Valid
+EVT01362,DEV006,PRJ101,Slack,mention,2026-12-10T13:46:22.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00346,DEV009,PRJ102,IDE,coding_resume,2026-12-19T11:10:06.000000,SES0064,Jupyter Notebook,169.0,,active,JavaScript,Valid
+EVT01355,DEV004,PRJ103,IDE,coding_resume,2026-12-21T17:48:29.000000,SES0001,PyCharm,65.0,,active,Java,Valid
+EVT00343,DEV007,PRJ101,GitHub,push,2026-12-21T16:15:40.000000,,data-pipeline,,,active,,Valid
+EVT00707,DEV004,PRJ101,Slack,reply,2026-12-13T12:35:31.000000,,#project-cognistream,,None,active,,Valid
+EVT00800,DEV002,PRJ101,Slack,message,2026-12-05T19:44:28.000000,,#development,,Email,active,,Valid
+EVT00759,DEV003,PRJ102,IDE,coding_pause,2026-12-16T19:23:52.000000,SES0079,PyCharm,6.0,,paused,Python,Valid
+EVT01186,DEV008,PRJ103,GitHub,commit,2026-12-08T18:22:27.000000,,cognistream-api,,,active,,Valid
+EVT00002,DEV002,PRJ101,Slack,message,2026-12-08T16:38:01.000000,,#project-cognistream,,None,active,,Valid
+EVT00308,DEV010,PRJ103,Slack,message,2026-12-06T15:22:46.000000,,#code-review,10.0,Email,active,,Valid
+EVT01252,DEV008,PRJ103,GitHub,commit,2026-12-13T13:48:34.000000,,cognistream-dashboard,,,active,,Valid
+EVT00882,DEV007,PRJ103,IDE,coding_stop,2026-12-03T09:09:56.000000,SES0034,PyCharm,49.0,,stopped,JavaScript,Valid
+EVT00826,DEV010,PRJ103,Slack,reply,2026-12-21T18:34:54.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT01075,DEV008,PRJ102,IDE,coding_pause,2026-12-21T16:57:52.000000,SES0120,PyCharm,28.0,Slack notification,paused,JavaScript,Valid
+EVT00645,DEV004,PRJ101,IDE,coding_pause,2026-12-01T17:05:03.000000,SES0153,PyCharm,169.0,Meeting,paused,Python,Valid
+EVT01377,DEV001,PRJ103,Slack,mention,2026-12-13T08:00:14.000000,,#development,10.0,Code review request,active,,Valid
+EVT00758,DEV008,PRJ103,IDE,coding_start,2026-12-12T19:07:20.000000,SES0140,Jupyter Notebook,,,active,Java,Valid
+EVT01320,DEV002,PRJ101,IDE,coding_pause,2026-12-08T08:45:20.000000,SES0057,PyCharm,17.0,None,paused,SQL,Valid
+EVT00006,DEV001,PRJ103,GitHub,commit,2026-12-08T12:05:54.000000,,cognistream-dashboard,7.0,,active,,Valid
+EVT00936,DEV007,PRJ102,Slack,notification,2026-12-12T14:31:19.000000,,#development,,None,active,,Valid
+EVT01328,DEV006,PRJ102,IDE,coding_pause,2026-12-21T09:42:56.000000,SES0176,VS Code,163.0,Code review request,paused,Java,Valid
+EVT01231,DEV005,PRJ101,IDE,coding_resume,2026-12-05T12:46:42.000000,SES0030,PyCharm,91.0,,active,Python,Valid
+EVT01245,DEV007,PRJ103,IDE,coding_stop,2026-12-08T12:51:10.000000,SES0096,VS Code,85.0,,stopped,Java,Valid
+EVT01178,DEV004,PRJ101,GitHub,code_review,2026-12-19T15:32:22.000000,,data-pipeline,,,active,,Valid
+EVT01089,DEV002,PRJ101,GitHub,commit,2026-12-03T18:01:39.000000,,cognistream-api,,,active,,Valid
+EVT00620,DEV002,PRJ103,Slack,notification,2026-12-04T18:52:38.000000,,#project-cognistream,,Email,active,,Valid
+EVT01306,DEV003,PRJ102,IDE,coding_start,2026-12-05T17:32:24.000000,SES0176,VS Code,,,active,Java,Valid
+EVT00793,DEV008,PRJ103,Slack,message,2026-12-19T12:22:16.000000,,,,None,active,,Valid
+EVT00991,DEV001,PRJ101,GitHub,commit,2026-12-11T14:11:22.000000,,data-pipeline,,,active,,Valid
+EVT00616,DEV007,PRJ103,GitHub,commit,2026-12-04T13:35:41.000000,,data-pipeline,20.0,,active,,Valid
+EVT00009,DEV004,PRJ101,Slack,message,2026-12-11T14:17:04.000000,,#development,37.0,Code review request,active,,Valid
+EVT00034,DEV004,PRJ103,GitHub,pull_request,2026-12-21T12:32:31.000000,,cognistream-api,4.0,,active,,Valid
+EVT00584,DEV002,PRJ103,IDE,coding_pause,2026-12-13T19:50:32.000000,SES0157,VS Code,41.0,Email,paused,Java,Valid
+EVT00122,DEV010,PRJ101,GitHub,push,2026-12-17T12:29:41.000000,,cognistream-api,,,active,,Valid
+EVT01347,DEV007,PRJ101,Slack,notification,2026-12-03T13:14:19.000000,,#code-review,10.0,Code review request,active,,Valid
+EVT00511,DEV007,PRJ101,IDE,coding_resume,2026-12-06T08:08:46.000000,SES0061,PyCharm,170.0,,active,SQL,Valid
+EVT00182,DEV004,PRJ101,Slack,message,2026-12-08T15:01:23.000000,,#project-cognistream,,Code review request,active,,Valid
+EVT00410,DEV010,PRJ102,Slack,notification,2026-12-03T13:52:21.000000,,#project-cognistream,26.0,Email,active,,Valid
+EVT01088,DEV009,PRJ102,IDE,file_save,2026-12-13T12:54:42.000000,SES0177,PyCharm,11.0,,active,Java,Valid
+EVT01137,DEV005,PRJ103,GitHub,code_review,2026-12-08T10:20:43.000000,,cognistream-dashboard,12.0,,active,,Valid
+EVT00161,DEV007,PRJ101,IDE,coding_start,2026-12-13T16:23:15.000000,SES0099,Jupyter Notebook,,,active,Python,Valid
+EVT01497,DEV009,PRJ101,IDE,coding_pause,2026-12-16T12:17:05.000000,SES0116,PyCharm,172.0,Slack notification,paused,SQL,Valid
+EVT00763,DEV006,PRJ103,Slack,notification,2026-12-14T09:52:10.000000,,#development,,None,active,,Valid
+EVT01441,DEV004,PRJ103,GitHub,push,2026-12-06T10:01:41.000000,,data-pipeline,,,active,,Valid
+EVT00922,DEV005,PRJ101,Slack,reply,2026-12-20T13:40:44.000000,,#project-cognistream,,Meeting,active,,Valid
+EVT00973,DEV001,PRJ101,IDE,file_save,2026-12-08T14:31:19.000000,SES0177,PyCharm,10.0,,active,JavaScript,Valid
+EVT01311,DEV006,PRJ103,Slack,notification,2026-12-10T08:34:17.000000,,#development,23.0,Email,active,,Valid
+EVT00389,DEV009,PRJ103,Slack,reply,2026-12-16T18:22:32.000000,,#development,11.0,None,active,,Valid
+EVT00954,DEV007,PRJ103,Slack,notification,2026-12-20T09:22:27.000000,,#code-review,,Email,active,,Valid
+EVT00236,DEV005,PRJ102,Slack,notification,2026-12-02T16:37:56.000000,,#code-review,,Meeting,active,,Valid
+EVT01350,DEV009,PRJ103,Slack,mention,2026-12-18T09:51:03.000000,,#development,,None,active,,Valid
+EVT01158,DEV002,PRJ102,GitHub,pull_request,2026-12-20T09:52:18.000000,,data-pipeline,,,active,,Valid
+EVT00385,DEV010,PRJ101,Slack,notification,2026-12-01T16:42:53.000000,,#code-review,,None,active,,Valid
+EVT00878,DEV006,PRJ101,Slack,message,2026-12-03T13:01:35.000000,,#development,19.0,Email,active,,Valid
+EVT00465,DEV005,PRJ103,IDE,coding_stop,2026-12-09T17:34:36.000000,SES0045,Jupyter Notebook,97.0,,stopped,Java,Valid
+EVT01162,DEV001,PRJ103,GitHub,code_review,2026-12-15T14:03:59.000000,,cognistream-dashboard,26.0,,active,,Valid
+EVT01053,DEV001,PRJ103,IDE,coding_pause,2026-12-04T18:37:04.000000,SES0123,VS Code,153.0,Meeting,paused,Python,Valid
+EVT00859,DEV010,PRJ103,GitHub,push,2026-12-20T17:11:04.000000,,data-pipeline,,,active,,Valid
+EVT00272,DEV005,PRJ101,IDE,file_save,2026-12-09T18:09:45.000000,SES0109,VS Code,13.0,,active,Java,Valid
+EVT00241,DEV002,PRJ101,IDE,coding_start,2026-12-19T19:42:35.000000,SES0056,VS Code,,,active,Java,Valid
+EVT00781,DEV002,PRJ102,GitHub,push,2026-12-03T11:55:18.000000,,data-pipeline,11.0,,active,,Valid
+EVT00930,DEV004,PRJ103,GitHub,push,2026-12-03T14:46:29.000000,,cognistream-api,13.0,,active,,Valid
+EVT00476,DEV006,PRJ101,Slack,notification,2026-12-17T14:14:51.000000,,#project-cognistream,,Email,active,,Valid
+EVT00249,DEV002,PRJ103,IDE,file_save,2026-12-05T08:13:32.000000,SES0117,PyCharm,6.0,,active,Python,Valid
+EVT01316,DEV005,PRJ103,Slack,reply,2026-12-21T19:56:05.000000,,#development,,Email,active,,Valid
+EVT01105,DEV009,PRJ103,GitHub,commit,2026-12-05T11:55:23.000000,,cognistream-api,14.0,,active,,Valid
+EVT01334,DEV006,PRJ101,GitHub,push,2026-12-10T09:57:01.000000,,cognistream-dashboard,30.0,,active,,Valid
+EVT00561,DEV009,PRJ101,GitHub,push,2026-12-07T16:33:48.000000,,data-pipeline,31.0,,active,,Valid
+EVT00483,DEV009,PRJ103,Slack,mention,2026-12-02T10:24:40.000000,,#project-cognistream,6.0,Meeting,active,,Valid
+EVT00953,DEV001,PRJ103,Slack,reply,2026-12-11T08:40:23.000000,,#code-review,,Code review request,active,,Valid
+EVT00051,DEV008,PRJ101,IDE,coding_start,2026-12-15T18:33:35.000000,,Jupyter Notebook,,,active,SQL,Valid
+EVT01479,DEV010,PRJ101,GitHub,push,2026-12-20T13:57:29.000000,,cognistream-dashboard,,,active,,Valid
+EVT00275,DEV010,PRJ103,GitHub,commit,2026-12-21T14:48:21.000000,,cognistream-dashboard,,,active,,Valid
+EVT00487,DEV001,PRJ101,GitHub,push,2026-12-03T12:49:25.000000,,cognistream-dashboard,,,active,,Valid
+EVT00682,DEV008,PRJ101,IDE,coding_resume,2026-12-13T10:50:55.000000,SES0095,PyCharm,161.0,,active,Java,Valid
+EVT01209,DEV009,PRJ101,Slack,message,2026-12-08T11:20:36.000000,,#development,,Email,active,,Valid
+EVT00888,DEV007,PRJ103,GitHub,code_review,2026-12-06T13:16:35.000000,,cognistream-dashboard,6.0,,active,,Valid
+EVT00661,DEV008,PRJ103,IDE,coding_start,2026-12-06T17:04:52.000000,SES0028,Jupyter Notebook,,,active,Python,Valid
+EVT01340,DEV008,PRJ101,Slack,reply,2026-12-09T09:21:41.000000,,#code-review,,Email,active,,Valid
+EVT00597,DEV001,PRJ102,IDE,coding_resume,2026-12-12T16:51:40.000000,SES0055,PyCharm,3.0,,active,JavaScript,Valid
+EVT00999,DEV010,PRJ102,Slack,coding_start,2026-12-06T18:59:56.000000,SES0135,VS Code,,,active,JavaScript,Valid
+EVT00869,DEV004,PRJ103,IDE,coding_resume,2026-12-20T08:29:24.000000,SES0119,Jupyter Notebook,110.0,,active,Python,Valid
+EVT01263,DEV001,PRJ102,Slack,notification,2026-12-14T10:09:30.000000,,#code-review,1.0,Code review request,active,,Valid
+EVT00305,DEV001,PRJ101,GitHub,commit,2026-12-16T09:08:37.000000,,cognistream-dashboard,44.0,,active,,Valid
+EVT00123,DEV007,PRJ103,GitHub,coding_resume,2026-12-04T15:45:58.000000,SES0114,Jupyter Notebook,19.0,,active,Python,Valid
+EVT00234,DEV008,PRJ101,IDE,coding_resume,2026-12-18T11:48:55.000000,SES0015,VS Code,36.0,,active,SQL,Valid
+EVT01278,DEV001,PRJ102,IDE,coding_start,2026-12-01T17:57:45.000000,SES0040,VS Code,,,active,JavaScript,Valid
+EVT00830,DEV008,PRJ103,Slack,notification,2026-12-16T19:26:52.000000,,#project-cognistream,33.0,Meeting,active,,Valid
+EVT01453,DEV006,PRJ101,IDE,coding_pause,2026-12-15T11:18:40.000000,SES0110,VS Code,104.0,Email,paused,Java,Valid
+EVT00448,DEV006,PRJ103,IDE,coding_start,2026-12-04T12:50:43.000000,SES0078,Jupyter Notebook,,,active,Python,Valid
+EVT00841,DEV006,PRJ102,IDE,coding_stop,2026-12-19T08:31:55.000000,SES0006,VS Code,88.0,,stopped,Java,Valid
+EVT00203,DEV001,PRJ103,GitHub,push,2026-12-16T10:33:40.000000,,cognistream-dashboard,,,active,,Valid
+EVT00754,DEV008,PRJ101,IDE,coding_start,2026-12-02T09:20:38.000000,SES0077,Jupyter Notebook,,,active,Python,Valid
+EVT00512,DEV004,PRJ101,IDE,coding_start,2026-12-13T09:06:04.000000,SES0122,VS Code,,,active,Python,Valid
+EVT00611,DEV001,PRJ102,Slack,reply,2026-12-02T09:24:03.000000,,#code-review,26.0,Meeting,active,,Valid
+EVT00701,DEV004,PRJ101,Slack,mention,2026-12-03T16:54:28.000000,,#code-review,,Slack notification,active,,Valid
+EVT01444,DEV007,PRJ101,GitHub,pull_request,2026-12-08T13:41:40.000000,,cognistream-api,29.0,,active,,Valid
+EVT01145,DEV009,PRJ101,IDE,coding_resume,2026-12-09T18:22:56.000000,SES0085,Jupyter Notebook,101.0,,active,Java,Valid
+EVT00369,DEV010,PRJ103,IDE,coding_stop,2026-12-20T10:07:48.000000,SES0115,VS Code,45.0,,stopped,JavaScript,Valid
+EVT00049,DEV002,PRJ102,IDE,coding_stop,2026-12-14T18:36:12.000000,SES0179,Jupyter Notebook,99.0,,stopped,Java,Valid
+EVT00773,DEV007,PRJ103,Slack,reply,2026-12-14T19:38:16.000000,,#development,36.0,Slack notification,active,,Valid
+EVT01232,DEV006,PRJ101,IDE,coding_start,2026-12-17T13:17:29.000000,SES0162,PyCharm,,,active,Python,Valid
+EVT00970,DEV008,PRJ103,GitHub,push,2026-12-16T12:57:09.000000,,data-pipeline,13.0,,active,,Valid
