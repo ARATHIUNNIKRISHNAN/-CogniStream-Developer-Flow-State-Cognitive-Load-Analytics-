@@ -1,0 +1,7 @@
+developer_id,event_type,timestamp,source,target,duration_minutes
+DEV001,commit,2026-12-20T19:19:44.950511,GitHub,CogniStream,
+DEV002,pull_request,2026-12-20T19:19:44.950523,GitHub,CogniStream,
+DEV001,message,2026-12-20T19:20:04.576931,Slack,development,
+DEV002,notification,2026-12-20T19:20:04.576946,Slack,general,
+DEV001,coding_start,2026-12-20T19:20:28.196028,IDE,VS Code,60
+DEV002,coding_pause,2026-12-20T19:20:28.196041,IDE,VS Code,15
