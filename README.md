@@ -68,3 +68,8 @@ CogniStream is a developer activity analytics project that analyzes coding event
 - Connect the updated analytics to the React dashboard.
 - Validate and refine the complete analytics pipeline.
 - Polish the final dashboard.
+### Latest Progress
+
+- Successfully loaded 1,500 cleaned records into the ClickHouse `events_new` table.
+- Verified event counts across GitHub, Slack, and IDE sources.
+- Working on connecting the full dataset to the FastAPI backend.
